@@ -1,0 +1,37 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "average-number-of-meals-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem average-number-of-meals-cs</b></p><a name=\"average-number-of-meals-cs\"> </a><a name=\"hcaverage-number-of-meals-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/average-number-of-meals-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">BgTrJfoMiCK<a name=\"average-number-of-meals-cs-BgTrJfoMiCK\"> </a></td><td>Less than 3 meals a day</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style=\"white-space:nowrap\">W8lzxwk9Nf1<a name=\"average-number-of-meals-cs-W8lzxwk9Nf1\"> </a></td><td>3 meals a day or more</td><td>Original DHIS2 option code: 2.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/average-number-of-meals-cs",
+  "version" : "0.1.0",
+  "name" : "AverageNumberOfMealsCS",
+  "title" : "Average number of meals CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Average number of meals. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 2,
+  "concept" : [{
+    "code" : "BgTrJfoMiCK",
+    "display" : "Less than 3 meals a day",
+    "definition" : "Original DHIS2 option code: 1."
+  },
+  {
+    "code" : "W8lzxwk9Nf1",
+    "display" : "3 meals a day or more",
+    "definition" : "Original DHIS2 option code: 2."
+  }]
+}

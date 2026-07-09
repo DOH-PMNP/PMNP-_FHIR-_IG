@@ -1,0 +1,1682 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="ip-group-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem ip-group-cs</b></p><a name="ip-group-cs"> </a><a name="hcip-group-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/ip-group-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">w666JQEXiQv<a name="ip-group-cs-w666JQEXiQv"> </a></td><td>Abelling</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style="white-space:nowrap">qWTSSBiYhKq<a name="ip-group-cs-qWTSSBiYhKq"> </a></td><td>Abelling/Aberling</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style="white-space:nowrap">TxOBYFMOpX2<a name="ip-group-cs-TxOBYFMOpX2"> </a></td><td>Ableg</td><td>Original DHIS2 option code: 3.</td></tr><tr><td style="white-space:nowrap">jz1DoHpNbki<a name="ip-group-cs-jz1DoHpNbki"> </a></td><td>Aeta/Ayta</td><td>Original DHIS2 option code: 4.</td></tr><tr><td style="white-space:nowrap">vi307q7xT5k<a name="ip-group-cs-vi307q7xT5k"> </a></td><td>Aeta Ambala</td><td>Original DHIS2 option code: 5.</td></tr><tr><td style="white-space:nowrap">axprzEaeit8<a name="ip-group-cs-axprzEaeit8"> </a></td><td>Aeta Magantsi</td><td>Original DHIS2 option code: 6.</td></tr><tr><td style="white-space:nowrap">DTA1zlgm2mW<a name="ip-group-cs-DTA1zlgm2mW"> </a></td><td>Aeta/Ayta-Abelling/Abellen</td><td>Original DHIS2 option code: 7.</td></tr><tr><td style="white-space:nowrap">ie0qdENPNBQ<a name="ip-group-cs-ie0qdENPNBQ"> </a></td><td>Aeta/Ayta-Ambala</td><td>Original DHIS2 option code: 8.</td></tr><tr><td style="white-space:nowrap">JxQsMSKhdAU<a name="ip-group-cs-JxQsMSKhdAU"> </a></td><td>Aeta/Ayta-Magbukun</td><td>Original DHIS2 option code: 9.</td></tr><tr><td style="white-space:nowrap">ta7476KN3Pf<a name="ip-group-cs-ta7476KN3Pf"> </a></td><td>Aeta/Ayta-Mag-Indi</td><td>Original DHIS2 option code: 10.</td></tr><tr><td style="white-space:nowrap">m15QSWgCHcC<a name="ip-group-cs-m15QSWgCHcC"> </a></td><td>Aeta/Ayta-Mang-Antsi</td><td>Original DHIS2 option code: 11.</td></tr><tr><td style="white-space:nowrap">tCFUZMd0Ng3<a name="ip-group-cs-tCFUZMd0Ng3"> </a></td><td>Aeta/Ayta-Sambal</td><td>Original DHIS2 option code: 12.</td></tr><tr><td style="white-space:nowrap">HSIi7R9jYvb<a name="ip-group-cs-HSIi7R9jYvb"> </a></td><td>Agta</td><td>Original DHIS2 option code: 13.</td></tr><tr><td style="white-space:nowrap">FfuVMvsAWXp<a name="ip-group-cs-FfuVMvsAWXp"> </a></td><td>Agta Tabangnon/Agta Cimaron</td><td>Original DHIS2 option code: 14.</td></tr><tr><td style="white-space:nowrap">pNqNHwIeS85<a name="ip-group-cs-pNqNHwIeS85"> </a></td><td>Agta/Agta-Tabangnon</td><td>Original DHIS2 option code: 15.</td></tr><tr><td style="white-space:nowrap">kp6ihbGmCL5<a name="ip-group-cs-kp6ihbGmCL5"> </a></td><td>Agta/Tabangnon/Cimaron</td><td>Original DHIS2 option code: 16.</td></tr><tr><td style="white-space:nowrap">Sk67WRwjPho<a name="ip-group-cs-Sk67WRwjPho"> </a></td><td>Agta-Agay</td><td>Original DHIS2 option code: 17.</td></tr><tr><td style="white-space:nowrap">TBo7ZcykBPB<a name="ip-group-cs-TBo7ZcykBPB"> </a></td><td>Agta-Cimaron</td><td>Original DHIS2 option code: 18.</td></tr><tr><td style="white-space:nowrap">JqNtp4IxBnn<a name="ip-group-cs-JqNtp4IxBnn"> </a></td><td>Agta-Cimarron/Tabangnon</td><td>Original DHIS2 option code: 19.</td></tr><tr><td style="white-space:nowrap">glbFKB1rXsC<a name="ip-group-cs-glbFKB1rXsC"> </a></td><td>Agta-Dumagat</td><td>Original DHIS2 option code: 20.</td></tr><tr><td style="white-space:nowrap">TSYyXEkCvZF<a name="ip-group-cs-TSYyXEkCvZF"> </a></td><td>Agta-Dupanigan</td><td>Original DHIS2 option code: 21.</td></tr><tr><td style="white-space:nowrap">SVJELPFbEVE<a name="ip-group-cs-SVJELPFbEVE"> </a></td><td>Agta-Isigiran</td><td>Original DHIS2 option code: 22.</td></tr><tr><td style="white-space:nowrap">adyUh7yQOvM<a name="ip-group-cs-adyUh7yQOvM"> </a></td><td>Agta-Labin</td><td>Original DHIS2 option code: 23.</td></tr><tr><td style="white-space:nowrap">KByQh7N4Npe<a name="ip-group-cs-KByQh7N4Npe"> </a></td><td>Agta-Tabangnon</td><td>Original DHIS2 option code: 24.</td></tr><tr><td style="white-space:nowrap">Ffy7R7MP4H3<a name="ip-group-cs-Ffy7R7MP4H3"> </a></td><td>Agta-Tabangnon/Tabangnon</td><td>Original DHIS2 option code: 25.</td></tr><tr><td style="white-space:nowrap">L6dI9rUPWWs<a name="ip-group-cs-L6dI9rUPWWs"> </a></td><td>Agta-Taboy</td><td>Original DHIS2 option code: 26.</td></tr><tr><td style="white-space:nowrap">cvhZcA7d7ye<a name="ip-group-cs-cvhZcA7d7ye"> </a></td><td>Agutaynen</td><td>Original DHIS2 option code: 27.</td></tr><tr><td style="white-space:nowrap">Nhr1PjhDeS0<a name="ip-group-cs-Nhr1PjhDeS0"> </a></td><td>Akeanon-Bukidnon</td><td>Original DHIS2 option code: 28.</td></tr><tr><td style="white-space:nowrap">srVt0qyDya7<a name="ip-group-cs-srVt0qyDya7"> </a></td><td>Alangan Mangyan</td><td>Original DHIS2 option code: 29.</td></tr><tr><td style="white-space:nowrap">krCbTmUv9SM<a name="ip-group-cs-krCbTmUv9SM"> </a></td><td>Alta</td><td>Original DHIS2 option code: 30.</td></tr><tr><td style="white-space:nowrap">sI48TNGngeh<a name="ip-group-cs-sI48TNGngeh"> </a></td><td>Applai</td><td>Original DHIS2 option code: 31.</td></tr><tr><td style="white-space:nowrap">JjQJmpwPB1P<a name="ip-group-cs-JjQJmpwPB1P"> </a></td><td>Applai-Kachakran/Kadaclan</td><td>Original DHIS2 option code: 32.</td></tr><tr><td style="white-space:nowrap">HRgCb8MRmaz<a name="ip-group-cs-HRgCb8MRmaz"> </a></td><td>Aromanen-Manobo/Eromanen-Manobo</td><td>Original DHIS2 option code: 33.</td></tr><tr><td style="white-space:nowrap">u9lRkXRYjtT<a name="ip-group-cs-u9lRkXRYjtT"> </a></td><td>Aromanen-Manobo/Eromanen-Manobo Dibabeen</td><td>Original DHIS2 option code: 34.</td></tr><tr><td style="white-space:nowrap">BFCWPunX6Rw<a name="ip-group-cs-BFCWPunX6Rw"> </a></td><td>Aromanen-Manobo/Eromanen-Manobo Direrayaan</td><td>Original DHIS2 option code: 35.</td></tr><tr><td style="white-space:nowrap">v2urr2P5evm<a name="ip-group-cs-v2urr2P5evm"> </a></td><td>Aromanen-Manobo/Eromanen-Manobo Ilianen</td><td>Original DHIS2 option code: 36.</td></tr><tr><td style="white-space:nowrap">K1J080ZIwiI<a name="ip-group-cs-K1J080ZIwiI"> </a></td><td>Aromanen-Manobo/Eromanen-Manobo Isoroken</td><td>Original DHIS2 option code: 37.</td></tr><tr><td style="white-space:nowrap">ilczeIv6pe8<a name="ip-group-cs-ilczeIv6pe8"> </a></td><td>Aromanen-Manobo/Eromanen-Manobo Kirenteken</td><td>Original DHIS2 option code: 38.</td></tr><tr><td style="white-space:nowrap">xI3awhsFBzx<a name="ip-group-cs-xI3awhsFBzx"> </a></td><td>Aromanen-Manobo/Eromanen-Manobo Kulmanen</td><td>Original DHIS2 option code: 39.</td></tr><tr><td style="white-space:nowrap">o3HVmMUFy0M<a name="ip-group-cs-o3HVmMUFy0M"> </a></td><td>Aromanen-Manobo/Eromanen-Manobo Lahitanen</td><td>Original DHIS2 option code: 40.</td></tr><tr><td style="white-space:nowrap">gEUrwmpvL1A<a name="ip-group-cs-gEUrwmpvL1A"> </a></td><td>Aromanen-Manobo/Eromanen-Manobo Livunganen</td><td>Original DHIS2 option code: 41.</td></tr><tr><td style="white-space:nowrap">EuaWcG6P9A8<a name="ip-group-cs-EuaWcG6P9A8"> </a></td><td>Aromanen-Manobo/Eromanen-Manobo Mulitaan</td><td>Original DHIS2 option code: 42.</td></tr><tr><td style="white-space:nowrap">fzyXGYPMobk<a name="ip-group-cs-fzyXGYPMobk"> </a></td><td>Aromanen-Manobo/Eromanen-Manobo Pulengien</td><td>Original DHIS2 option code: 43.</td></tr><tr><td style="white-space:nowrap">X3YRipdHjdz<a name="ip-group-cs-X3YRipdHjdz"> </a></td><td>Aromanon-Manobo</td><td>Original DHIS2 option code: 44.</td></tr><tr><td style="white-space:nowrap">DXUvFdoNtac<a name="ip-group-cs-DXUvFdoNtac"> </a></td><td>Ata</td><td>Original DHIS2 option code: 45.</td></tr><tr><td style="white-space:nowrap">nJw7hAX3yvU<a name="ip-group-cs-nJw7hAX3yvU"> </a></td><td>Ata/Negrito</td><td>Original DHIS2 option code: 46.</td></tr><tr><td style="white-space:nowrap">inYlcDIrQfo<a name="ip-group-cs-inYlcDIrQfo"> </a></td><td>Ata-Manobo</td><td>Original DHIS2 option code: 47.</td></tr><tr><td style="white-space:nowrap">cLnHtcwW35P<a name="ip-group-cs-cLnHtcwW35P"> </a></td><td>Ata-Negrito</td><td>Original DHIS2 option code: 48.</td></tr><tr><td style="white-space:nowrap">PA8lrUeJ4j4<a name="ip-group-cs-PA8lrUeJ4j4"> </a></td><td>Ati</td><td>Original DHIS2 option code: 49.</td></tr><tr><td style="white-space:nowrap">nDv5ugs82FH<a name="ip-group-cs-nDv5ugs82FH"> </a></td><td>Ayangan</td><td>Original DHIS2 option code: 50.</td></tr><tr><td style="white-space:nowrap">dFyqEk5jMQR<a name="ip-group-cs-dFyqEk5jMQR"> </a></td><td>Ayangan-Henanga</td><td>Original DHIS2 option code: 51.</td></tr><tr><td style="white-space:nowrap">bejQlHctlb6<a name="ip-group-cs-bejQlHctlb6"> </a></td><td>Ayta</td><td>Original DHIS2 option code: 52.</td></tr><tr><td style="white-space:nowrap">wtfLeSHIBke<a name="ip-group-cs-wtfLeSHIBke"> </a></td><td>Ayta Magbukon</td><td>Original DHIS2 option code: 53.</td></tr><tr><td style="white-space:nowrap">RdtiOc8h4jH<a name="ip-group-cs-RdtiOc8h4jH"> </a></td><td>Bago</td><td>Original DHIS2 option code: 54.</td></tr><tr><td style="white-space:nowrap">H3SpCuvAeYz<a name="ip-group-cs-H3SpCuvAeYz"> </a></td><td>Bagobo</td><td>Original DHIS2 option code: 55.</td></tr><tr><td style="white-space:nowrap">cqoHI2Qgqyw<a name="ip-group-cs-cqoHI2Qgqyw"> </a></td><td>Bagobo Klata</td><td>Original DHIS2 option code: 56.</td></tr><tr><td style="white-space:nowrap">vfLweEKAQie<a name="ip-group-cs-vfLweEKAQie"> </a></td><td>Bagobo Tagabawa</td><td>Original DHIS2 option code: 57.</td></tr><tr><td style="white-space:nowrap">idzH31vWQIj<a name="ip-group-cs-idzH31vWQIj"> </a></td><td>Bagobo-Klata</td><td>Original DHIS2 option code: 58.</td></tr><tr><td style="white-space:nowrap">dwOsPBsuKoL<a name="ip-group-cs-dwOsPBsuKoL"> </a></td><td>Bagobo-Tagabawa</td><td>Original DHIS2 option code: 59.</td></tr><tr><td style="white-space:nowrap">qjIJfvcrHT5<a name="ip-group-cs-qjIJfvcrHT5"> </a></td><td>Bajau</td><td>Original DHIS2 option code: 60.</td></tr><tr><td style="white-space:nowrap">yS56QTXm1ek<a name="ip-group-cs-yS56QTXm1ek"> </a></td><td>Balangao</td><td>Original DHIS2 option code: 61.</td></tr><tr><td style="white-space:nowrap">lNxfQhicLk1<a name="ip-group-cs-lNxfQhicLk1"> </a></td><td>Balangao-Lias</td><td>Original DHIS2 option code: 62.</td></tr><tr><td style="white-space:nowrap">cztOCMztH6d<a name="ip-group-cs-cztOCMztH6d"> </a></td><td>Baliwon</td><td>Original DHIS2 option code: 63.</td></tr><tr><td style="white-space:nowrap">MRPriFyBfMa<a name="ip-group-cs-MRPriFyBfMa"> </a></td><td>Baliwon-Fiallig/Fialika</td><td>Original DHIS2 option code: 64.</td></tr><tr><td style="white-space:nowrap">E2Pvo4Ys7vq<a name="ip-group-cs-E2Pvo4Ys7vq"> </a></td><td>Baliwon-Gaddang</td><td>Original DHIS2 option code: 65.</td></tr><tr><td style="white-space:nowrap">qkUOEoG17LE<a name="ip-group-cs-qkUOEoG17LE"> </a></td><td>Baliwon-I-Sadanga</td><td>Original DHIS2 option code: 66.</td></tr><tr><td style="white-space:nowrap">RtZrufwBf0N<a name="ip-group-cs-RtZrufwBf0N"> </a></td><td>Baliwon-Miligan</td><td>Original DHIS2 option code: 67.</td></tr><tr><td style="white-space:nowrap">bCkrScwH1QL<a name="ip-group-cs-bCkrScwH1QL"> </a></td><td>Bangon</td><td>Original DHIS2 option code: 68.</td></tr><tr><td style="white-space:nowrap">AF8f8uRWajv<a name="ip-group-cs-AF8f8uRWajv"> </a></td><td>Bangon Mangyan</td><td>Original DHIS2 option code: 69.</td></tr><tr><td style="white-space:nowrap">pJ425ZNr2zd<a name="ip-group-cs-pJ425ZNr2zd"> </a></td><td>Bantoanon</td><td>Original DHIS2 option code: 70.</td></tr><tr><td style="white-space:nowrap">JxRDCYAx3h6<a name="ip-group-cs-JxRDCYAx3h6"> </a></td><td>Bantuanon</td><td>Original DHIS2 option code: 71.</td></tr><tr><td style="white-space:nowrap">ZBavIAafsmq<a name="ip-group-cs-ZBavIAafsmq"> </a></td><td>Banwaon</td><td>Original DHIS2 option code: 72.</td></tr><tr><td style="white-space:nowrap">Jqpf7OsFm0l<a name="ip-group-cs-Jqpf7OsFm0l"> </a></td><td>Banwa-on</td><td>Original DHIS2 option code: 73.</td></tr><tr><td style="white-space:nowrap">FAf4P9c3q5U<a name="ip-group-cs-FAf4P9c3q5U"> </a></td><td>Batak</td><td>Original DHIS2 option code: 74.</td></tr><tr><td style="white-space:nowrap">Kv8U4f89CTA<a name="ip-group-cs-Kv8U4f89CTA"> </a></td><td>Batangan</td><td>Original DHIS2 option code: 75.</td></tr><tr><td style="white-space:nowrap">oIxBXYrUtPi<a name="ip-group-cs-oIxBXYrUtPi"> </a></td><td>Blaan</td><td>Original DHIS2 option code: 76.</td></tr><tr><td style="white-space:nowrap">rcYifoEeg2t<a name="ip-group-cs-rcYifoEeg2t"> </a></td><td>Blaan Manobo</td><td>Original DHIS2 option code: 78.</td></tr><tr><td style="white-space:nowrap">qtoomxZScDV<a name="ip-group-cs-qtoomxZScDV"> </a></td><td>Blaan-Tagakaulo</td><td>Original DHIS2 option code: 79.</td></tr><tr><td style="white-space:nowrap">Pa1iyYwROXL<a name="ip-group-cs-Pa1iyYwROXL"> </a></td><td>Blan and Tboli</td><td>Original DHIS2 option code: 81.</td></tr><tr><td style="white-space:nowrap">PkWTRWrvD9f<a name="ip-group-cs-PkWTRWrvD9f"> </a></td><td>Bontok</td><td>Original DHIS2 option code: 82.</td></tr><tr><td style="white-space:nowrap">cxUTDjmQJaO<a name="ip-group-cs-cxUTDjmQJaO"> </a></td><td>Bontok-Majukayong</td><td>Original DHIS2 option code: 83.</td></tr><tr><td style="white-space:nowrap">trWcVK28qND<a name="ip-group-cs-trWcVK28qND"> </a></td><td>Bugkalot</td><td>Original DHIS2 option code: 84.</td></tr><tr><td style="white-space:nowrap">mmryBpCcWsU<a name="ip-group-cs-mmryBpCcWsU"> </a></td><td>Bugkalot/Ilongot/Egongot</td><td>Original DHIS2 option code: 85.</td></tr><tr><td style="white-space:nowrap">lPIj7eETQ6I<a name="ip-group-cs-lPIj7eETQ6I"> </a></td><td>Buhid</td><td>Original DHIS2 option code: 86.</td></tr><tr><td style="white-space:nowrap">KpZkrsvvH3j<a name="ip-group-cs-KpZkrsvvH3j"> </a></td><td>Buhid Mangyan</td><td>Original DHIS2 option code: 87.</td></tr><tr><td style="white-space:nowrap">ALU7y12UZLb<a name="ip-group-cs-ALU7y12UZLb"> </a></td><td>Buhid Mangyan/Bangon</td><td>Original DHIS2 option code: 88.</td></tr><tr><td style="white-space:nowrap">M0zDRIDtukl<a name="ip-group-cs-M0zDRIDtukl"> </a></td><td>Bukidnon</td><td>Original DHIS2 option code: 89.</td></tr><tr><td style="white-space:nowrap">xITMeQxoBR9<a name="ip-group-cs-xITMeQxoBR9"> </a></td><td>Bukidnon/Magahat</td><td>Original DHIS2 option code: 90.</td></tr><tr><td style="white-space:nowrap">GSDKcPC0Rff<a name="ip-group-cs-GSDKcPC0Rff"> </a></td><td>Bukidnon-Akeanon</td><td>Original DHIS2 option code: 91.</td></tr><tr><td style="white-space:nowrap">tbHyy8kvdiQ<a name="ip-group-cs-tbHyy8kvdiQ"> </a></td><td>Bukidnon-Halowodnon</td><td>Original DHIS2 option code: 92.</td></tr><tr><td style="white-space:nowrap">dQposc01Je3<a name="ip-group-cs-dQposc01Je3"> </a></td><td>Bukidnon-Higaonon</td><td>Original DHIS2 option code: 93.</td></tr><tr><td style="white-space:nowrap">Oe2x5JSHwj8<a name="ip-group-cs-Oe2x5JSHwj8"> </a></td><td>Bukidnon-Iraynon</td><td>Original DHIS2 option code: 94.</td></tr><tr><td style="white-space:nowrap">ll9tqSIsNC8<a name="ip-group-cs-ll9tqSIsNC8"> </a></td><td>Bukidnon-Ituman</td><td>Original DHIS2 option code: 95.</td></tr><tr><td style="white-space:nowrap">wyiRSXG3itO<a name="ip-group-cs-wyiRSXG3itO"> </a></td><td>Bukidnon-Karulanos</td><td>Original DHIS2 option code: 96.</td></tr><tr><td style="white-space:nowrap">i5MYjbqRvEx<a name="ip-group-cs-i5MYjbqRvEx"> </a></td><td>Bukidnon-Magahat</td><td>Original DHIS2 option code: 97.</td></tr><tr><td style="white-space:nowrap">JB3LRKM6MiZ<a name="ip-group-cs-JB3LRKM6MiZ"> </a></td><td>Bukidnon-Pan-Anayon</td><td>Original DHIS2 option code: 98.</td></tr><tr><td style="white-space:nowrap">IagR3tb2Myc<a name="ip-group-cs-IagR3tb2Myc"> </a></td><td>Bukidnon-Pulangiyen</td><td>Original DHIS2 option code: 99.</td></tr><tr><td style="white-space:nowrap">oNkG5rutrVn<a name="ip-group-cs-oNkG5rutrVn"> </a></td><td>Bukidnon-Tagakaolo</td><td>Original DHIS2 option code: 100.</td></tr><tr><td style="white-space:nowrap">Lr0ZgQB0zmA<a name="ip-group-cs-Lr0ZgQB0zmA"> </a></td><td>Bukidnon-Tagoloanon</td><td>Original DHIS2 option code: 101.</td></tr><tr><td style="white-space:nowrap">bYnswtpXVji<a name="ip-group-cs-bYnswtpXVji"> </a></td><td>Bukidnon-Umayamnon</td><td>Original DHIS2 option code: 102.</td></tr><tr><td style="white-space:nowrap">CV0ZDIIO5WI<a name="ip-group-cs-CV0ZDIIO5WI"> </a></td><td>Cagayanen</td><td>Original DHIS2 option code: 103.</td></tr><tr><td style="white-space:nowrap">m8VnU2qtmDr<a name="ip-group-cs-m8VnU2qtmDr"> </a></td><td>Calamianen</td><td>Original DHIS2 option code: 104.</td></tr><tr><td style="white-space:nowrap">BPp9s1lvFWG<a name="ip-group-cs-BPp9s1lvFWG"> </a></td><td>Calinga</td><td>Original DHIS2 option code: 105.</td></tr><tr><td style="white-space:nowrap">M7tCAhVsU81<a name="ip-group-cs-M7tCAhVsU81"> </a></td><td>Cuyonen/Cuyunon</td><td>Original DHIS2 option code: 106.</td></tr><tr><td style="white-space:nowrap">QpKJd5uHqHi<a name="ip-group-cs-QpKJd5uHqHi"> </a></td><td>Diangan</td><td>Original DHIS2 option code: 107.</td></tr><tr><td style="white-space:nowrap">YrdboelYTow<a name="ip-group-cs-YrdboelYTow"> </a></td><td>Dibabawon</td><td>Original DHIS2 option code: 108.</td></tr><tr><td style="white-space:nowrap">nxKm9uf3op6<a name="ip-group-cs-nxKm9uf3op6"> </a></td><td>Dumagat</td><td>Original DHIS2 option code: 109.</td></tr><tr><td style="white-space:nowrap">SFPlfMKq5Wc<a name="ip-group-cs-SFPlfMKq5Wc"> </a></td><td>Dumagat, Remontado</td><td>Original DHIS2 option code: 110.</td></tr><tr><td style="white-space:nowrap">Vf7hJCynAvC<a name="ip-group-cs-Vf7hJCynAvC"> </a></td><td>Dumagat/Remontado</td><td>Original DHIS2 option code: 111.</td></tr><tr><td style="white-space:nowrap">ThHfoCfzx4N<a name="ip-group-cs-ThHfoCfzx4N"> </a></td><td>Dumagat-Edimala</td><td>Original DHIS2 option code: 112.</td></tr><tr><td style="white-space:nowrap">wMxLK1nPJw6<a name="ip-group-cs-wMxLK1nPJw6"> </a></td><td>Dumagat-Kabolowen</td><td>Original DHIS2 option code: 113.</td></tr><tr><td style="white-space:nowrap">uraS9rOEmvL<a name="ip-group-cs-uraS9rOEmvL"> </a></td><td>Dumagat-Tagebolus</td><td>Original DHIS2 option code: 114.</td></tr><tr><td style="white-space:nowrap">NCRaennaltb<a name="ip-group-cs-NCRaennaltb"> </a></td><td>Erumanen Menuvu</td><td>Original DHIS2 option code: 115.</td></tr><tr><td style="white-space:nowrap">WoQtXOxpE0H<a name="ip-group-cs-WoQtXOxpE0H"> </a></td><td>Erumanen ne Menuvu</td><td>Original DHIS2 option code: 116.</td></tr><tr><td style="white-space:nowrap">jLS4Gcrjoq9<a name="ip-group-cs-jLS4Gcrjoq9"> </a></td><td>Eskaya</td><td>Original DHIS2 option code: 117.</td></tr><tr><td style="white-space:nowrap">rFL6TFH4ncR<a name="ip-group-cs-rFL6TFH4ncR"> </a></td><td>Gaddang</td><td>Original DHIS2 option code: 118.</td></tr><tr><td style="white-space:nowrap">Slbjm9cmLBl<a name="ip-group-cs-Slbjm9cmLBl"> </a></td><td>Gubatnon</td><td>Original DHIS2 option code: 119.</td></tr><tr><td style="white-space:nowrap">vRmGUcXhEqf<a name="ip-group-cs-vRmGUcXhEqf"> </a></td><td>Gubatnon Mangyan</td><td>Original DHIS2 option code: 120.</td></tr><tr><td style="white-space:nowrap">z9mB1r5kaEA<a name="ip-group-cs-z9mB1r5kaEA"> </a></td><td>Guiangan</td><td>Original DHIS2 option code: 121.</td></tr><tr><td style="white-space:nowrap">tsCXdMyFFe7<a name="ip-group-cs-tsCXdMyFFe7"> </a></td><td>Guilayon</td><td>Original DHIS2 option code: 122.</td></tr><tr><td style="white-space:nowrap">qjPMDVfEprZ<a name="ip-group-cs-qjPMDVfEprZ"> </a></td><td>Hanunuo Mangyan</td><td>Original DHIS2 option code: 123.</td></tr><tr><td style="white-space:nowrap">P2fe4EMd0yv<a name="ip-group-cs-P2fe4EMd0yv"> </a></td><td>Higaonon</td><td>Original DHIS2 option code: 124.</td></tr><tr><td style="white-space:nowrap">lg04oPAU883<a name="ip-group-cs-lg04oPAU883"> </a></td><td>Higa-onon</td><td>Original DHIS2 option code: 125.</td></tr><tr><td style="white-space:nowrap">iqTlYtcGYH9<a name="ip-group-cs-iqTlYtcGYH9"> </a></td><td>Higaonon/Higa-onon</td><td>Original DHIS2 option code: 126.</td></tr><tr><td style="white-space:nowrap">kP0f9H6QaGz<a name="ip-group-cs-kP0f9H6QaGz"> </a></td><td>Higaonon-Tagoloanon</td><td>Original DHIS2 option code: 127.</td></tr><tr><td style="white-space:nowrap">JjPWC6tRkL5<a name="ip-group-cs-JjPWC6tRkL5"> </a></td><td>Ibaloi</td><td>Original DHIS2 option code: 128.</td></tr><tr><td style="white-space:nowrap">PtBa57hC47P<a name="ip-group-cs-PtBa57hC47P"> </a></td><td>Ibaloy</td><td>Original DHIS2 option code: 129.</td></tr><tr><td style="white-space:nowrap">vP7gLrQOK2l<a name="ip-group-cs-vP7gLrQOK2l"> </a></td><td>Ibanag</td><td>Original DHIS2 option code: 130.</td></tr><tr><td style="white-space:nowrap">ZyFLurrqnOq<a name="ip-group-cs-ZyFLurrqnOq"> </a></td><td>Ibangad</td><td>Original DHIS2 option code: 131.</td></tr><tr><td style="white-space:nowrap">YQNH8RybF87<a name="ip-group-cs-YQNH8RybF87"> </a></td><td>Ibatan</td><td>Original DHIS2 option code: 132.</td></tr><tr><td style="white-space:nowrap">HVZHHIOrcST<a name="ip-group-cs-HVZHHIOrcST"> </a></td><td>Ibukid</td><td>Original DHIS2 option code: 133.</td></tr><tr><td style="white-space:nowrap">nxYskGA8CvV<a name="ip-group-cs-nxYskGA8CvV"> </a></td><td>Ifugao</td><td>Original DHIS2 option code: 134.</td></tr><tr><td style="white-space:nowrap">OwDKObZ436q<a name="ip-group-cs-OwDKObZ436q"> </a></td><td>Ikalahan</td><td>Original DHIS2 option code: 135.</td></tr><tr><td style="white-space:nowrap">WJUnBvd2EQm<a name="ip-group-cs-WJUnBvd2EQm"> </a></td><td>Ilongot</td><td>Original DHIS2 option code: 136.</td></tr><tr><td style="white-space:nowrap">pTsJ7B5Hr9Q<a name="ip-group-cs-pTsJ7B5Hr9Q"> </a></td><td>Ilubo</td><td>Original DHIS2 option code: 137.</td></tr><tr><td style="white-space:nowrap">JT2kA7eXsWV<a name="ip-group-cs-JT2kA7eXsWV"> </a></td><td>Imalawa</td><td>Original DHIS2 option code: 138.</td></tr><tr><td style="white-space:nowrap">feEcjHb6z1N<a name="ip-group-cs-feEcjHb6z1N"> </a></td><td>Ingajan-Isneg</td><td>Original DHIS2 option code: 139.</td></tr><tr><td style="white-space:nowrap">Ni1XUVaoHDc<a name="ip-group-cs-Ni1XUVaoHDc"> </a></td><td>Iraya Mangyan</td><td>Original DHIS2 option code: 140.</td></tr><tr><td style="white-space:nowrap">apMG4eTxImG<a name="ip-group-cs-apMG4eTxImG"> </a></td><td>Iraya-Mangyan</td><td>Original DHIS2 option code: 141.</td></tr><tr><td style="white-space:nowrap">cgdsEgpBlWY<a name="ip-group-cs-cgdsEgpBlWY"> </a></td><td>Iraynon-Bukidnon</td><td>Original DHIS2 option code: 142.</td></tr><tr><td style="white-space:nowrap">dUmvorqr0IL<a name="ip-group-cs-dUmvorqr0IL"> </a></td><td>Isinai</td><td>Original DHIS2 option code: 143.</td></tr><tr><td style="white-space:nowrap">I5i94IVJfUA<a name="ip-group-cs-I5i94IVJfUA"> </a></td><td>Isnag</td><td>Original DHIS2 option code: 144.</td></tr><tr><td style="white-space:nowrap">lQ0HgrHgqKn<a name="ip-group-cs-lQ0HgrHgqKn"> </a></td><td>Isneg</td><td>Original DHIS2 option code: 145.</td></tr><tr><td style="white-space:nowrap">SzJra932m0n<a name="ip-group-cs-SzJra932m0n"> </a></td><td>Isneg/Isnag</td><td>Original DHIS2 option code: 146.</td></tr><tr><td style="white-space:nowrap">YKCuwDqB7tj<a name="ip-group-cs-YKCuwDqB7tj"> </a></td><td>Itawes</td><td>Original DHIS2 option code: 147.</td></tr><tr><td style="white-space:nowrap">X8G8K3S8ymv<a name="ip-group-cs-X8G8K3S8ymv"> </a></td><td>Itneg</td><td>Original DHIS2 option code: 148.</td></tr><tr><td style="white-space:nowrap">VN2LdITu8kU<a name="ip-group-cs-VN2LdITu8kU"> </a></td><td>Itneg/Tinguian</td><td>Original DHIS2 option code: 149.</td></tr><tr><td style="white-space:nowrap">TrSQUDrwocs<a name="ip-group-cs-TrSQUDrwocs"> </a></td><td>Itneg/Tinguian-Adasen</td><td>Original DHIS2 option code: 150.</td></tr><tr><td style="white-space:nowrap">MgOF5XE0BKS<a name="ip-group-cs-MgOF5XE0BKS"> </a></td><td>Itneg/Tinguian-Balatok</td><td>Original DHIS2 option code: 151.</td></tr><tr><td style="white-space:nowrap">puifWPVEXas<a name="ip-group-cs-puifWPVEXas"> </a></td><td>Itneg/Tinguian-Banao</td><td>Original DHIS2 option code: 152.</td></tr><tr><td style="white-space:nowrap">CRpOKzEudNU<a name="ip-group-cs-CRpOKzEudNU"> </a></td><td>Itneg/Tinguian-Belwang</td><td>Original DHIS2 option code: 153.</td></tr><tr><td style="white-space:nowrap">MRLr2sEJIcd<a name="ip-group-cs-MRLr2sEJIcd"> </a></td><td>Itneg/Tinguian-Binongan</td><td>Original DHIS2 option code: 154.</td></tr><tr><td style="white-space:nowrap">R59iz3hn7ye<a name="ip-group-cs-R59iz3hn7ye"> </a></td><td>Itneg/Tinguian-Gubang</td><td>Original DHIS2 option code: 155.</td></tr><tr><td style="white-space:nowrap">iC0y5haK6Po<a name="ip-group-cs-iC0y5haK6Po"> </a></td><td>Itneg/Tinguian-Illaud</td><td>Original DHIS2 option code: 156.</td></tr><tr><td style="white-space:nowrap">t2AQwJord0D<a name="ip-group-cs-t2AQwJord0D"> </a></td><td>Itneg/Tinguian-Inlaud</td><td>Original DHIS2 option code: 157.</td></tr><tr><td style="white-space:nowrap">ysXvXPmRqXZ<a name="ip-group-cs-ysXvXPmRqXZ"> </a></td><td>Itneg/Tinguian-Mabaka</td><td>Original DHIS2 option code: 158.</td></tr><tr><td style="white-space:nowrap">KGm4le9VSgX<a name="ip-group-cs-KGm4le9VSgX"> </a></td><td>Itneg/Tinguian-Maeng</td><td>Original DHIS2 option code: 159.</td></tr><tr><td style="white-space:nowrap">LOYBo1AKUr0<a name="ip-group-cs-LOYBo1AKUr0"> </a></td><td>Itneg/Tinguian-Masadiit</td><td>Original DHIS2 option code: 160.</td></tr><tr><td style="white-space:nowrap">yeFVGxLyvHw<a name="ip-group-cs-yeFVGxLyvHw"> </a></td><td>Itneg/Tinguian-Muyadan</td><td>Original DHIS2 option code: 161.</td></tr><tr><td style="white-space:nowrap">krGOlBRTl6b<a name="ip-group-cs-krGOlBRTl6b"> </a></td><td>Ivatan</td><td>Original DHIS2 option code: 162.</td></tr><tr><td style="white-space:nowrap">FxGh9alQ1NY<a name="ip-group-cs-FxGh9alQ1NY"> </a></td><td>Iwak</td><td>Original DHIS2 option code: 163.</td></tr><tr><td style="white-space:nowrap">Jrj7veWBS3w<a name="ip-group-cs-Jrj7veWBS3w"> </a></td><td>Kabayukan</td><td>Original DHIS2 option code: 164.</td></tr><tr><td style="white-space:nowrap">QPIemxUnXbd<a name="ip-group-cs-QPIemxUnXbd"> </a></td><td>Kabihug</td><td>Original DHIS2 option code: 165.</td></tr><tr><td style="white-space:nowrap">b9KD3WB17zI<a name="ip-group-cs-b9KD3WB17zI"> </a></td><td>Kabihug/Manide</td><td>Original DHIS2 option code: 166.</td></tr><tr><td style="white-space:nowrap">tofOCBM4P1V<a name="ip-group-cs-tofOCBM4P1V"> </a></td><td>Kagan</td><td>Original DHIS2 option code: 167.</td></tr><tr><td style="white-space:nowrap">gzG3mjTdrsT<a name="ip-group-cs-gzG3mjTdrsT"> </a></td><td>Kagan / Kalagan (Muslim)</td><td>Original DHIS2 option code: 168.</td></tr><tr><td style="white-space:nowrap">fXDvkviimr8<a name="ip-group-cs-fXDvkviimr8"> </a></td><td>Kailawan/Kaylawan</td><td>Original DHIS2 option code: 169.</td></tr><tr><td style="white-space:nowrap">wNjDHhOtV0J<a name="ip-group-cs-wNjDHhOtV0J"> </a></td><td>Kalanguya</td><td>Original DHIS2 option code: 170.</td></tr><tr><td style="white-space:nowrap">ZREL4TkRkTn<a name="ip-group-cs-ZREL4TkRkTn"> </a></td><td>Kalanguya-Ikalahan</td><td>Original DHIS2 option code: 171.</td></tr><tr><td style="white-space:nowrap">b8wHWyipfTJ<a name="ip-group-cs-b8wHWyipfTJ"> </a></td><td>Kalanguya-Yattuka</td><td>Original DHIS2 option code: 172.</td></tr><tr><td style="white-space:nowrap">dVw7v4t4qFJ<a name="ip-group-cs-dVw7v4t4qFJ"> </a></td><td>Kalibugan</td><td>Original DHIS2 option code: 173.</td></tr><tr><td style="white-space:nowrap">Qnyl9zbjUk4<a name="ip-group-cs-Qnyl9zbjUk4"> </a></td><td>Kalinga</td><td>Original DHIS2 option code: 174.</td></tr><tr><td style="white-space:nowrap">qqIcoNyhRl5<a name="ip-group-cs-qqIcoNyhRl5"> </a></td><td>Kalinga-Ab-abaan</td><td>Original DHIS2 option code: 175.</td></tr><tr><td style="white-space:nowrap">ZYdzG5MUUGa<a name="ip-group-cs-ZYdzG5MUUGa"> </a></td><td>Kalinga-Ableg/Dalupa</td><td>Original DHIS2 option code: 176.</td></tr><tr><td style="white-space:nowrap">QoDftqNLDqi<a name="ip-group-cs-QoDftqNLDqi"> </a></td><td>Kalinga-Aciga</td><td>Original DHIS2 option code: 177.</td></tr><tr><td style="white-space:nowrap">QWK5nqdFcSf<a name="ip-group-cs-QWK5nqdFcSf"> </a></td><td>Kalinga-Ammacian</td><td>Original DHIS2 option code: 178.</td></tr><tr><td style="white-space:nowrap">dFTC6rJar2F<a name="ip-group-cs-dFTC6rJar2F"> </a></td><td>Kalinga-Balatoc</td><td>Original DHIS2 option code: 179.</td></tr><tr><td style="white-space:nowrap">JwXJ0zicUP7<a name="ip-group-cs-JwXJ0zicUP7"> </a></td><td>Kalinga-Balinciagao</td><td>Original DHIS2 option code: 180.</td></tr><tr><td style="white-space:nowrap">jTAiTEFF1Lo<a name="ip-group-cs-jTAiTEFF1Lo"> </a></td><td>Kalinga-Ballayangan</td><td>Original DHIS2 option code: 181.</td></tr><tr><td style="white-space:nowrap">KudgOuS1syu<a name="ip-group-cs-KudgOuS1syu"> </a></td><td>Kalinga-Banao</td><td>Original DHIS2 option code: 182.</td></tr><tr><td style="white-space:nowrap">GVK8pCg91k6<a name="ip-group-cs-GVK8pCg91k6"> </a></td><td>Kalinga-Bangad</td><td>Original DHIS2 option code: 183.</td></tr><tr><td style="white-space:nowrap">Ai9oB2ir99b<a name="ip-group-cs-Ai9oB2ir99b"> </a></td><td>Kalinga-Basao</td><td>Original DHIS2 option code: 184.</td></tr><tr><td style="white-space:nowrap">yikWHJIT4OF<a name="ip-group-cs-yikWHJIT4OF"> </a></td><td>Kalinga-Biga</td><td>Original DHIS2 option code: 185.</td></tr><tr><td style="white-space:nowrap">vgnzYwadNIW<a name="ip-group-cs-vgnzYwadNIW"> </a></td><td>Kalinga-Buaya</td><td>Original DHIS2 option code: 186.</td></tr><tr><td style="white-space:nowrap">CliK2kBBElP<a name="ip-group-cs-CliK2kBBElP"> </a></td><td>Kalinga-Butbut</td><td>Original DHIS2 option code: 187.</td></tr><tr><td style="white-space:nowrap">EICFMT89ZfB<a name="ip-group-cs-EICFMT89ZfB"> </a></td><td>Kalinga-Cagaluan</td><td>Original DHIS2 option code: 188.</td></tr><tr><td style="white-space:nowrap">zK6QtMwG8vn<a name="ip-group-cs-zK6QtMwG8vn"> </a></td><td>Kalinga-Culminga</td><td>Original DHIS2 option code: 189.</td></tr><tr><td style="white-space:nowrap">VJKG6JqOjYl<a name="ip-group-cs-VJKG6JqOjYl"> </a></td><td>Kalinga-Dacalan</td><td>Original DHIS2 option code: 190.</td></tr><tr><td style="white-space:nowrap">nhtadrjgoJF<a name="ip-group-cs-nhtadrjgoJF"> </a></td><td>Kalinga-Dallac</td><td>Original DHIS2 option code: 191.</td></tr><tr><td style="white-space:nowrap">zU1VFz1Ss78<a name="ip-group-cs-zU1VFz1Ss78"> </a></td><td>Kalinga-Dananao</td><td>Original DHIS2 option code: 192.</td></tr><tr><td style="white-space:nowrap">e4DQiMzbIYQ<a name="ip-group-cs-e4DQiMzbIYQ"> </a></td><td>Kalinga-Dangtalan</td><td>Original DHIS2 option code: 193.</td></tr><tr><td style="white-space:nowrap">n8NKwHAGuWS<a name="ip-group-cs-n8NKwHAGuWS"> </a></td><td>Kalinga-Dao-Angan</td><td>Original DHIS2 option code: 194.</td></tr><tr><td style="white-space:nowrap">LRMZ3nIBFRk<a name="ip-group-cs-LRMZ3nIBFRk"> </a></td><td>Kalinga-Dugpa</td><td>Original DHIS2 option code: 195.</td></tr><tr><td style="white-space:nowrap">J6PqmQg1aMs<a name="ip-group-cs-J6PqmQg1aMs"> </a></td><td>Kalinga-Gaang</td><td>Original DHIS2 option code: 196.</td></tr><tr><td style="white-space:nowrap">AYWvKPAWbBR<a name="ip-group-cs-AYWvKPAWbBR"> </a></td><td>Kalinga-Gaddang</td><td>Original DHIS2 option code: 197.</td></tr><tr><td style="white-space:nowrap">FzBZ6Cp5oS7<a name="ip-group-cs-FzBZ6Cp5oS7"> </a></td><td>Kalinga-Gubang</td><td>Original DHIS2 option code: 198.</td></tr><tr><td style="white-space:nowrap">beAvTx3ulAW<a name="ip-group-cs-beAvTx3ulAW"> </a></td><td>Kalinga-Guilayon</td><td>Original DHIS2 option code: 199.</td></tr><tr><td style="white-space:nowrap">pkCK4eULCGv<a name="ip-group-cs-pkCK4eULCGv"> </a></td><td>Kalinga-Guina-ang</td><td>Original DHIS2 option code: 200.</td></tr><tr><td style="white-space:nowrap">Rv4Vx3zV6dN<a name="ip-group-cs-Rv4Vx3zV6dN"> </a></td><td>Kalinga-Limos</td><td>Original DHIS2 option code: 201.</td></tr><tr><td style="white-space:nowrap">c1NStuet9o6<a name="ip-group-cs-c1NStuet9o6"> </a></td><td>Kalinga-Lubo</td><td>Original DHIS2 option code: 202.</td></tr><tr><td style="white-space:nowrap">WKqVGQhJ7gC<a name="ip-group-cs-WKqVGQhJ7gC"> </a></td><td>Kalinga-Lubuagan</td><td>Original DHIS2 option code: 203.</td></tr><tr><td style="white-space:nowrap">jvXbZuWm1Ft<a name="ip-group-cs-jvXbZuWm1Ft"> </a></td><td>Kalinga-Mabaca</td><td>Original DHIS2 option code: 204.</td></tr><tr><td style="white-space:nowrap">eoLDrrPuKfv<a name="ip-group-cs-eoLDrrPuKfv"> </a></td><td>Kalinga-Mabongtot</td><td>Original DHIS2 option code: 205.</td></tr><tr><td style="white-space:nowrap">vXQ91ifCl4X<a name="ip-group-cs-vXQ91ifCl4X"> </a></td><td>Kalinga-Magaogao</td><td>Original DHIS2 option code: 206.</td></tr><tr><td style="white-space:nowrap">dGdlypEsO2l<a name="ip-group-cs-dGdlypEsO2l"> </a></td><td>Kalinga-Malbong</td><td>Original DHIS2 option code: 207.</td></tr><tr><td style="white-space:nowrap">SDPJvNAIM7S<a name="ip-group-cs-SDPJvNAIM7S"> </a></td><td>Kalinga-Mangali</td><td>Original DHIS2 option code: 208.</td></tr><tr><td style="white-space:nowrap">Sj4CbmIIx1m<a name="ip-group-cs-Sj4CbmIIx1m"> </a></td><td>Kalinga-Minanga</td><td>Original DHIS2 option code: 209.</td></tr><tr><td style="white-space:nowrap">YxQchBvh06Z<a name="ip-group-cs-YxQchBvh06Z"> </a></td><td>Kalinga-Nanong</td><td>Original DHIS2 option code: 210.</td></tr><tr><td style="white-space:nowrap">uR5Fo6D1M1W<a name="ip-group-cs-uR5Fo6D1M1W"> </a></td><td>Kalinga-Pangol</td><td>Original DHIS2 option code: 211.</td></tr><tr><td style="white-space:nowrap">ydP8u15dw4v<a name="ip-group-cs-ydP8u15dw4v"> </a></td><td>Kalinga-Pinukpuk</td><td>Original DHIS2 option code: 212.</td></tr><tr><td style="white-space:nowrap">DP2EKJM3BrK<a name="ip-group-cs-DP2EKJM3BrK"> </a></td><td>Kalinga-Poswoy</td><td>Original DHIS2 option code: 213.</td></tr><tr><td style="white-space:nowrap">jVZt9TJyJQb<a name="ip-group-cs-jVZt9TJyJQb"> </a></td><td>Kalinga-Salegseg</td><td>Original DHIS2 option code: 214.</td></tr><tr><td style="white-space:nowrap">fOb3jVmGNZ3<a name="ip-group-cs-fOb3jVmGNZ3"> </a></td><td>Kalinga-Sumadel</td><td>Original DHIS2 option code: 215.</td></tr><tr><td style="white-space:nowrap">TXKI7hTLZhC<a name="ip-group-cs-TXKI7hTLZhC"> </a></td><td>Kalinga-Taloctoc</td><td>Original DHIS2 option code: 216.</td></tr><tr><td style="white-space:nowrap">BwsthNqkdy5<a name="ip-group-cs-BwsthNqkdy5"> </a></td><td>Kalinga-Tanglag</td><td>Original DHIS2 option code: 217.</td></tr><tr><td style="white-space:nowrap">QkFLAX5sTim<a name="ip-group-cs-QkFLAX5sTim"> </a></td><td>Kalinga-Tobog</td><td>Original DHIS2 option code: 218.</td></tr><tr><td style="white-space:nowrap">MjMJujpg1oE<a name="ip-group-cs-MjMJujpg1oE"> </a></td><td>Kalinga-Tongrayan</td><td>Original DHIS2 option code: 219.</td></tr><tr><td style="white-space:nowrap">jr9cNxdCcLW<a name="ip-group-cs-jr9cNxdCcLW"> </a></td><td>Kalinga-Tulgao</td><td>Original DHIS2 option code: 220.</td></tr><tr><td style="white-space:nowrap">wn2Xz2MYxFI<a name="ip-group-cs-wn2Xz2MYxFI"> </a></td><td>Kalinga-Uma</td><td>Original DHIS2 option code: 221.</td></tr><tr><td style="white-space:nowrap">kc23tzE2vm0<a name="ip-group-cs-kc23tzE2vm0"> </a></td><td>Kamiguin</td><td>Original DHIS2 option code: 222.</td></tr><tr><td style="white-space:nowrap">ScDrfZCjHwC<a name="ip-group-cs-ScDrfZCjHwC"> </a></td><td>Kankanaey</td><td>Original DHIS2 option code: 223.</td></tr><tr><td style="white-space:nowrap">hwQDvj2m1AB<a name="ip-group-cs-hwQDvj2m1AB"> </a></td><td>Kankana-ey</td><td>Original DHIS2 option code: 224.</td></tr><tr><td style="white-space:nowrap">H0eTw6kvcsw<a name="ip-group-cs-H0eTw6kvcsw"> </a></td><td>Kankanaey-Hakki</td><td>Original DHIS2 option code: 225.</td></tr><tr><td style="white-space:nowrap">sdwgdmxqfkB<a name="ip-group-cs-sdwgdmxqfkB"> </a></td><td>Karao</td><td>Original DHIS2 option code: 226.</td></tr><tr><td style="white-space:nowrap">aUTXtlBwUML<a name="ip-group-cs-aUTXtlBwUML"> </a></td><td>Karulano</td><td>Original DHIS2 option code: 227.</td></tr><tr><td style="white-space:nowrap">q0euoHOASsd<a name="ip-group-cs-q0euoHOASsd"> </a></td><td>Kaunana</td><td>Original DHIS2 option code: 228.</td></tr><tr><td style="white-space:nowrap">o3JTYmJIHtL<a name="ip-group-cs-o3JTYmJIHtL"> </a></td><td>Kolibugan</td><td>Original DHIS2 option code: 229.</td></tr><tr><td style="white-space:nowrap">TAsxgvsdj4C<a name="ip-group-cs-TAsxgvsdj4C"> </a></td><td>Lambanguian</td><td>Original DHIS2 option code: 230.</td></tr><tr><td style="white-space:nowrap">oPT8bcCjz38<a name="ip-group-cs-oPT8bcCjz38"> </a></td><td>Langilan</td><td>Original DHIS2 option code: 231.</td></tr><tr><td style="white-space:nowrap">m0MPPorrkTu<a name="ip-group-cs-m0MPPorrkTu"> </a></td><td>lchbayat-Ivatan</td><td>Original DHIS2 option code: 232.</td></tr><tr><td style="white-space:nowrap">oczwg1MH53m<a name="ip-group-cs-oczwg1MH53m"> </a></td><td>Magahats</td><td>Original DHIS2 option code: 233.</td></tr><tr><td style="white-space:nowrap">ZcugNot3tXE<a name="ip-group-cs-ZcugNot3tXE"> </a></td><td>Magkunana</td><td>Original DHIS2 option code: 234.</td></tr><tr><td style="white-space:nowrap">JzeRAzo526d<a name="ip-group-cs-JzeRAzo526d"> </a></td><td>Malaueg</td><td>Original DHIS2 option code: 235.</td></tr><tr><td style="white-space:nowrap">Sch46pCPgmx<a name="ip-group-cs-Sch46pCPgmx"> </a></td><td>Mamanwa</td><td>Original DHIS2 option code: 236.</td></tr><tr><td style="white-space:nowrap">jXARyIsPfrV<a name="ip-group-cs-jXARyIsPfrV"> </a></td><td>Mandaya</td><td>Original DHIS2 option code: 237.</td></tr><tr><td style="white-space:nowrap">ehFVEH5QZmt<a name="ip-group-cs-ehFVEH5QZmt"> </a></td><td>Mandaya-Mansaka</td><td>Original DHIS2 option code: 238.</td></tr><tr><td style="white-space:nowrap">XHeAf8t4zJF<a name="ip-group-cs-XHeAf8t4zJF"> </a></td><td>Mangguangan</td><td>Original DHIS2 option code: 239.</td></tr><tr><td style="white-space:nowrap">rHLUEftxCgh<a name="ip-group-cs-rHLUEftxCgh"> </a></td><td>Mangyan</td><td>Original DHIS2 option code: 240.</td></tr><tr><td style="white-space:nowrap">sN1J5TXRfmt<a name="ip-group-cs-sN1J5TXRfmt"> </a></td><td>Mangyan-Alangan</td><td>Original DHIS2 option code: 241.</td></tr><tr><td style="white-space:nowrap">wUMFS1qpxLs<a name="ip-group-cs-wUMFS1qpxLs"> </a></td><td>Manobo/Manubo</td><td>Original DHIS2 option code: 242.</td></tr><tr><td style="white-space:nowrap">XyRdXSWHH1k<a name="ip-group-cs-XyRdXSWHH1k"> </a></td><td>Manobo &amp; Mamanwa</td><td>Original DHIS2 option code: 243.</td></tr><tr><td style="white-space:nowrap">qTdglgOpafm<a name="ip-group-cs-qTdglgOpafm"> </a></td><td>Manobo &amp; Mandaya</td><td>Original DHIS2 option code: 244.</td></tr><tr><td style="white-space:nowrap">NPwhvKA4fi4<a name="ip-group-cs-NPwhvKA4fi4"> </a></td><td>Manobo &amp; Tagaarog</td><td>Original DHIS2 option code: 245.</td></tr><tr><td style="white-space:nowrap">QKz3qSRs9EY<a name="ip-group-cs-QKz3qSRs9EY"> </a></td><td>Manobo Dulangan</td><td>Original DHIS2 option code: 246.</td></tr><tr><td style="white-space:nowrap">Ch31C8kGo6n<a name="ip-group-cs-Ch31C8kGo6n"> </a></td><td>Manobo Higaonon</td><td>Original DHIS2 option code: 247.</td></tr><tr><td style="white-space:nowrap">cjf2QZMMudg<a name="ip-group-cs-cjf2QZMMudg"> </a></td><td>Manobo/Mamanwa</td><td>Original DHIS2 option code: 248.</td></tr><tr><td style="white-space:nowrap">ZRMg1rFOzV9<a name="ip-group-cs-ZRMg1rFOzV9"> </a></td><td>Manobo-Aromanon</td><td>Original DHIS2 option code: 249.</td></tr><tr><td style="white-space:nowrap">lM44ipPFAjE<a name="ip-group-cs-lM44ipPFAjE"> </a></td><td>Manobo-Ata</td><td>Original DHIS2 option code: 250.</td></tr><tr><td style="white-space:nowrap">bF1d1uuSxl5<a name="ip-group-cs-bF1d1uuSxl5"> </a></td><td>Manobo-Blit</td><td>Original DHIS2 option code: 251.</td></tr><tr><td style="white-space:nowrap">Es6Mt44qAce<a name="ip-group-cs-Es6Mt44qAce"> </a></td><td>Manobo-Blit-Tasaday</td><td>Original DHIS2 option code: 252.</td></tr><tr><td style="white-space:nowrap">EhpdTku2Jsa<a name="ip-group-cs-EhpdTku2Jsa"> </a></td><td>Manobo-Dulangan</td><td>Original DHIS2 option code: 253.</td></tr><tr><td style="white-space:nowrap">uj1p4gKGvi3<a name="ip-group-cs-uj1p4gKGvi3"> </a></td><td>Manobo-Dulungan-Lambangian</td><td>Original DHIS2 option code: 254.</td></tr><tr><td style="white-space:nowrap">XsNbzI1NsjM<a name="ip-group-cs-XsNbzI1NsjM"> </a></td><td>Manobo-Dunggoanon</td><td>Original DHIS2 option code: 255.</td></tr><tr><td style="white-space:nowrap">dBkULIwvoFW<a name="ip-group-cs-dBkULIwvoFW"> </a></td><td>Manobo-Kirenteken</td><td>Original DHIS2 option code: 256.</td></tr><tr><td style="white-space:nowrap">QT24VS8J2u9<a name="ip-group-cs-QT24VS8J2u9"> </a></td><td>Manobo-Kirenteken-Ilantungon</td><td>Original DHIS2 option code: 257.</td></tr><tr><td style="white-space:nowrap">Cb49npZa7Wt<a name="ip-group-cs-Cb49npZa7Wt"> </a></td><td>Manobo-Kulamanen</td><td>Original DHIS2 option code: 258.</td></tr><tr><td style="white-space:nowrap">M8gHkRqE48t<a name="ip-group-cs-M8gHkRqE48t"> </a></td><td>Manobo-Pulangiyon</td><td>Original DHIS2 option code: 259.</td></tr><tr><td style="white-space:nowrap">VxWYDpjFtGt<a name="ip-group-cs-VxWYDpjFtGt"> </a></td><td>Manobo-Pulanguihon</td><td>Original DHIS2 option code: 260.</td></tr><tr><td style="white-space:nowrap">qBeHnWGC3fP<a name="ip-group-cs-qBeHnWGC3fP"> </a></td><td>Mansaka</td><td>Original DHIS2 option code: 261.</td></tr><tr><td style="white-space:nowrap">mjbOPbFQbbE<a name="ip-group-cs-mjbOPbFQbbE"> </a></td><td>Maranao</td><td>Original DHIS2 option code: 262.</td></tr><tr><td style="white-space:nowrap">yPzRRj4eNtb<a name="ip-group-cs-yPzRRj4eNtb"> </a></td><td>Matigsalog</td><td>Original DHIS2 option code: 263.</td></tr><tr><td style="white-space:nowrap">OYS6zmGkq6D<a name="ip-group-cs-OYS6zmGkq6D"> </a></td><td>Matigsalug-Manobo</td><td>Original DHIS2 option code: 264.</td></tr><tr><td style="white-space:nowrap">CjwTobV3zl1<a name="ip-group-cs-CjwTobV3zl1"> </a></td><td>Obo-Manuvu</td><td>Original DHIS2 option code: 265.</td></tr><tr><td style="white-space:nowrap">RuoiKWsuBEE<a name="ip-group-cs-RuoiKWsuBEE"> </a></td><td>Obo-Menuvu</td><td>Original DHIS2 option code: 266.</td></tr><tr><td style="white-space:nowrap">FnvdQ49oWSi<a name="ip-group-cs-FnvdQ49oWSi"> </a></td><td>Obo-Monuvu</td><td>Original DHIS2 option code: 267.</td></tr><tr><td style="white-space:nowrap">DxpAlCknNAI<a name="ip-group-cs-DxpAlCknNAI"> </a></td><td>Obu-Manuvu</td><td>Original DHIS2 option code: 268.</td></tr><tr><td style="white-space:nowrap">sEx1x0ni8tV<a name="ip-group-cs-sEx1x0ni8tV"> </a></td><td>Pala'wan</td><td>Original DHIS2 option code: 269.</td></tr><tr><td style="white-space:nowrap">Z6MxYBebnKj<a name="ip-group-cs-Z6MxYBebnKj"> </a></td><td>Palawan-o</td><td>Original DHIS2 option code: 270.</td></tr><tr><td style="white-space:nowrap">cyDOgi3QmOz<a name="ip-group-cs-cyDOgi3QmOz"> </a></td><td>Palawan-O-Ken-ey</td><td>Original DHIS2 option code: 271.</td></tr><tr><td style="white-space:nowrap">npc17aWCNyC<a name="ip-group-cs-npc17aWCNyC"> </a></td><td>Palawan-O-Tao't-Bato</td><td>Original DHIS2 option code: 272.</td></tr><tr><td style="white-space:nowrap">gHQ3mgGzvjU<a name="ip-group-cs-gHQ3mgGzvjU"> </a></td><td>Panay Bukidnon</td><td>Original DHIS2 option code: 273.</td></tr><tr><td style="white-space:nowrap">UO41IxRFocU<a name="ip-group-cs-UO41IxRFocU"> </a></td><td>Pan-Ayanon</td><td>Original DHIS2 option code: 274.</td></tr><tr><td style="white-space:nowrap">axZfX8wyrh1<a name="ip-group-cs-axZfX8wyrh1"> </a></td><td>Panay-Bukidnon</td><td>Original DHIS2 option code: 275.</td></tr><tr><td style="white-space:nowrap">dfrvAnvIJjf<a name="ip-group-cs-dfrvAnvIJjf"> </a></td><td>Panay-Bukidnon/Sulod</td><td>Original DHIS2 option code: 276.</td></tr><tr><td style="white-space:nowrap">H4XLl3MdF1u<a name="ip-group-cs-H4XLl3MdF1u"> </a></td><td>Parananum</td><td>Original DHIS2 option code: 277.</td></tr><tr><td style="white-space:nowrap">qt3crgH1Si8<a name="ip-group-cs-qt3crgH1Si8"> </a></td><td>Ratagnon</td><td>Original DHIS2 option code: 278.</td></tr><tr><td style="white-space:nowrap">ciRorWpIDVO<a name="ip-group-cs-ciRorWpIDVO"> </a></td><td>Ratagnon Mangyan</td><td>Original DHIS2 option code: 279.</td></tr><tr><td style="white-space:nowrap">yyVDeRJNzzA<a name="ip-group-cs-yyVDeRJNzzA"> </a></td><td>Sama</td><td>Original DHIS2 option code: 280.</td></tr><tr><td style="white-space:nowrap">zCs1FNdYe8M<a name="ip-group-cs-zCs1FNdYe8M"> </a></td><td>Sama Bangingi</td><td>Original DHIS2 option code: 281.</td></tr><tr><td style="white-space:nowrap">iazjpV1fTn2<a name="ip-group-cs-iazjpV1fTn2"> </a></td><td>Samal</td><td>Original DHIS2 option code: 282.</td></tr><tr><td style="white-space:nowrap">ZFbhTBz9k8W<a name="ip-group-cs-ZFbhTBz9k8W"> </a></td><td>Sibuyan Mangyan-Tagabukid</td><td>Original DHIS2 option code: 283.</td></tr><tr><td style="white-space:nowrap">jupXnYaWH4b<a name="ip-group-cs-jupXnYaWH4b"> </a></td><td>Sibuyan Manyan Tagabukid</td><td>Original DHIS2 option code: 284.</td></tr><tr><td style="white-space:nowrap">QXjQmdHcuyv<a name="ip-group-cs-QXjQmdHcuyv"> </a></td><td>Sibuyan-Mangyan</td><td>Original DHIS2 option code: 285.</td></tr><tr><td style="white-space:nowrap">nbQ9wA5P5PO<a name="ip-group-cs-nbQ9wA5P5PO"> </a></td><td>Subanen</td><td>Original DHIS2 option code: 286.</td></tr><tr><td style="white-space:nowrap">LmrEk4py7Xh<a name="ip-group-cs-LmrEk4py7Xh"> </a></td><td>Subanen/Subanon</td><td>Original DHIS2 option code: 287.</td></tr><tr><td style="white-space:nowrap">Dy6p1qIJmqy<a name="ip-group-cs-Dy6p1qIJmqy"> </a></td><td>Subanon</td><td>Original DHIS2 option code: 288.</td></tr><tr><td style="white-space:nowrap">CNwRZQZRR0C<a name="ip-group-cs-CNwRZQZRR0C"> </a></td><td>Tadyawan</td><td>Original DHIS2 option code: 289.</td></tr><tr><td style="white-space:nowrap">MZhW6KaWoSG<a name="ip-group-cs-MZhW6KaWoSG"> </a></td><td>Tadyawan mangyan</td><td>Original DHIS2 option code: 290.</td></tr><tr><td style="white-space:nowrap">w7F46LS66N6<a name="ip-group-cs-w7F46LS66N6"> </a></td><td>Tadyawan-Mangyan</td><td>Original DHIS2 option code: 291.</td></tr><tr><td style="white-space:nowrap">Fk80Ns912Hn<a name="ip-group-cs-Fk80Ns912Hn"> </a></td><td>Tagabawa</td><td>Original DHIS2 option code: 292.</td></tr><tr><td style="white-space:nowrap">DBLUmqbzzJ5<a name="ip-group-cs-DBLUmqbzzJ5"> </a></td><td>Tagakaolo/Tagakaulo</td><td>Original DHIS2 option code: 293.</td></tr><tr><td style="white-space:nowrap">scpp8uD3tBG<a name="ip-group-cs-scpp8uD3tBG"> </a></td><td>Tagbanua</td><td>Original DHIS2 option code: 294.</td></tr><tr><td style="white-space:nowrap">U2YPKlIiuPD<a name="ip-group-cs-U2YPKlIiuPD"> </a></td><td>Tagbanua-Calamian</td><td>Original DHIS2 option code: 295.</td></tr><tr><td style="white-space:nowrap">idK2ioIxi2w<a name="ip-group-cs-idK2ioIxi2w"> </a></td><td>Tagbanua-Kalamianen</td><td>Original DHIS2 option code: 296.</td></tr><tr><td style="white-space:nowrap">XbdfPOvObee<a name="ip-group-cs-XbdfPOvObee"> </a></td><td>Tagbanua-Tandulanen</td><td>Original DHIS2 option code: 297.</td></tr><tr><td style="white-space:nowrap">tGuaY0FSek7<a name="ip-group-cs-tGuaY0FSek7"> </a></td><td>Talaandig</td><td>Original DHIS2 option code: 298.</td></tr><tr><td style="white-space:nowrap">VZN9WT7v4wt<a name="ip-group-cs-VZN9WT7v4wt"> </a></td><td>Talaingod</td><td>Original DHIS2 option code: 299.</td></tr><tr><td style="white-space:nowrap">rJQlA3o6KYn<a name="ip-group-cs-rJQlA3o6KYn"> </a></td><td>Tasaday</td><td>Original DHIS2 option code: 300.</td></tr><tr><td style="white-space:nowrap">HLzIhnUfE41<a name="ip-group-cs-HLzIhnUfE41"> </a></td><td>Tau-buid</td><td>Original DHIS2 option code: 301.</td></tr><tr><td style="white-space:nowrap">ik91vz7xuDR<a name="ip-group-cs-ik91vz7xuDR"> </a></td><td>Tau-buid Mangyan</td><td>Original DHIS2 option code: 302.</td></tr><tr><td style="white-space:nowrap">pN33bwk23tI<a name="ip-group-cs-pN33bwk23tI"> </a></td><td>Tausug</td><td>Original DHIS2 option code: 303.</td></tr><tr><td style="white-space:nowrap">z831zcjq8Jw<a name="ip-group-cs-z831zcjq8Jw"> </a></td><td>Tboli - Ubo</td><td>Original DHIS2 option code: 304.</td></tr><tr><td style="white-space:nowrap">a48ngGN8LPR<a name="ip-group-cs-a48ngGN8LPR"> </a></td><td>Tboli, Manobo</td><td>Original DHIS2 option code: 305.</td></tr><tr><td style="white-space:nowrap">y5RQKkJyqrp<a name="ip-group-cs-y5RQKkJyqrp"> </a></td><td>Tboli/Tboli</td><td>Original DHIS2 option code: 306.</td></tr><tr><td style="white-space:nowrap">LKKtlAcOKQD<a name="ip-group-cs-LKKtlAcOKQD"> </a></td><td>Teduray</td><td>Original DHIS2 option code: 307.</td></tr><tr><td style="white-space:nowrap">EsqhvrFNYNu<a name="ip-group-cs-EsqhvrFNYNu"> </a></td><td>Tigwahanon</td><td>Original DHIS2 option code: 308.</td></tr><tr><td style="white-space:nowrap">vmW2i0CUMfc<a name="ip-group-cs-vmW2i0CUMfc"> </a></td><td>Tinananen</td><td>Original DHIS2 option code: 309.</td></tr><tr><td style="white-space:nowrap">JOEIVibNpcA<a name="ip-group-cs-JOEIVibNpcA"> </a></td><td>Tingguian</td><td>Original DHIS2 option code: 310.</td></tr><tr><td style="white-space:nowrap">lGH5iPks3oG<a name="ip-group-cs-lGH5iPks3oG"> </a></td><td>Tinguian</td><td>Original DHIS2 option code: 311.</td></tr><tr><td style="white-space:nowrap">vxcsE6Dj1it<a name="ip-group-cs-vxcsE6Dj1it"> </a></td><td>Tinguian-Illaud</td><td>Original DHIS2 option code: 312.</td></tr><tr><td style="white-space:nowrap">xk1cRtw1kh0<a name="ip-group-cs-xk1cRtw1kh0"> </a></td><td>Tinonanon- Monuvu</td><td>Original DHIS2 option code: 313.</td></tr><tr><td style="white-space:nowrap">jzr5nQ7QEPi<a name="ip-group-cs-jzr5nQ7QEPi"> </a></td><td>Tiruray</td><td>Original DHIS2 option code: 314.</td></tr><tr><td style="white-space:nowrap">uhHTatV4d5q<a name="ip-group-cs-uhHTatV4d5q"> </a></td><td>Tuwali</td><td>Original DHIS2 option code: 315.</td></tr><tr><td style="white-space:nowrap">hn50DhGigEi<a name="ip-group-cs-hn50DhGigEi"> </a></td><td>Tuwali-Kele-i</td><td>Original DHIS2 option code: 316.</td></tr><tr><td style="white-space:nowrap">kaDwShh8EBO<a name="ip-group-cs-kaDwShh8EBO"> </a></td><td>Ubo</td><td>Original DHIS2 option code: 317.</td></tr><tr><td style="white-space:nowrap">XfxReeOyfND<a name="ip-group-cs-XfxReeOyfND"> </a></td><td>Ubo Monuvu/Manobo-Ubo/Ubo Manobo/Ubo Manuvu/Ubo/Menuvu</td><td>Original DHIS2 option code: 318.</td></tr><tr><td style="white-space:nowrap">FfqQod08XvH<a name="ip-group-cs-FfqQod08XvH"> </a></td><td>Ubo-Manobo</td><td>Original DHIS2 option code: 319.</td></tr><tr><td style="white-space:nowrap">Hagd9GCbSIh<a name="ip-group-cs-Hagd9GCbSIh"> </a></td><td>Umayamnon</td><td>Original DHIS2 option code: 320.</td></tr><tr><td style="white-space:nowrap">F39y21NLElc<a name="ip-group-cs-F39y21NLElc"> </a></td><td>Yapayao</td><td>Original DHIS2 option code: 321.</td></tr><tr><td style="white-space:nowrap">NrZu6vx6gbK<a name="ip-group-cs-NrZu6vx6gbK"> </a></td><td>Yogad</td><td>Original DHIS2 option code: 322.</td></tr><tr><td style="white-space:nowrap">Edees0pYmzR<a name="ip-group-cs-Edees0pYmzR"> </a></td><td>Badjao</td><td>Original DHIS2 option code: 323.</td></tr><tr><td style="white-space:nowrap">j5jDrfUre28<a name="ip-group-cs-j5jDrfUre28"> </a></td><td>Iranun/Iraynun</td><td>Original DHIS2 option code: 324.</td></tr><tr><td style="white-space:nowrap">FIBnli0WyjS<a name="ip-group-cs-FIBnli0WyjS"> </a></td><td>Jama Mapun</td><td>Original DHIS2 option code: 325.</td></tr><tr><td style="white-space:nowrap">GLp1KKV6Lvn<a name="ip-group-cs-GLp1KKV6Lvn"> </a></td><td>Maguindanao</td><td>Original DHIS2 option code: 326.</td></tr><tr><td style="white-space:nowrap">dIe1pjOJ6uU<a name="ip-group-cs-dIe1pjOJ6uU"> </a></td><td>  Molbog</td><td>Original DHIS2 option code: 327.</td></tr><tr><td style="white-space:nowrap">vOXRKpSA5uM<a name="ip-group-cs-vOXRKpSA5uM"> </a></td><td>Palawani</td><td>Original DHIS2 option code: 328.</td></tr><tr><td style="white-space:nowrap">kgDvn2wttNT<a name="ip-group-cs-kgDvn2wttNT"> </a></td><td>Sama Badjao</td><td>Original DHIS2 option code: 329.</td></tr><tr><td style="white-space:nowrap">Bfxnsv3JOvb<a name="ip-group-cs-Bfxnsv3JOvb"> </a></td><td>Sama Dilaut/Sama Laut</td><td>Original DHIS2 option code: 330.</td></tr><tr><td style="white-space:nowrap">K2I1nQ3bcQa<a name="ip-group-cs-K2I1nQ3bcQa"> </a></td><td>Sangir/Sangil</td><td>Original DHIS2 option code: 331.</td></tr><tr><td style="white-space:nowrap">F10LzCHAFGS<a name="ip-group-cs-F10LzCHAFGS"> </a></td><td>Yakan</td><td>Original DHIS2 option code: 332.</td></tr><tr><td style="white-space:nowrap">d8iVc0yFg0Y<a name="ip-group-cs-d8iVc0yFg0Y"> </a></td><td>Others</td><td>Original DHIS2 option code: 999.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/ip-group-cs"/>
+  <version value="0.1.0"/>
+  <name value="IPGroupCS"/>
+  <title value="IP Group CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for IP Group. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="331"/>
+  <concept>
+    <code value="w666JQEXiQv"/>
+    <display value="Abelling"/>
+    <definition value="Original DHIS2 option code: 1."/>
+  </concept>
+  <concept>
+    <code value="qWTSSBiYhKq"/>
+    <display value="Abelling/Aberling"/>
+    <definition value="Original DHIS2 option code: 2."/>
+  </concept>
+  <concept>
+    <code value="TxOBYFMOpX2"/>
+    <display value="Ableg"/>
+    <definition value="Original DHIS2 option code: 3."/>
+  </concept>
+  <concept>
+    <code value="jz1DoHpNbki"/>
+    <display value="Aeta/Ayta"/>
+    <definition value="Original DHIS2 option code: 4."/>
+  </concept>
+  <concept>
+    <code value="vi307q7xT5k"/>
+    <display value="Aeta Ambala"/>
+    <definition value="Original DHIS2 option code: 5."/>
+  </concept>
+  <concept>
+    <code value="axprzEaeit8"/>
+    <display value="Aeta Magantsi"/>
+    <definition value="Original DHIS2 option code: 6."/>
+  </concept>
+  <concept>
+    <code value="DTA1zlgm2mW"/>
+    <display value="Aeta/Ayta-Abelling/Abellen"/>
+    <definition value="Original DHIS2 option code: 7."/>
+  </concept>
+  <concept>
+    <code value="ie0qdENPNBQ"/>
+    <display value="Aeta/Ayta-Ambala"/>
+    <definition value="Original DHIS2 option code: 8."/>
+  </concept>
+  <concept>
+    <code value="JxQsMSKhdAU"/>
+    <display value="Aeta/Ayta-Magbukun"/>
+    <definition value="Original DHIS2 option code: 9."/>
+  </concept>
+  <concept>
+    <code value="ta7476KN3Pf"/>
+    <display value="Aeta/Ayta-Mag-Indi"/>
+    <definition value="Original DHIS2 option code: 10."/>
+  </concept>
+  <concept>
+    <code value="m15QSWgCHcC"/>
+    <display value="Aeta/Ayta-Mang-Antsi"/>
+    <definition value="Original DHIS2 option code: 11."/>
+  </concept>
+  <concept>
+    <code value="tCFUZMd0Ng3"/>
+    <display value="Aeta/Ayta-Sambal"/>
+    <definition value="Original DHIS2 option code: 12."/>
+  </concept>
+  <concept>
+    <code value="HSIi7R9jYvb"/>
+    <display value="Agta"/>
+    <definition value="Original DHIS2 option code: 13."/>
+  </concept>
+  <concept>
+    <code value="FfuVMvsAWXp"/>
+    <display value="Agta Tabangnon/Agta Cimaron"/>
+    <definition value="Original DHIS2 option code: 14."/>
+  </concept>
+  <concept>
+    <code value="pNqNHwIeS85"/>
+    <display value="Agta/Agta-Tabangnon"/>
+    <definition value="Original DHIS2 option code: 15."/>
+  </concept>
+  <concept>
+    <code value="kp6ihbGmCL5"/>
+    <display value="Agta/Tabangnon/Cimaron"/>
+    <definition value="Original DHIS2 option code: 16."/>
+  </concept>
+  <concept>
+    <code value="Sk67WRwjPho"/>
+    <display value="Agta-Agay"/>
+    <definition value="Original DHIS2 option code: 17."/>
+  </concept>
+  <concept>
+    <code value="TBo7ZcykBPB"/>
+    <display value="Agta-Cimaron"/>
+    <definition value="Original DHIS2 option code: 18."/>
+  </concept>
+  <concept>
+    <code value="JqNtp4IxBnn"/>
+    <display value="Agta-Cimarron/Tabangnon"/>
+    <definition value="Original DHIS2 option code: 19."/>
+  </concept>
+  <concept>
+    <code value="glbFKB1rXsC"/>
+    <display value="Agta-Dumagat"/>
+    <definition value="Original DHIS2 option code: 20."/>
+  </concept>
+  <concept>
+    <code value="TSYyXEkCvZF"/>
+    <display value="Agta-Dupanigan"/>
+    <definition value="Original DHIS2 option code: 21."/>
+  </concept>
+  <concept>
+    <code value="SVJELPFbEVE"/>
+    <display value="Agta-Isigiran"/>
+    <definition value="Original DHIS2 option code: 22."/>
+  </concept>
+  <concept>
+    <code value="adyUh7yQOvM"/>
+    <display value="Agta-Labin"/>
+    <definition value="Original DHIS2 option code: 23."/>
+  </concept>
+  <concept>
+    <code value="KByQh7N4Npe"/>
+    <display value="Agta-Tabangnon"/>
+    <definition value="Original DHIS2 option code: 24."/>
+  </concept>
+  <concept>
+    <code value="Ffy7R7MP4H3"/>
+    <display value="Agta-Tabangnon/Tabangnon"/>
+    <definition value="Original DHIS2 option code: 25."/>
+  </concept>
+  <concept>
+    <code value="L6dI9rUPWWs"/>
+    <display value="Agta-Taboy"/>
+    <definition value="Original DHIS2 option code: 26."/>
+  </concept>
+  <concept>
+    <code value="cvhZcA7d7ye"/>
+    <display value="Agutaynen"/>
+    <definition value="Original DHIS2 option code: 27."/>
+  </concept>
+  <concept>
+    <code value="Nhr1PjhDeS0"/>
+    <display value="Akeanon-Bukidnon"/>
+    <definition value="Original DHIS2 option code: 28."/>
+  </concept>
+  <concept>
+    <code value="srVt0qyDya7"/>
+    <display value="Alangan Mangyan"/>
+    <definition value="Original DHIS2 option code: 29."/>
+  </concept>
+  <concept>
+    <code value="krCbTmUv9SM"/>
+    <display value="Alta"/>
+    <definition value="Original DHIS2 option code: 30."/>
+  </concept>
+  <concept>
+    <code value="sI48TNGngeh"/>
+    <display value="Applai"/>
+    <definition value="Original DHIS2 option code: 31."/>
+  </concept>
+  <concept>
+    <code value="JjQJmpwPB1P"/>
+    <display value="Applai-Kachakran/Kadaclan"/>
+    <definition value="Original DHIS2 option code: 32."/>
+  </concept>
+  <concept>
+    <code value="HRgCb8MRmaz"/>
+    <display value="Aromanen-Manobo/Eromanen-Manobo"/>
+    <definition value="Original DHIS2 option code: 33."/>
+  </concept>
+  <concept>
+    <code value="u9lRkXRYjtT"/>
+    <display value="Aromanen-Manobo/Eromanen-Manobo Dibabeen"/>
+    <definition value="Original DHIS2 option code: 34."/>
+  </concept>
+  <concept>
+    <code value="BFCWPunX6Rw"/>
+    <display value="Aromanen-Manobo/Eromanen-Manobo Direrayaan"/>
+    <definition value="Original DHIS2 option code: 35."/>
+  </concept>
+  <concept>
+    <code value="v2urr2P5evm"/>
+    <display value="Aromanen-Manobo/Eromanen-Manobo Ilianen"/>
+    <definition value="Original DHIS2 option code: 36."/>
+  </concept>
+  <concept>
+    <code value="K1J080ZIwiI"/>
+    <display value="Aromanen-Manobo/Eromanen-Manobo Isoroken"/>
+    <definition value="Original DHIS2 option code: 37."/>
+  </concept>
+  <concept>
+    <code value="ilczeIv6pe8"/>
+    <display value="Aromanen-Manobo/Eromanen-Manobo Kirenteken"/>
+    <definition value="Original DHIS2 option code: 38."/>
+  </concept>
+  <concept>
+    <code value="xI3awhsFBzx"/>
+    <display value="Aromanen-Manobo/Eromanen-Manobo Kulmanen"/>
+    <definition value="Original DHIS2 option code: 39."/>
+  </concept>
+  <concept>
+    <code value="o3HVmMUFy0M"/>
+    <display value="Aromanen-Manobo/Eromanen-Manobo Lahitanen"/>
+    <definition value="Original DHIS2 option code: 40."/>
+  </concept>
+  <concept>
+    <code value="gEUrwmpvL1A"/>
+    <display value="Aromanen-Manobo/Eromanen-Manobo Livunganen"/>
+    <definition value="Original DHIS2 option code: 41."/>
+  </concept>
+  <concept>
+    <code value="EuaWcG6P9A8"/>
+    <display value="Aromanen-Manobo/Eromanen-Manobo Mulitaan"/>
+    <definition value="Original DHIS2 option code: 42."/>
+  </concept>
+  <concept>
+    <code value="fzyXGYPMobk"/>
+    <display value="Aromanen-Manobo/Eromanen-Manobo Pulengien"/>
+    <definition value="Original DHIS2 option code: 43."/>
+  </concept>
+  <concept>
+    <code value="X3YRipdHjdz"/>
+    <display value="Aromanon-Manobo"/>
+    <definition value="Original DHIS2 option code: 44."/>
+  </concept>
+  <concept>
+    <code value="DXUvFdoNtac"/>
+    <display value="Ata"/>
+    <definition value="Original DHIS2 option code: 45."/>
+  </concept>
+  <concept>
+    <code value="nJw7hAX3yvU"/>
+    <display value="Ata/Negrito"/>
+    <definition value="Original DHIS2 option code: 46."/>
+  </concept>
+  <concept>
+    <code value="inYlcDIrQfo"/>
+    <display value="Ata-Manobo"/>
+    <definition value="Original DHIS2 option code: 47."/>
+  </concept>
+  <concept>
+    <code value="cLnHtcwW35P"/>
+    <display value="Ata-Negrito"/>
+    <definition value="Original DHIS2 option code: 48."/>
+  </concept>
+  <concept>
+    <code value="PA8lrUeJ4j4"/>
+    <display value="Ati"/>
+    <definition value="Original DHIS2 option code: 49."/>
+  </concept>
+  <concept>
+    <code value="nDv5ugs82FH"/>
+    <display value="Ayangan"/>
+    <definition value="Original DHIS2 option code: 50."/>
+  </concept>
+  <concept>
+    <code value="dFyqEk5jMQR"/>
+    <display value="Ayangan-Henanga"/>
+    <definition value="Original DHIS2 option code: 51."/>
+  </concept>
+  <concept>
+    <code value="bejQlHctlb6"/>
+    <display value="Ayta"/>
+    <definition value="Original DHIS2 option code: 52."/>
+  </concept>
+  <concept>
+    <code value="wtfLeSHIBke"/>
+    <display value="Ayta Magbukon"/>
+    <definition value="Original DHIS2 option code: 53."/>
+  </concept>
+  <concept>
+    <code value="RdtiOc8h4jH"/>
+    <display value="Bago"/>
+    <definition value="Original DHIS2 option code: 54."/>
+  </concept>
+  <concept>
+    <code value="H3SpCuvAeYz"/>
+    <display value="Bagobo"/>
+    <definition value="Original DHIS2 option code: 55."/>
+  </concept>
+  <concept>
+    <code value="cqoHI2Qgqyw"/>
+    <display value="Bagobo Klata"/>
+    <definition value="Original DHIS2 option code: 56."/>
+  </concept>
+  <concept>
+    <code value="vfLweEKAQie"/>
+    <display value="Bagobo Tagabawa"/>
+    <definition value="Original DHIS2 option code: 57."/>
+  </concept>
+  <concept>
+    <code value="idzH31vWQIj"/>
+    <display value="Bagobo-Klata"/>
+    <definition value="Original DHIS2 option code: 58."/>
+  </concept>
+  <concept>
+    <code value="dwOsPBsuKoL"/>
+    <display value="Bagobo-Tagabawa"/>
+    <definition value="Original DHIS2 option code: 59."/>
+  </concept>
+  <concept>
+    <code value="qjIJfvcrHT5"/>
+    <display value="Bajau"/>
+    <definition value="Original DHIS2 option code: 60."/>
+  </concept>
+  <concept>
+    <code value="yS56QTXm1ek"/>
+    <display value="Balangao"/>
+    <definition value="Original DHIS2 option code: 61."/>
+  </concept>
+  <concept>
+    <code value="lNxfQhicLk1"/>
+    <display value="Balangao-Lias"/>
+    <definition value="Original DHIS2 option code: 62."/>
+  </concept>
+  <concept>
+    <code value="cztOCMztH6d"/>
+    <display value="Baliwon"/>
+    <definition value="Original DHIS2 option code: 63."/>
+  </concept>
+  <concept>
+    <code value="MRPriFyBfMa"/>
+    <display value="Baliwon-Fiallig/Fialika"/>
+    <definition value="Original DHIS2 option code: 64."/>
+  </concept>
+  <concept>
+    <code value="E2Pvo4Ys7vq"/>
+    <display value="Baliwon-Gaddang"/>
+    <definition value="Original DHIS2 option code: 65."/>
+  </concept>
+  <concept>
+    <code value="qkUOEoG17LE"/>
+    <display value="Baliwon-I-Sadanga"/>
+    <definition value="Original DHIS2 option code: 66."/>
+  </concept>
+  <concept>
+    <code value="RtZrufwBf0N"/>
+    <display value="Baliwon-Miligan"/>
+    <definition value="Original DHIS2 option code: 67."/>
+  </concept>
+  <concept>
+    <code value="bCkrScwH1QL"/>
+    <display value="Bangon"/>
+    <definition value="Original DHIS2 option code: 68."/>
+  </concept>
+  <concept>
+    <code value="AF8f8uRWajv"/>
+    <display value="Bangon Mangyan"/>
+    <definition value="Original DHIS2 option code: 69."/>
+  </concept>
+  <concept>
+    <code value="pJ425ZNr2zd"/>
+    <display value="Bantoanon"/>
+    <definition value="Original DHIS2 option code: 70."/>
+  </concept>
+  <concept>
+    <code value="JxRDCYAx3h6"/>
+    <display value="Bantuanon"/>
+    <definition value="Original DHIS2 option code: 71."/>
+  </concept>
+  <concept>
+    <code value="ZBavIAafsmq"/>
+    <display value="Banwaon"/>
+    <definition value="Original DHIS2 option code: 72."/>
+  </concept>
+  <concept>
+    <code value="Jqpf7OsFm0l"/>
+    <display value="Banwa-on"/>
+    <definition value="Original DHIS2 option code: 73."/>
+  </concept>
+  <concept>
+    <code value="FAf4P9c3q5U"/>
+    <display value="Batak"/>
+    <definition value="Original DHIS2 option code: 74."/>
+  </concept>
+  <concept>
+    <code value="Kv8U4f89CTA"/>
+    <display value="Batangan"/>
+    <definition value="Original DHIS2 option code: 75."/>
+  </concept>
+  <concept>
+    <code value="oIxBXYrUtPi"/>
+    <display value="Blaan"/>
+    <definition value="Original DHIS2 option code: 76."/>
+  </concept>
+  <concept>
+    <code value="rcYifoEeg2t"/>
+    <display value="Blaan Manobo"/>
+    <definition value="Original DHIS2 option code: 78."/>
+  </concept>
+  <concept>
+    <code value="qtoomxZScDV"/>
+    <display value="Blaan-Tagakaulo"/>
+    <definition value="Original DHIS2 option code: 79."/>
+  </concept>
+  <concept>
+    <code value="Pa1iyYwROXL"/>
+    <display value="Blan and Tboli"/>
+    <definition value="Original DHIS2 option code: 81."/>
+  </concept>
+  <concept>
+    <code value="PkWTRWrvD9f"/>
+    <display value="Bontok"/>
+    <definition value="Original DHIS2 option code: 82."/>
+  </concept>
+  <concept>
+    <code value="cxUTDjmQJaO"/>
+    <display value="Bontok-Majukayong"/>
+    <definition value="Original DHIS2 option code: 83."/>
+  </concept>
+  <concept>
+    <code value="trWcVK28qND"/>
+    <display value="Bugkalot"/>
+    <definition value="Original DHIS2 option code: 84."/>
+  </concept>
+  <concept>
+    <code value="mmryBpCcWsU"/>
+    <display value="Bugkalot/Ilongot/Egongot"/>
+    <definition value="Original DHIS2 option code: 85."/>
+  </concept>
+  <concept>
+    <code value="lPIj7eETQ6I"/>
+    <display value="Buhid"/>
+    <definition value="Original DHIS2 option code: 86."/>
+  </concept>
+  <concept>
+    <code value="KpZkrsvvH3j"/>
+    <display value="Buhid Mangyan"/>
+    <definition value="Original DHIS2 option code: 87."/>
+  </concept>
+  <concept>
+    <code value="ALU7y12UZLb"/>
+    <display value="Buhid Mangyan/Bangon"/>
+    <definition value="Original DHIS2 option code: 88."/>
+  </concept>
+  <concept>
+    <code value="M0zDRIDtukl"/>
+    <display value="Bukidnon"/>
+    <definition value="Original DHIS2 option code: 89."/>
+  </concept>
+  <concept>
+    <code value="xITMeQxoBR9"/>
+    <display value="Bukidnon/Magahat"/>
+    <definition value="Original DHIS2 option code: 90."/>
+  </concept>
+  <concept>
+    <code value="GSDKcPC0Rff"/>
+    <display value="Bukidnon-Akeanon"/>
+    <definition value="Original DHIS2 option code: 91."/>
+  </concept>
+  <concept>
+    <code value="tbHyy8kvdiQ"/>
+    <display value="Bukidnon-Halowodnon"/>
+    <definition value="Original DHIS2 option code: 92."/>
+  </concept>
+  <concept>
+    <code value="dQposc01Je3"/>
+    <display value="Bukidnon-Higaonon"/>
+    <definition value="Original DHIS2 option code: 93."/>
+  </concept>
+  <concept>
+    <code value="Oe2x5JSHwj8"/>
+    <display value="Bukidnon-Iraynon"/>
+    <definition value="Original DHIS2 option code: 94."/>
+  </concept>
+  <concept>
+    <code value="ll9tqSIsNC8"/>
+    <display value="Bukidnon-Ituman"/>
+    <definition value="Original DHIS2 option code: 95."/>
+  </concept>
+  <concept>
+    <code value="wyiRSXG3itO"/>
+    <display value="Bukidnon-Karulanos"/>
+    <definition value="Original DHIS2 option code: 96."/>
+  </concept>
+  <concept>
+    <code value="i5MYjbqRvEx"/>
+    <display value="Bukidnon-Magahat"/>
+    <definition value="Original DHIS2 option code: 97."/>
+  </concept>
+  <concept>
+    <code value="JB3LRKM6MiZ"/>
+    <display value="Bukidnon-Pan-Anayon"/>
+    <definition value="Original DHIS2 option code: 98."/>
+  </concept>
+  <concept>
+    <code value="IagR3tb2Myc"/>
+    <display value="Bukidnon-Pulangiyen"/>
+    <definition value="Original DHIS2 option code: 99."/>
+  </concept>
+  <concept>
+    <code value="oNkG5rutrVn"/>
+    <display value="Bukidnon-Tagakaolo"/>
+    <definition value="Original DHIS2 option code: 100."/>
+  </concept>
+  <concept>
+    <code value="Lr0ZgQB0zmA"/>
+    <display value="Bukidnon-Tagoloanon"/>
+    <definition value="Original DHIS2 option code: 101."/>
+  </concept>
+  <concept>
+    <code value="bYnswtpXVji"/>
+    <display value="Bukidnon-Umayamnon"/>
+    <definition value="Original DHIS2 option code: 102."/>
+  </concept>
+  <concept>
+    <code value="CV0ZDIIO5WI"/>
+    <display value="Cagayanen"/>
+    <definition value="Original DHIS2 option code: 103."/>
+  </concept>
+  <concept>
+    <code value="m8VnU2qtmDr"/>
+    <display value="Calamianen"/>
+    <definition value="Original DHIS2 option code: 104."/>
+  </concept>
+  <concept>
+    <code value="BPp9s1lvFWG"/>
+    <display value="Calinga"/>
+    <definition value="Original DHIS2 option code: 105."/>
+  </concept>
+  <concept>
+    <code value="M7tCAhVsU81"/>
+    <display value="Cuyonen/Cuyunon"/>
+    <definition value="Original DHIS2 option code: 106."/>
+  </concept>
+  <concept>
+    <code value="QpKJd5uHqHi"/>
+    <display value="Diangan"/>
+    <definition value="Original DHIS2 option code: 107."/>
+  </concept>
+  <concept>
+    <code value="YrdboelYTow"/>
+    <display value="Dibabawon"/>
+    <definition value="Original DHIS2 option code: 108."/>
+  </concept>
+  <concept>
+    <code value="nxKm9uf3op6"/>
+    <display value="Dumagat"/>
+    <definition value="Original DHIS2 option code: 109."/>
+  </concept>
+  <concept>
+    <code value="SFPlfMKq5Wc"/>
+    <display value="Dumagat, Remontado"/>
+    <definition value="Original DHIS2 option code: 110."/>
+  </concept>
+  <concept>
+    <code value="Vf7hJCynAvC"/>
+    <display value="Dumagat/Remontado"/>
+    <definition value="Original DHIS2 option code: 111."/>
+  </concept>
+  <concept>
+    <code value="ThHfoCfzx4N"/>
+    <display value="Dumagat-Edimala"/>
+    <definition value="Original DHIS2 option code: 112."/>
+  </concept>
+  <concept>
+    <code value="wMxLK1nPJw6"/>
+    <display value="Dumagat-Kabolowen"/>
+    <definition value="Original DHIS2 option code: 113."/>
+  </concept>
+  <concept>
+    <code value="uraS9rOEmvL"/>
+    <display value="Dumagat-Tagebolus"/>
+    <definition value="Original DHIS2 option code: 114."/>
+  </concept>
+  <concept>
+    <code value="NCRaennaltb"/>
+    <display value="Erumanen Menuvu"/>
+    <definition value="Original DHIS2 option code: 115."/>
+  </concept>
+  <concept>
+    <code value="WoQtXOxpE0H"/>
+    <display value="Erumanen ne Menuvu"/>
+    <definition value="Original DHIS2 option code: 116."/>
+  </concept>
+  <concept>
+    <code value="jLS4Gcrjoq9"/>
+    <display value="Eskaya"/>
+    <definition value="Original DHIS2 option code: 117."/>
+  </concept>
+  <concept>
+    <code value="rFL6TFH4ncR"/>
+    <display value="Gaddang"/>
+    <definition value="Original DHIS2 option code: 118."/>
+  </concept>
+  <concept>
+    <code value="Slbjm9cmLBl"/>
+    <display value="Gubatnon"/>
+    <definition value="Original DHIS2 option code: 119."/>
+  </concept>
+  <concept>
+    <code value="vRmGUcXhEqf"/>
+    <display value="Gubatnon Mangyan"/>
+    <definition value="Original DHIS2 option code: 120."/>
+  </concept>
+  <concept>
+    <code value="z9mB1r5kaEA"/>
+    <display value="Guiangan"/>
+    <definition value="Original DHIS2 option code: 121."/>
+  </concept>
+  <concept>
+    <code value="tsCXdMyFFe7"/>
+    <display value="Guilayon"/>
+    <definition value="Original DHIS2 option code: 122."/>
+  </concept>
+  <concept>
+    <code value="qjPMDVfEprZ"/>
+    <display value="Hanunuo Mangyan"/>
+    <definition value="Original DHIS2 option code: 123."/>
+  </concept>
+  <concept>
+    <code value="P2fe4EMd0yv"/>
+    <display value="Higaonon"/>
+    <definition value="Original DHIS2 option code: 124."/>
+  </concept>
+  <concept>
+    <code value="lg04oPAU883"/>
+    <display value="Higa-onon"/>
+    <definition value="Original DHIS2 option code: 125."/>
+  </concept>
+  <concept>
+    <code value="iqTlYtcGYH9"/>
+    <display value="Higaonon/Higa-onon"/>
+    <definition value="Original DHIS2 option code: 126."/>
+  </concept>
+  <concept>
+    <code value="kP0f9H6QaGz"/>
+    <display value="Higaonon-Tagoloanon"/>
+    <definition value="Original DHIS2 option code: 127."/>
+  </concept>
+  <concept>
+    <code value="JjPWC6tRkL5"/>
+    <display value="Ibaloi"/>
+    <definition value="Original DHIS2 option code: 128."/>
+  </concept>
+  <concept>
+    <code value="PtBa57hC47P"/>
+    <display value="Ibaloy"/>
+    <definition value="Original DHIS2 option code: 129."/>
+  </concept>
+  <concept>
+    <code value="vP7gLrQOK2l"/>
+    <display value="Ibanag"/>
+    <definition value="Original DHIS2 option code: 130."/>
+  </concept>
+  <concept>
+    <code value="ZyFLurrqnOq"/>
+    <display value="Ibangad"/>
+    <definition value="Original DHIS2 option code: 131."/>
+  </concept>
+  <concept>
+    <code value="YQNH8RybF87"/>
+    <display value="Ibatan"/>
+    <definition value="Original DHIS2 option code: 132."/>
+  </concept>
+  <concept>
+    <code value="HVZHHIOrcST"/>
+    <display value="Ibukid"/>
+    <definition value="Original DHIS2 option code: 133."/>
+  </concept>
+  <concept>
+    <code value="nxYskGA8CvV"/>
+    <display value="Ifugao"/>
+    <definition value="Original DHIS2 option code: 134."/>
+  </concept>
+  <concept>
+    <code value="OwDKObZ436q"/>
+    <display value="Ikalahan"/>
+    <definition value="Original DHIS2 option code: 135."/>
+  </concept>
+  <concept>
+    <code value="WJUnBvd2EQm"/>
+    <display value="Ilongot"/>
+    <definition value="Original DHIS2 option code: 136."/>
+  </concept>
+  <concept>
+    <code value="pTsJ7B5Hr9Q"/>
+    <display value="Ilubo"/>
+    <definition value="Original DHIS2 option code: 137."/>
+  </concept>
+  <concept>
+    <code value="JT2kA7eXsWV"/>
+    <display value="Imalawa"/>
+    <definition value="Original DHIS2 option code: 138."/>
+  </concept>
+  <concept>
+    <code value="feEcjHb6z1N"/>
+    <display value="Ingajan-Isneg"/>
+    <definition value="Original DHIS2 option code: 139."/>
+  </concept>
+  <concept>
+    <code value="Ni1XUVaoHDc"/>
+    <display value="Iraya Mangyan"/>
+    <definition value="Original DHIS2 option code: 140."/>
+  </concept>
+  <concept>
+    <code value="apMG4eTxImG"/>
+    <display value="Iraya-Mangyan"/>
+    <definition value="Original DHIS2 option code: 141."/>
+  </concept>
+  <concept>
+    <code value="cgdsEgpBlWY"/>
+    <display value="Iraynon-Bukidnon"/>
+    <definition value="Original DHIS2 option code: 142."/>
+  </concept>
+  <concept>
+    <code value="dUmvorqr0IL"/>
+    <display value="Isinai"/>
+    <definition value="Original DHIS2 option code: 143."/>
+  </concept>
+  <concept>
+    <code value="I5i94IVJfUA"/>
+    <display value="Isnag"/>
+    <definition value="Original DHIS2 option code: 144."/>
+  </concept>
+  <concept>
+    <code value="lQ0HgrHgqKn"/>
+    <display value="Isneg"/>
+    <definition value="Original DHIS2 option code: 145."/>
+  </concept>
+  <concept>
+    <code value="SzJra932m0n"/>
+    <display value="Isneg/Isnag"/>
+    <definition value="Original DHIS2 option code: 146."/>
+  </concept>
+  <concept>
+    <code value="YKCuwDqB7tj"/>
+    <display value="Itawes"/>
+    <definition value="Original DHIS2 option code: 147."/>
+  </concept>
+  <concept>
+    <code value="X8G8K3S8ymv"/>
+    <display value="Itneg"/>
+    <definition value="Original DHIS2 option code: 148."/>
+  </concept>
+  <concept>
+    <code value="VN2LdITu8kU"/>
+    <display value="Itneg/Tinguian"/>
+    <definition value="Original DHIS2 option code: 149."/>
+  </concept>
+  <concept>
+    <code value="TrSQUDrwocs"/>
+    <display value="Itneg/Tinguian-Adasen"/>
+    <definition value="Original DHIS2 option code: 150."/>
+  </concept>
+  <concept>
+    <code value="MgOF5XE0BKS"/>
+    <display value="Itneg/Tinguian-Balatok"/>
+    <definition value="Original DHIS2 option code: 151."/>
+  </concept>
+  <concept>
+    <code value="puifWPVEXas"/>
+    <display value="Itneg/Tinguian-Banao"/>
+    <definition value="Original DHIS2 option code: 152."/>
+  </concept>
+  <concept>
+    <code value="CRpOKzEudNU"/>
+    <display value="Itneg/Tinguian-Belwang"/>
+    <definition value="Original DHIS2 option code: 153."/>
+  </concept>
+  <concept>
+    <code value="MRLr2sEJIcd"/>
+    <display value="Itneg/Tinguian-Binongan"/>
+    <definition value="Original DHIS2 option code: 154."/>
+  </concept>
+  <concept>
+    <code value="R59iz3hn7ye"/>
+    <display value="Itneg/Tinguian-Gubang"/>
+    <definition value="Original DHIS2 option code: 155."/>
+  </concept>
+  <concept>
+    <code value="iC0y5haK6Po"/>
+    <display value="Itneg/Tinguian-Illaud"/>
+    <definition value="Original DHIS2 option code: 156."/>
+  </concept>
+  <concept>
+    <code value="t2AQwJord0D"/>
+    <display value="Itneg/Tinguian-Inlaud"/>
+    <definition value="Original DHIS2 option code: 157."/>
+  </concept>
+  <concept>
+    <code value="ysXvXPmRqXZ"/>
+    <display value="Itneg/Tinguian-Mabaka"/>
+    <definition value="Original DHIS2 option code: 158."/>
+  </concept>
+  <concept>
+    <code value="KGm4le9VSgX"/>
+    <display value="Itneg/Tinguian-Maeng"/>
+    <definition value="Original DHIS2 option code: 159."/>
+  </concept>
+  <concept>
+    <code value="LOYBo1AKUr0"/>
+    <display value="Itneg/Tinguian-Masadiit"/>
+    <definition value="Original DHIS2 option code: 160."/>
+  </concept>
+  <concept>
+    <code value="yeFVGxLyvHw"/>
+    <display value="Itneg/Tinguian-Muyadan"/>
+    <definition value="Original DHIS2 option code: 161."/>
+  </concept>
+  <concept>
+    <code value="krGOlBRTl6b"/>
+    <display value="Ivatan"/>
+    <definition value="Original DHIS2 option code: 162."/>
+  </concept>
+  <concept>
+    <code value="FxGh9alQ1NY"/>
+    <display value="Iwak"/>
+    <definition value="Original DHIS2 option code: 163."/>
+  </concept>
+  <concept>
+    <code value="Jrj7veWBS3w"/>
+    <display value="Kabayukan"/>
+    <definition value="Original DHIS2 option code: 164."/>
+  </concept>
+  <concept>
+    <code value="QPIemxUnXbd"/>
+    <display value="Kabihug"/>
+    <definition value="Original DHIS2 option code: 165."/>
+  </concept>
+  <concept>
+    <code value="b9KD3WB17zI"/>
+    <display value="Kabihug/Manide"/>
+    <definition value="Original DHIS2 option code: 166."/>
+  </concept>
+  <concept>
+    <code value="tofOCBM4P1V"/>
+    <display value="Kagan"/>
+    <definition value="Original DHIS2 option code: 167."/>
+  </concept>
+  <concept>
+    <code value="gzG3mjTdrsT"/>
+    <display value="Kagan / Kalagan (Muslim)"/>
+    <definition value="Original DHIS2 option code: 168."/>
+  </concept>
+  <concept>
+    <code value="fXDvkviimr8"/>
+    <display value="Kailawan/Kaylawan"/>
+    <definition value="Original DHIS2 option code: 169."/>
+  </concept>
+  <concept>
+    <code value="wNjDHhOtV0J"/>
+    <display value="Kalanguya"/>
+    <definition value="Original DHIS2 option code: 170."/>
+  </concept>
+  <concept>
+    <code value="ZREL4TkRkTn"/>
+    <display value="Kalanguya-Ikalahan"/>
+    <definition value="Original DHIS2 option code: 171."/>
+  </concept>
+  <concept>
+    <code value="b8wHWyipfTJ"/>
+    <display value="Kalanguya-Yattuka"/>
+    <definition value="Original DHIS2 option code: 172."/>
+  </concept>
+  <concept>
+    <code value="dVw7v4t4qFJ"/>
+    <display value="Kalibugan"/>
+    <definition value="Original DHIS2 option code: 173."/>
+  </concept>
+  <concept>
+    <code value="Qnyl9zbjUk4"/>
+    <display value="Kalinga"/>
+    <definition value="Original DHIS2 option code: 174."/>
+  </concept>
+  <concept>
+    <code value="qqIcoNyhRl5"/>
+    <display value="Kalinga-Ab-abaan"/>
+    <definition value="Original DHIS2 option code: 175."/>
+  </concept>
+  <concept>
+    <code value="ZYdzG5MUUGa"/>
+    <display value="Kalinga-Ableg/Dalupa"/>
+    <definition value="Original DHIS2 option code: 176."/>
+  </concept>
+  <concept>
+    <code value="QoDftqNLDqi"/>
+    <display value="Kalinga-Aciga"/>
+    <definition value="Original DHIS2 option code: 177."/>
+  </concept>
+  <concept>
+    <code value="QWK5nqdFcSf"/>
+    <display value="Kalinga-Ammacian"/>
+    <definition value="Original DHIS2 option code: 178."/>
+  </concept>
+  <concept>
+    <code value="dFTC6rJar2F"/>
+    <display value="Kalinga-Balatoc"/>
+    <definition value="Original DHIS2 option code: 179."/>
+  </concept>
+  <concept>
+    <code value="JwXJ0zicUP7"/>
+    <display value="Kalinga-Balinciagao"/>
+    <definition value="Original DHIS2 option code: 180."/>
+  </concept>
+  <concept>
+    <code value="jTAiTEFF1Lo"/>
+    <display value="Kalinga-Ballayangan"/>
+    <definition value="Original DHIS2 option code: 181."/>
+  </concept>
+  <concept>
+    <code value="KudgOuS1syu"/>
+    <display value="Kalinga-Banao"/>
+    <definition value="Original DHIS2 option code: 182."/>
+  </concept>
+  <concept>
+    <code value="GVK8pCg91k6"/>
+    <display value="Kalinga-Bangad"/>
+    <definition value="Original DHIS2 option code: 183."/>
+  </concept>
+  <concept>
+    <code value="Ai9oB2ir99b"/>
+    <display value="Kalinga-Basao"/>
+    <definition value="Original DHIS2 option code: 184."/>
+  </concept>
+  <concept>
+    <code value="yikWHJIT4OF"/>
+    <display value="Kalinga-Biga"/>
+    <definition value="Original DHIS2 option code: 185."/>
+  </concept>
+  <concept>
+    <code value="vgnzYwadNIW"/>
+    <display value="Kalinga-Buaya"/>
+    <definition value="Original DHIS2 option code: 186."/>
+  </concept>
+  <concept>
+    <code value="CliK2kBBElP"/>
+    <display value="Kalinga-Butbut"/>
+    <definition value="Original DHIS2 option code: 187."/>
+  </concept>
+  <concept>
+    <code value="EICFMT89ZfB"/>
+    <display value="Kalinga-Cagaluan"/>
+    <definition value="Original DHIS2 option code: 188."/>
+  </concept>
+  <concept>
+    <code value="zK6QtMwG8vn"/>
+    <display value="Kalinga-Culminga"/>
+    <definition value="Original DHIS2 option code: 189."/>
+  </concept>
+  <concept>
+    <code value="VJKG6JqOjYl"/>
+    <display value="Kalinga-Dacalan"/>
+    <definition value="Original DHIS2 option code: 190."/>
+  </concept>
+  <concept>
+    <code value="nhtadrjgoJF"/>
+    <display value="Kalinga-Dallac"/>
+    <definition value="Original DHIS2 option code: 191."/>
+  </concept>
+  <concept>
+    <code value="zU1VFz1Ss78"/>
+    <display value="Kalinga-Dananao"/>
+    <definition value="Original DHIS2 option code: 192."/>
+  </concept>
+  <concept>
+    <code value="e4DQiMzbIYQ"/>
+    <display value="Kalinga-Dangtalan"/>
+    <definition value="Original DHIS2 option code: 193."/>
+  </concept>
+  <concept>
+    <code value="n8NKwHAGuWS"/>
+    <display value="Kalinga-Dao-Angan"/>
+    <definition value="Original DHIS2 option code: 194."/>
+  </concept>
+  <concept>
+    <code value="LRMZ3nIBFRk"/>
+    <display value="Kalinga-Dugpa"/>
+    <definition value="Original DHIS2 option code: 195."/>
+  </concept>
+  <concept>
+    <code value="J6PqmQg1aMs"/>
+    <display value="Kalinga-Gaang"/>
+    <definition value="Original DHIS2 option code: 196."/>
+  </concept>
+  <concept>
+    <code value="AYWvKPAWbBR"/>
+    <display value="Kalinga-Gaddang"/>
+    <definition value="Original DHIS2 option code: 197."/>
+  </concept>
+  <concept>
+    <code value="FzBZ6Cp5oS7"/>
+    <display value="Kalinga-Gubang"/>
+    <definition value="Original DHIS2 option code: 198."/>
+  </concept>
+  <concept>
+    <code value="beAvTx3ulAW"/>
+    <display value="Kalinga-Guilayon"/>
+    <definition value="Original DHIS2 option code: 199."/>
+  </concept>
+  <concept>
+    <code value="pkCK4eULCGv"/>
+    <display value="Kalinga-Guina-ang"/>
+    <definition value="Original DHIS2 option code: 200."/>
+  </concept>
+  <concept>
+    <code value="Rv4Vx3zV6dN"/>
+    <display value="Kalinga-Limos"/>
+    <definition value="Original DHIS2 option code: 201."/>
+  </concept>
+  <concept>
+    <code value="c1NStuet9o6"/>
+    <display value="Kalinga-Lubo"/>
+    <definition value="Original DHIS2 option code: 202."/>
+  </concept>
+  <concept>
+    <code value="WKqVGQhJ7gC"/>
+    <display value="Kalinga-Lubuagan"/>
+    <definition value="Original DHIS2 option code: 203."/>
+  </concept>
+  <concept>
+    <code value="jvXbZuWm1Ft"/>
+    <display value="Kalinga-Mabaca"/>
+    <definition value="Original DHIS2 option code: 204."/>
+  </concept>
+  <concept>
+    <code value="eoLDrrPuKfv"/>
+    <display value="Kalinga-Mabongtot"/>
+    <definition value="Original DHIS2 option code: 205."/>
+  </concept>
+  <concept>
+    <code value="vXQ91ifCl4X"/>
+    <display value="Kalinga-Magaogao"/>
+    <definition value="Original DHIS2 option code: 206."/>
+  </concept>
+  <concept>
+    <code value="dGdlypEsO2l"/>
+    <display value="Kalinga-Malbong"/>
+    <definition value="Original DHIS2 option code: 207."/>
+  </concept>
+  <concept>
+    <code value="SDPJvNAIM7S"/>
+    <display value="Kalinga-Mangali"/>
+    <definition value="Original DHIS2 option code: 208."/>
+  </concept>
+  <concept>
+    <code value="Sj4CbmIIx1m"/>
+    <display value="Kalinga-Minanga"/>
+    <definition value="Original DHIS2 option code: 209."/>
+  </concept>
+  <concept>
+    <code value="YxQchBvh06Z"/>
+    <display value="Kalinga-Nanong"/>
+    <definition value="Original DHIS2 option code: 210."/>
+  </concept>
+  <concept>
+    <code value="uR5Fo6D1M1W"/>
+    <display value="Kalinga-Pangol"/>
+    <definition value="Original DHIS2 option code: 211."/>
+  </concept>
+  <concept>
+    <code value="ydP8u15dw4v"/>
+    <display value="Kalinga-Pinukpuk"/>
+    <definition value="Original DHIS2 option code: 212."/>
+  </concept>
+  <concept>
+    <code value="DP2EKJM3BrK"/>
+    <display value="Kalinga-Poswoy"/>
+    <definition value="Original DHIS2 option code: 213."/>
+  </concept>
+  <concept>
+    <code value="jVZt9TJyJQb"/>
+    <display value="Kalinga-Salegseg"/>
+    <definition value="Original DHIS2 option code: 214."/>
+  </concept>
+  <concept>
+    <code value="fOb3jVmGNZ3"/>
+    <display value="Kalinga-Sumadel"/>
+    <definition value="Original DHIS2 option code: 215."/>
+  </concept>
+  <concept>
+    <code value="TXKI7hTLZhC"/>
+    <display value="Kalinga-Taloctoc"/>
+    <definition value="Original DHIS2 option code: 216."/>
+  </concept>
+  <concept>
+    <code value="BwsthNqkdy5"/>
+    <display value="Kalinga-Tanglag"/>
+    <definition value="Original DHIS2 option code: 217."/>
+  </concept>
+  <concept>
+    <code value="QkFLAX5sTim"/>
+    <display value="Kalinga-Tobog"/>
+    <definition value="Original DHIS2 option code: 218."/>
+  </concept>
+  <concept>
+    <code value="MjMJujpg1oE"/>
+    <display value="Kalinga-Tongrayan"/>
+    <definition value="Original DHIS2 option code: 219."/>
+  </concept>
+  <concept>
+    <code value="jr9cNxdCcLW"/>
+    <display value="Kalinga-Tulgao"/>
+    <definition value="Original DHIS2 option code: 220."/>
+  </concept>
+  <concept>
+    <code value="wn2Xz2MYxFI"/>
+    <display value="Kalinga-Uma"/>
+    <definition value="Original DHIS2 option code: 221."/>
+  </concept>
+  <concept>
+    <code value="kc23tzE2vm0"/>
+    <display value="Kamiguin"/>
+    <definition value="Original DHIS2 option code: 222."/>
+  </concept>
+  <concept>
+    <code value="ScDrfZCjHwC"/>
+    <display value="Kankanaey"/>
+    <definition value="Original DHIS2 option code: 223."/>
+  </concept>
+  <concept>
+    <code value="hwQDvj2m1AB"/>
+    <display value="Kankana-ey"/>
+    <definition value="Original DHIS2 option code: 224."/>
+  </concept>
+  <concept>
+    <code value="H0eTw6kvcsw"/>
+    <display value="Kankanaey-Hakki"/>
+    <definition value="Original DHIS2 option code: 225."/>
+  </concept>
+  <concept>
+    <code value="sdwgdmxqfkB"/>
+    <display value="Karao"/>
+    <definition value="Original DHIS2 option code: 226."/>
+  </concept>
+  <concept>
+    <code value="aUTXtlBwUML"/>
+    <display value="Karulano"/>
+    <definition value="Original DHIS2 option code: 227."/>
+  </concept>
+  <concept>
+    <code value="q0euoHOASsd"/>
+    <display value="Kaunana"/>
+    <definition value="Original DHIS2 option code: 228."/>
+  </concept>
+  <concept>
+    <code value="o3JTYmJIHtL"/>
+    <display value="Kolibugan"/>
+    <definition value="Original DHIS2 option code: 229."/>
+  </concept>
+  <concept>
+    <code value="TAsxgvsdj4C"/>
+    <display value="Lambanguian"/>
+    <definition value="Original DHIS2 option code: 230."/>
+  </concept>
+  <concept>
+    <code value="oPT8bcCjz38"/>
+    <display value="Langilan"/>
+    <definition value="Original DHIS2 option code: 231."/>
+  </concept>
+  <concept>
+    <code value="m0MPPorrkTu"/>
+    <display value="lchbayat-Ivatan"/>
+    <definition value="Original DHIS2 option code: 232."/>
+  </concept>
+  <concept>
+    <code value="oczwg1MH53m"/>
+    <display value="Magahats"/>
+    <definition value="Original DHIS2 option code: 233."/>
+  </concept>
+  <concept>
+    <code value="ZcugNot3tXE"/>
+    <display value="Magkunana"/>
+    <definition value="Original DHIS2 option code: 234."/>
+  </concept>
+  <concept>
+    <code value="JzeRAzo526d"/>
+    <display value="Malaueg"/>
+    <definition value="Original DHIS2 option code: 235."/>
+  </concept>
+  <concept>
+    <code value="Sch46pCPgmx"/>
+    <display value="Mamanwa"/>
+    <definition value="Original DHIS2 option code: 236."/>
+  </concept>
+  <concept>
+    <code value="jXARyIsPfrV"/>
+    <display value="Mandaya"/>
+    <definition value="Original DHIS2 option code: 237."/>
+  </concept>
+  <concept>
+    <code value="ehFVEH5QZmt"/>
+    <display value="Mandaya-Mansaka"/>
+    <definition value="Original DHIS2 option code: 238."/>
+  </concept>
+  <concept>
+    <code value="XHeAf8t4zJF"/>
+    <display value="Mangguangan"/>
+    <definition value="Original DHIS2 option code: 239."/>
+  </concept>
+  <concept>
+    <code value="rHLUEftxCgh"/>
+    <display value="Mangyan"/>
+    <definition value="Original DHIS2 option code: 240."/>
+  </concept>
+  <concept>
+    <code value="sN1J5TXRfmt"/>
+    <display value="Mangyan-Alangan"/>
+    <definition value="Original DHIS2 option code: 241."/>
+  </concept>
+  <concept>
+    <code value="wUMFS1qpxLs"/>
+    <display value="Manobo/Manubo"/>
+    <definition value="Original DHIS2 option code: 242."/>
+  </concept>
+  <concept>
+    <code value="XyRdXSWHH1k"/>
+    <display value="Manobo &amp; Mamanwa"/>
+    <definition value="Original DHIS2 option code: 243."/>
+  </concept>
+  <concept>
+    <code value="qTdglgOpafm"/>
+    <display value="Manobo &amp; Mandaya"/>
+    <definition value="Original DHIS2 option code: 244."/>
+  </concept>
+  <concept>
+    <code value="NPwhvKA4fi4"/>
+    <display value="Manobo &amp; Tagaarog"/>
+    <definition value="Original DHIS2 option code: 245."/>
+  </concept>
+  <concept>
+    <code value="QKz3qSRs9EY"/>
+    <display value="Manobo Dulangan"/>
+    <definition value="Original DHIS2 option code: 246."/>
+  </concept>
+  <concept>
+    <code value="Ch31C8kGo6n"/>
+    <display value="Manobo Higaonon"/>
+    <definition value="Original DHIS2 option code: 247."/>
+  </concept>
+  <concept>
+    <code value="cjf2QZMMudg"/>
+    <display value="Manobo/Mamanwa"/>
+    <definition value="Original DHIS2 option code: 248."/>
+  </concept>
+  <concept>
+    <code value="ZRMg1rFOzV9"/>
+    <display value="Manobo-Aromanon"/>
+    <definition value="Original DHIS2 option code: 249."/>
+  </concept>
+  <concept>
+    <code value="lM44ipPFAjE"/>
+    <display value="Manobo-Ata"/>
+    <definition value="Original DHIS2 option code: 250."/>
+  </concept>
+  <concept>
+    <code value="bF1d1uuSxl5"/>
+    <display value="Manobo-Blit"/>
+    <definition value="Original DHIS2 option code: 251."/>
+  </concept>
+  <concept>
+    <code value="Es6Mt44qAce"/>
+    <display value="Manobo-Blit-Tasaday"/>
+    <definition value="Original DHIS2 option code: 252."/>
+  </concept>
+  <concept>
+    <code value="EhpdTku2Jsa"/>
+    <display value="Manobo-Dulangan"/>
+    <definition value="Original DHIS2 option code: 253."/>
+  </concept>
+  <concept>
+    <code value="uj1p4gKGvi3"/>
+    <display value="Manobo-Dulungan-Lambangian"/>
+    <definition value="Original DHIS2 option code: 254."/>
+  </concept>
+  <concept>
+    <code value="XsNbzI1NsjM"/>
+    <display value="Manobo-Dunggoanon"/>
+    <definition value="Original DHIS2 option code: 255."/>
+  </concept>
+  <concept>
+    <code value="dBkULIwvoFW"/>
+    <display value="Manobo-Kirenteken"/>
+    <definition value="Original DHIS2 option code: 256."/>
+  </concept>
+  <concept>
+    <code value="QT24VS8J2u9"/>
+    <display value="Manobo-Kirenteken-Ilantungon"/>
+    <definition value="Original DHIS2 option code: 257."/>
+  </concept>
+  <concept>
+    <code value="Cb49npZa7Wt"/>
+    <display value="Manobo-Kulamanen"/>
+    <definition value="Original DHIS2 option code: 258."/>
+  </concept>
+  <concept>
+    <code value="M8gHkRqE48t"/>
+    <display value="Manobo-Pulangiyon"/>
+    <definition value="Original DHIS2 option code: 259."/>
+  </concept>
+  <concept>
+    <code value="VxWYDpjFtGt"/>
+    <display value="Manobo-Pulanguihon"/>
+    <definition value="Original DHIS2 option code: 260."/>
+  </concept>
+  <concept>
+    <code value="qBeHnWGC3fP"/>
+    <display value="Mansaka"/>
+    <definition value="Original DHIS2 option code: 261."/>
+  </concept>
+  <concept>
+    <code value="mjbOPbFQbbE"/>
+    <display value="Maranao"/>
+    <definition value="Original DHIS2 option code: 262."/>
+  </concept>
+  <concept>
+    <code value="yPzRRj4eNtb"/>
+    <display value="Matigsalog"/>
+    <definition value="Original DHIS2 option code: 263."/>
+  </concept>
+  <concept>
+    <code value="OYS6zmGkq6D"/>
+    <display value="Matigsalug-Manobo"/>
+    <definition value="Original DHIS2 option code: 264."/>
+  </concept>
+  <concept>
+    <code value="CjwTobV3zl1"/>
+    <display value="Obo-Manuvu"/>
+    <definition value="Original DHIS2 option code: 265."/>
+  </concept>
+  <concept>
+    <code value="RuoiKWsuBEE"/>
+    <display value="Obo-Menuvu"/>
+    <definition value="Original DHIS2 option code: 266."/>
+  </concept>
+  <concept>
+    <code value="FnvdQ49oWSi"/>
+    <display value="Obo-Monuvu"/>
+    <definition value="Original DHIS2 option code: 267."/>
+  </concept>
+  <concept>
+    <code value="DxpAlCknNAI"/>
+    <display value="Obu-Manuvu"/>
+    <definition value="Original DHIS2 option code: 268."/>
+  </concept>
+  <concept>
+    <code value="sEx1x0ni8tV"/>
+    <display value="Pala'wan"/>
+    <definition value="Original DHIS2 option code: 269."/>
+  </concept>
+  <concept>
+    <code value="Z6MxYBebnKj"/>
+    <display value="Palawan-o"/>
+    <definition value="Original DHIS2 option code: 270."/>
+  </concept>
+  <concept>
+    <code value="cyDOgi3QmOz"/>
+    <display value="Palawan-O-Ken-ey"/>
+    <definition value="Original DHIS2 option code: 271."/>
+  </concept>
+  <concept>
+    <code value="npc17aWCNyC"/>
+    <display value="Palawan-O-Tao't-Bato"/>
+    <definition value="Original DHIS2 option code: 272."/>
+  </concept>
+  <concept>
+    <code value="gHQ3mgGzvjU"/>
+    <display value="Panay Bukidnon"/>
+    <definition value="Original DHIS2 option code: 273."/>
+  </concept>
+  <concept>
+    <code value="UO41IxRFocU"/>
+    <display value="Pan-Ayanon"/>
+    <definition value="Original DHIS2 option code: 274."/>
+  </concept>
+  <concept>
+    <code value="axZfX8wyrh1"/>
+    <display value="Panay-Bukidnon"/>
+    <definition value="Original DHIS2 option code: 275."/>
+  </concept>
+  <concept>
+    <code value="dfrvAnvIJjf"/>
+    <display value="Panay-Bukidnon/Sulod"/>
+    <definition value="Original DHIS2 option code: 276."/>
+  </concept>
+  <concept>
+    <code value="H4XLl3MdF1u"/>
+    <display value="Parananum"/>
+    <definition value="Original DHIS2 option code: 277."/>
+  </concept>
+  <concept>
+    <code value="qt3crgH1Si8"/>
+    <display value="Ratagnon"/>
+    <definition value="Original DHIS2 option code: 278."/>
+  </concept>
+  <concept>
+    <code value="ciRorWpIDVO"/>
+    <display value="Ratagnon Mangyan"/>
+    <definition value="Original DHIS2 option code: 279."/>
+  </concept>
+  <concept>
+    <code value="yyVDeRJNzzA"/>
+    <display value="Sama"/>
+    <definition value="Original DHIS2 option code: 280."/>
+  </concept>
+  <concept>
+    <code value="zCs1FNdYe8M"/>
+    <display value="Sama Bangingi"/>
+    <definition value="Original DHIS2 option code: 281."/>
+  </concept>
+  <concept>
+    <code value="iazjpV1fTn2"/>
+    <display value="Samal"/>
+    <definition value="Original DHIS2 option code: 282."/>
+  </concept>
+  <concept>
+    <code value="ZFbhTBz9k8W"/>
+    <display value="Sibuyan Mangyan-Tagabukid"/>
+    <definition value="Original DHIS2 option code: 283."/>
+  </concept>
+  <concept>
+    <code value="jupXnYaWH4b"/>
+    <display value="Sibuyan Manyan Tagabukid"/>
+    <definition value="Original DHIS2 option code: 284."/>
+  </concept>
+  <concept>
+    <code value="QXjQmdHcuyv"/>
+    <display value="Sibuyan-Mangyan"/>
+    <definition value="Original DHIS2 option code: 285."/>
+  </concept>
+  <concept>
+    <code value="nbQ9wA5P5PO"/>
+    <display value="Subanen"/>
+    <definition value="Original DHIS2 option code: 286."/>
+  </concept>
+  <concept>
+    <code value="LmrEk4py7Xh"/>
+    <display value="Subanen/Subanon"/>
+    <definition value="Original DHIS2 option code: 287."/>
+  </concept>
+  <concept>
+    <code value="Dy6p1qIJmqy"/>
+    <display value="Subanon"/>
+    <definition value="Original DHIS2 option code: 288."/>
+  </concept>
+  <concept>
+    <code value="CNwRZQZRR0C"/>
+    <display value="Tadyawan"/>
+    <definition value="Original DHIS2 option code: 289."/>
+  </concept>
+  <concept>
+    <code value="MZhW6KaWoSG"/>
+    <display value="Tadyawan mangyan"/>
+    <definition value="Original DHIS2 option code: 290."/>
+  </concept>
+  <concept>
+    <code value="w7F46LS66N6"/>
+    <display value="Tadyawan-Mangyan"/>
+    <definition value="Original DHIS2 option code: 291."/>
+  </concept>
+  <concept>
+    <code value="Fk80Ns912Hn"/>
+    <display value="Tagabawa"/>
+    <definition value="Original DHIS2 option code: 292."/>
+  </concept>
+  <concept>
+    <code value="DBLUmqbzzJ5"/>
+    <display value="Tagakaolo/Tagakaulo"/>
+    <definition value="Original DHIS2 option code: 293."/>
+  </concept>
+  <concept>
+    <code value="scpp8uD3tBG"/>
+    <display value="Tagbanua"/>
+    <definition value="Original DHIS2 option code: 294."/>
+  </concept>
+  <concept>
+    <code value="U2YPKlIiuPD"/>
+    <display value="Tagbanua-Calamian"/>
+    <definition value="Original DHIS2 option code: 295."/>
+  </concept>
+  <concept>
+    <code value="idK2ioIxi2w"/>
+    <display value="Tagbanua-Kalamianen"/>
+    <definition value="Original DHIS2 option code: 296."/>
+  </concept>
+  <concept>
+    <code value="XbdfPOvObee"/>
+    <display value="Tagbanua-Tandulanen"/>
+    <definition value="Original DHIS2 option code: 297."/>
+  </concept>
+  <concept>
+    <code value="tGuaY0FSek7"/>
+    <display value="Talaandig"/>
+    <definition value="Original DHIS2 option code: 298."/>
+  </concept>
+  <concept>
+    <code value="VZN9WT7v4wt"/>
+    <display value="Talaingod"/>
+    <definition value="Original DHIS2 option code: 299."/>
+  </concept>
+  <concept>
+    <code value="rJQlA3o6KYn"/>
+    <display value="Tasaday"/>
+    <definition value="Original DHIS2 option code: 300."/>
+  </concept>
+  <concept>
+    <code value="HLzIhnUfE41"/>
+    <display value="Tau-buid"/>
+    <definition value="Original DHIS2 option code: 301."/>
+  </concept>
+  <concept>
+    <code value="ik91vz7xuDR"/>
+    <display value="Tau-buid Mangyan"/>
+    <definition value="Original DHIS2 option code: 302."/>
+  </concept>
+  <concept>
+    <code value="pN33bwk23tI"/>
+    <display value="Tausug"/>
+    <definition value="Original DHIS2 option code: 303."/>
+  </concept>
+  <concept>
+    <code value="z831zcjq8Jw"/>
+    <display value="Tboli - Ubo"/>
+    <definition value="Original DHIS2 option code: 304."/>
+  </concept>
+  <concept>
+    <code value="a48ngGN8LPR"/>
+    <display value="Tboli, Manobo"/>
+    <definition value="Original DHIS2 option code: 305."/>
+  </concept>
+  <concept>
+    <code value="y5RQKkJyqrp"/>
+    <display value="Tboli/Tboli"/>
+    <definition value="Original DHIS2 option code: 306."/>
+  </concept>
+  <concept>
+    <code value="LKKtlAcOKQD"/>
+    <display value="Teduray"/>
+    <definition value="Original DHIS2 option code: 307."/>
+  </concept>
+  <concept>
+    <code value="EsqhvrFNYNu"/>
+    <display value="Tigwahanon"/>
+    <definition value="Original DHIS2 option code: 308."/>
+  </concept>
+  <concept>
+    <code value="vmW2i0CUMfc"/>
+    <display value="Tinananen"/>
+    <definition value="Original DHIS2 option code: 309."/>
+  </concept>
+  <concept>
+    <code value="JOEIVibNpcA"/>
+    <display value="Tingguian"/>
+    <definition value="Original DHIS2 option code: 310."/>
+  </concept>
+  <concept>
+    <code value="lGH5iPks3oG"/>
+    <display value="Tinguian"/>
+    <definition value="Original DHIS2 option code: 311."/>
+  </concept>
+  <concept>
+    <code value="vxcsE6Dj1it"/>
+    <display value="Tinguian-Illaud"/>
+    <definition value="Original DHIS2 option code: 312."/>
+  </concept>
+  <concept>
+    <code value="xk1cRtw1kh0"/>
+    <display value="Tinonanon- Monuvu"/>
+    <definition value="Original DHIS2 option code: 313."/>
+  </concept>
+  <concept>
+    <code value="jzr5nQ7QEPi"/>
+    <display value="Tiruray"/>
+    <definition value="Original DHIS2 option code: 314."/>
+  </concept>
+  <concept>
+    <code value="uhHTatV4d5q"/>
+    <display value="Tuwali"/>
+    <definition value="Original DHIS2 option code: 315."/>
+  </concept>
+  <concept>
+    <code value="hn50DhGigEi"/>
+    <display value="Tuwali-Kele-i"/>
+    <definition value="Original DHIS2 option code: 316."/>
+  </concept>
+  <concept>
+    <code value="kaDwShh8EBO"/>
+    <display value="Ubo"/>
+    <definition value="Original DHIS2 option code: 317."/>
+  </concept>
+  <concept>
+    <code value="XfxReeOyfND"/>
+    <display value="Ubo Monuvu/Manobo-Ubo/Ubo Manobo/Ubo Manuvu/Ubo/Menuvu"/>
+    <definition value="Original DHIS2 option code: 318."/>
+  </concept>
+  <concept>
+    <code value="FfqQod08XvH"/>
+    <display value="Ubo-Manobo"/>
+    <definition value="Original DHIS2 option code: 319."/>
+  </concept>
+  <concept>
+    <code value="Hagd9GCbSIh"/>
+    <display value="Umayamnon"/>
+    <definition value="Original DHIS2 option code: 320."/>
+  </concept>
+  <concept>
+    <code value="F39y21NLElc"/>
+    <display value="Yapayao"/>
+    <definition value="Original DHIS2 option code: 321."/>
+  </concept>
+  <concept>
+    <code value="NrZu6vx6gbK"/>
+    <display value="Yogad"/>
+    <definition value="Original DHIS2 option code: 322."/>
+  </concept>
+  <concept>
+    <code value="Edees0pYmzR"/>
+    <display value="Badjao"/>
+    <definition value="Original DHIS2 option code: 323."/>
+  </concept>
+  <concept>
+    <code value="j5jDrfUre28"/>
+    <display value="Iranun/Iraynun"/>
+    <definition value="Original DHIS2 option code: 324."/>
+  </concept>
+  <concept>
+    <code value="FIBnli0WyjS"/>
+    <display value="Jama Mapun"/>
+    <definition value="Original DHIS2 option code: 325."/>
+  </concept>
+  <concept>
+    <code value="GLp1KKV6Lvn"/>
+    <display value="Maguindanao"/>
+    <definition value="Original DHIS2 option code: 326."/>
+  </concept>
+  <concept>
+    <code value="dIe1pjOJ6uU"/>
+    <display value="  Molbog"/>
+    <definition value="Original DHIS2 option code: 327."/>
+  </concept>
+  <concept>
+    <code value="vOXRKpSA5uM"/>
+    <display value="Palawani"/>
+    <definition value="Original DHIS2 option code: 328."/>
+  </concept>
+  <concept>
+    <code value="kgDvn2wttNT"/>
+    <display value="Sama Badjao"/>
+    <definition value="Original DHIS2 option code: 329."/>
+  </concept>
+  <concept>
+    <code value="Bfxnsv3JOvb"/>
+    <display value="Sama Dilaut/Sama Laut"/>
+    <definition value="Original DHIS2 option code: 330."/>
+  </concept>
+  <concept>
+    <code value="K2I1nQ3bcQa"/>
+    <display value="Sangir/Sangil"/>
+    <definition value="Original DHIS2 option code: 331."/>
+  </concept>
+  <concept>
+    <code value="F10LzCHAFGS"/>
+    <display value="Yakan"/>
+    <definition value="Original DHIS2 option code: 332."/>
+  </concept>
+  <concept>
+    <code value="d8iVc0yFg0Y"/>
+    <display value="Others"/>
+    <definition value="Original DHIS2 option code: 999."/>
+  </concept>
+</CodeSystem>

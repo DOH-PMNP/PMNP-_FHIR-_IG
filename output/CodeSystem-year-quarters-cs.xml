@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="year-quarters-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem year-quarters-cs</b></p><a name="year-quarters-cs"> </a><a name="hcyear-quarters-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/year-quarters-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">MJK75eO2ZPh<a name="year-quarters-cs-MJK75eO2ZPh"> </a></td><td>Q1</td><td>Original DHIS2 option code: Q1.</td></tr><tr><td style="white-space:nowrap">txsNMbeNPhj<a name="year-quarters-cs-txsNMbeNPhj"> </a></td><td>Q2</td><td>Original DHIS2 option code: Q2.</td></tr><tr><td style="white-space:nowrap">a3mJ3oI1Q67<a name="year-quarters-cs-a3mJ3oI1Q67"> </a></td><td>Q3</td><td>Original DHIS2 option code: Q3.</td></tr><tr><td style="white-space:nowrap">HzgpIAvM267<a name="year-quarters-cs-HzgpIAvM267"> </a></td><td>Q4</td><td>Original DHIS2 option code: Q4.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/year-quarters-cs"/>
+  <version value="0.1.0"/>
+  <name value="YearQuartersCS"/>
+  <title value="Year Quarters CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Year Quarters. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="4"/>
+  <concept>
+    <code value="MJK75eO2ZPh"/>
+    <display value="Q1"/>
+    <definition value="Original DHIS2 option code: Q1."/>
+  </concept>
+  <concept>
+    <code value="txsNMbeNPhj"/>
+    <display value="Q2"/>
+    <definition value="Original DHIS2 option code: Q2."/>
+  </concept>
+  <concept>
+    <code value="a3mJ3oI1Q67"/>
+    <display value="Q3"/>
+    <definition value="Original DHIS2 option code: Q3."/>
+  </concept>
+  <concept>
+    <code value="HzgpIAvM267"/>
+    <display value="Q4"/>
+    <definition value="Original DHIS2 option code: Q4."/>
+  </concept>
+</CodeSystem>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="dhis2-org-unit-level"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet dhis2-org-unit-level</b></p><a name="dhis2-org-unit-level"> </a><a name="hcdhis2-org-unit-level"> </a><ul><li>Include all codes defined in <a href="CodeSystem-dhis2-org-unit-level.html"><code>https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span></li></ul></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/ValueSet/dhis2-org-unit-level"/>
+  <version value="0.1.0"/>
+  <name value="DHIS2OrgUnitLevelVS"/>
+  <title value="DHIS2 Organisation Unit Level"/>
+  <status value="draft"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="Allowed PMNP DHIS2 organisation unit hierarchy levels."/>
+  <compose>
+    <include>
+      <system value="https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level"/>
+    </include>
+  </compose>
+</ValueSet>

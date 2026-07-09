@@ -1,0 +1,69 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/extension-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "extension-cs"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem extension-cs</b></p><a name=\"extension-cs\"> </a><a name=\"hcextension-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/extension-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">yuSAJclvHTb<a name=\"extension-cs-yuSAJclvHTb\"> </a></td><td>I</td><td>Original DHIS2 option code: I.</td></tr><tr><td style=\"white-space:nowrap\">boNwpkXTO80<a name=\"extension-cs-boNwpkXTO80\"> </a></td><td>II</td><td>Original DHIS2 option code: II.</td></tr><tr><td style=\"white-space:nowrap\">iblXAnffHwH<a name=\"extension-cs-iblXAnffHwH\"> </a></td><td>III</td><td>Original DHIS2 option code: III.</td></tr><tr><td style=\"white-space:nowrap\">y0iYNjExeKy<a name=\"extension-cs-y0iYNjExeKy\"> </a></td><td>IV</td><td>Original DHIS2 option code: IV.</td></tr><tr><td style=\"white-space:nowrap\">NmtIf3BE4NQ<a name=\"extension-cs-NmtIf3BE4NQ\"> </a></td><td>V</td><td>Original DHIS2 option code: V.</td></tr><tr><td style=\"white-space:nowrap\">da23u0AfGNX<a name=\"extension-cs-da23u0AfGNX\"> </a></td><td>Jr</td><td>Original DHIS2 option code: Jr.</td></tr><tr><td style=\"white-space:nowrap\">j95bDzGv74w<a name=\"extension-cs-j95bDzGv74w\"> </a></td><td>Sr</td><td>Original DHIS2 option code: Sr.</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/extension-cs"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/extension-cs>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "ExtensionCS"] ; # 
+  fhir:title [ fhir:v "Extension CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "DHIS2 option values for Extension. Option UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "7"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "yuSAJclvHTb" ] ;
+     fhir:display [ fhir:v "I" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: I." ]
+  ] [
+     fhir:code [ fhir:v "boNwpkXTO80" ] ;
+     fhir:display [ fhir:v "II" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: II." ]
+  ] [
+     fhir:code [ fhir:v "iblXAnffHwH" ] ;
+     fhir:display [ fhir:v "III" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: III." ]
+  ] [
+     fhir:code [ fhir:v "y0iYNjExeKy" ] ;
+     fhir:display [ fhir:v "IV" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: IV." ]
+  ] [
+     fhir:code [ fhir:v "NmtIf3BE4NQ" ] ;
+     fhir:display [ fhir:v "V" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: V." ]
+  ] [
+     fhir:code [ fhir:v "da23u0AfGNX" ] ;
+     fhir:display [ fhir:v "Jr" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Jr." ]
+  ] [
+     fhir:code [ fhir:v "j95bDzGv74w" ] ;
+     fhir:display [ fhir:v "Sr" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Sr." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

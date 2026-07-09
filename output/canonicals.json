@@ -1,0 +1,707 @@
+[{
+  "id" : "access-to-a-sanitary-toilet-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/access-to-a-sanitary-toilet-cs",
+  "version" : "0.1.0",
+  "name" : "AccessToASanitaryToiletCS"
+},
+{
+  "id" : "approval-status-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/approval-status-cs",
+  "version" : "0.1.0",
+  "name" : "ApprovalStatusCS"
+},
+{
+  "id" : "average-number-of-meals-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/average-number-of-meals-cs",
+  "version" : "0.1.0",
+  "name" : "AverageNumberOfMealsCS"
+},
+{
+  "id" : "dhis2-org-unit-level",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level",
+  "version" : "0.1.0",
+  "name" : "DHIS2OrgUnitLevelCS"
+},
+{
+  "id" : "extension-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/extension-cs",
+  "version" : "0.1.0",
+  "name" : "ExtensionCS"
+},
+{
+  "id" : "food-group-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/food-group-cs",
+  "version" : "0.1.0",
+  "name" : "FoodGroupCS"
+},
+{
+  "id" : "frequency-of-balanced-meals-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-balanced-meals-cs",
+  "version" : "0.1.0",
+  "name" : "FrequencyOfBalancedMealsCS"
+},
+{
+  "id" : "frequency-of-occurrence-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-occurrence-cs",
+  "version" : "0.1.0",
+  "name" : "FrequencyOfOccurrenceCS"
+},
+{
+  "id" : "gender-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/gender-cs",
+  "version" : "0.1.0",
+  "name" : "GenderCS"
+},
+{
+  "id" : "government-programs-for-medical-or-social-assistance-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/government-programs-for-medical-or-social-assistance-cs",
+  "version" : "0.1.0",
+  "name" : "GovernmentProgramsForMedicalOrSocialAssistanceCS"
+},
+{
+  "id" : "height-for-age-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/height-for-age-cs",
+  "version" : "0.1.0",
+  "name" : "HeightForAgeCS"
+},
+{
+  "id" : "hh-update-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/hh-update-cs",
+  "version" : "0.1.0",
+  "name" : "HHUpdateCS"
+},
+{
+  "id" : "household-member-status-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/household-member-status-cs",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberStatusCS"
+},
+{
+  "id" : "household-status-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/household-status-cs",
+  "version" : "0.1.0",
+  "name" : "HouseholdStatusCS"
+},
+{
+  "id" : "interview-result-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/interview-result-cs",
+  "version" : "0.1.0",
+  "name" : "InterviewResultCS"
+},
+{
+  "id" : "ip-group-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/ip-group-cs",
+  "version" : "0.1.0",
+  "name" : "IPGroupCS"
+},
+{
+  "id" : "menstrual-history-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/menstrual-history-cs",
+  "version" : "0.1.0",
+  "name" : "MenstrualHistoryCS"
+},
+{
+  "id" : "muac-findings-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/muac-findings-cs",
+  "version" : "0.1.0",
+  "name" : "MUACFindingsCS"
+},
+{
+  "id" : "pmnp-quarterly-data-elements",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/pmnp-quarterly-data-elements",
+  "version" : "0.1.0",
+  "name" : "PMNPQuarterlyDataElementsCS"
+},
+{
+  "id" : "pregnancy-status-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/pregnancy-status-cs",
+  "version" : "0.1.0",
+  "name" : "PregnancyStatusCS"
+},
+{
+  "id" : "primary-source-of-drinking-water-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/primary-source-of-drinking-water-cs",
+  "version" : "0.1.0",
+  "name" : "PrimarySourceOfDrinkingWaterCS"
+},
+{
+  "id" : "primary-source-of-water-for-handwashing-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/primary-source-of-water-for-handwashing-cs",
+  "version" : "0.1.0",
+  "name" : "PrimarySourceOfWaterForHandwashingCS"
+},
+{
+  "id" : "regions-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/regions-cs",
+  "version" : "0.1.0",
+  "name" : "RegionsCS"
+},
+{
+  "id" : "relationship-with-hh-head-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/relationship-with-hh-head-cs",
+  "version" : "0.1.0",
+  "name" : "RelationshipWithHHHeadCS"
+},
+{
+  "id" : "sbc-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/sbc-cs",
+  "version" : "0.1.0",
+  "name" : "SBCCS"
+},
+{
+  "id" : "severity-of-hunger-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/severity-of-hunger-cs",
+  "version" : "0.1.0",
+  "name" : "SeverityOfHungerCS"
+},
+{
+  "id" : "social-and-behaviour-change-sbc-sessions-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/social-and-behaviour-change-sbc-sessions-cs",
+  "version" : "0.1.0",
+  "name" : "SocialAndBehaviourChangeSbcSessionsCS"
+},
+{
+  "id" : "walking-distance-to-communal-areas-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/walking-distance-to-communal-areas-cs",
+  "version" : "0.1.0",
+  "name" : "WalkingDistanceToCommunalAreasCS"
+},
+{
+  "id" : "weight-for-age-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-age-cs",
+  "version" : "0.1.0",
+  "name" : "WeightForAgeCS"
+},
+{
+  "id" : "weight-for-height-status-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-height-status-cs",
+  "version" : "0.1.0",
+  "name" : "WeightForHeightStatusCS"
+},
+{
+  "id" : "year-quarters-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/year-quarters-cs",
+  "version" : "0.1.0",
+  "name" : "YearQuartersCS"
+},
+{
+  "id" : "yes-no-i-don-t-know-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/yes-no-i-don-t-know-cs",
+  "version" : "0.1.0",
+  "name" : "YesNoIDonTKnowCS"
+},
+{
+  "id" : "yes-no-na-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/yes-no-na-cs",
+  "version" : "0.1.0",
+  "name" : "YesNoNACS"
+},
+{
+  "id" : "pmnp.survey.ig",
+  "type" : "ImplementationGuide",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ImplementationGuide/pmnp.survey.ig",
+  "version" : "0.1.0",
+  "name" : "PMNPFHIRIG"
+},
+{
+  "id" : "pmnp-quarterly-dataset-measure",
+  "type" : "Measure",
+  "url" : "https://pmnpis.org.ph/fhir/survey/Measure/pmnp-quarterly-dataset-measure",
+  "version" : "0.1.0",
+  "name" : "ScorecardQuarterlyDataSetMeasure"
+},
+{
+  "id" : "household-1-interview-details-questionnaire",
+  "type" : "Questionnaire",
+  "url" : "https://pmnpis.org.ph/fhir/survey/Questionnaire/household-1-interview-details-questionnaire",
+  "version" : "0.1.0",
+  "name" : "Household1InterviewDetailsQuestionnaire"
+},
+{
+  "id" : "household-2-general-survey-questionnaire",
+  "type" : "Questionnaire",
+  "url" : "https://pmnpis.org.ph/fhir/survey/Questionnaire/household-2-general-survey-questionnaire",
+  "version" : "0.1.0",
+  "name" : "Household2GeneralSurveyQuestionnaire"
+},
+{
+  "id" : "household-3-interview-result-questionnaire",
+  "type" : "Questionnaire",
+  "url" : "https://pmnpis.org.ph/fhir/survey/Questionnaire/household-3-interview-result-questionnaire",
+  "version" : "0.1.0",
+  "name" : "Household3InterviewResultQuestionnaire"
+},
+{
+  "id" : "household-member-demographic-details-questionnaire",
+  "type" : "Questionnaire",
+  "url" : "https://pmnpis.org.ph/fhir/survey/Questionnaire/household-member-demographic-details-questionnaire",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberDemographicDetailsQuestionnaire"
+},
+{
+  "id" : "household-member-scorecard-survey-questionnaire",
+  "type" : "Questionnaire",
+  "url" : "https://pmnpis.org.ph/fhir/survey/Questionnaire/household-member-scorecard-survey-questionnaire",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberScorecardSurveyQuestionnaire"
+},
+{
+  "id" : "household-member-vaccination-details-questionnaire",
+  "type" : "Questionnaire",
+  "url" : "https://pmnpis.org.ph/fhir/survey/Questionnaire/household-member-vaccination-details-questionnaire",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberVaccinationDetailsQuestionnaire"
+},
+{
+  "id" : "dhis2-organization",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization",
+  "version" : "0.1.0",
+  "name" : "DHIS2Organization"
+},
+{
+  "id" : "household-attr-aafn0hwuzek",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-aafn0hwuzek",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttrAaFN0HwuzeK"
+},
+{
+  "id" : "household-attr-buezqeerqa7",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-buezqeerqa7",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttrBUEzQEErqa7"
+},
+{
+  "id" : "household-attr-cnqaoqva9s2",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-cnqaoqva9s2",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttrCNqaoQva9S2"
+},
+{
+  "id" : "household-attr-d9fgfe9amkz",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-d9fgfe9amkz",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttrD9fGfe9AmkZ"
+},
+{
+  "id" : "household-attr-efagod4mt0u",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-efagod4mt0u",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttrEFaGod4mt0u"
+},
+{
+  "id" : "household-attr-ehf1xzxtgkm",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-ehf1xzxtgkm",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttrEhf1xzXtGkm"
+},
+{
+  "id" : "household-attr-emybznrdn0t",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-emybznrdn0t",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttreMYBznRdn0t"
+},
+{
+  "id" : "household-attr-ensvmksqovy",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-ensvmksqovy",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttreNSVMKSqOVY"
+},
+{
+  "id" : "household-attr-gxs8sdjl19y",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-gxs8sdjl19y",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttrGXs8SDJL19y"
+},
+{
+  "id" : "household-attr-hynm3cjylje",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-hynm3cjylje",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttrHYNM3CJYLje"
+},
+{
+  "id" : "household-attr-ikossyjjzis",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-ikossyjjzis",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttrIKOSsYJJZis"
+},
+{
+  "id" : "household-attr-j2kmqw53crl",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-j2kmqw53crl",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttrJ2KmQw53CRl"
+},
+{
+  "id" : "household-attr-zgpjg7g997n",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-zgpjg7g997n",
+  "version" : "0.1.0",
+  "name" : "HouseholdAttrZGPJg7g997n"
+},
+{
+  "id" : "household-member-attr-d2n5w4zpxuo",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-d2n5w4zpxuo",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberAttrd2n5w4zpxuo"
+},
+{
+  "id" : "household-member-attr-g276qf2fxhi",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-g276qf2fxhi",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberAttrg276qF2fXHi"
+},
+{
+  "id" : "household-member-attr-h42ayy9jmir",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-h42ayy9jmir",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberAttrH42aYY9JMIR"
+},
+{
+  "id" : "household-member-attr-jjfcu1l7ll1",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-jjfcu1l7ll1",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberAttrJjFcU1L7Ll1"
+},
+{
+  "id" : "household-member-attr-ltrtlnwualg",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-ltrtlnwualg",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberAttrLTRTLnWUaLG"
+},
+{
+  "id" : "household-member-attr-oiovgqveyy9",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-oiovgqveyy9",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberAttrOiOvGqVEyY9"
+},
+{
+  "id" : "household-member-attr-q0wegmbwi0p",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-q0wegmbwi0p",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberAttrq0WEgMBwi0p"
+},
+{
+  "id" : "household-member-attr-wxn2pulymoy",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-wxn2pulymoy",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberAttrwxN2PuLymoY"
+},
+{
+  "id" : "household-member-attr-x2oln1oyp5o",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-x2oln1oyp5o",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberAttrX2Oln1OyP5o"
+},
+{
+  "id" : "household-member-attr-xdssvssunfs",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-xdssvssunfs",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberAttrxDSSvssuNFs"
+},
+{
+  "id" : "household-member-attr-xwmjheddpgc",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-xwmjheddpgc",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberAttrxwMJHEDdpGc"
+},
+{
+  "id" : "household-member-name-suffix-code",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-name-suffix-code",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberNameSuffixCode"
+},
+{
+  "id" : "pmnp-household",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/pmnp-household",
+  "version" : "0.1.0",
+  "name" : "PMNPHousehold"
+},
+{
+  "id" : "pmnp-household-member",
+  "type" : "StructureDefinition",
+  "url" : "https://pmnpis.org.ph/fhir/survey/StructureDefinition/pmnp-household-member",
+  "version" : "0.1.0",
+  "name" : "PMNPHouseholdMember"
+},
+{
+  "id" : "access-to-a-sanitary-toilet-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/access-to-a-sanitary-toilet-vs",
+  "version" : "0.1.0",
+  "name" : "AccessToASanitaryToiletVS"
+},
+{
+  "id" : "approval-status-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/approval-status-vs",
+  "version" : "0.1.0",
+  "name" : "ApprovalStatusVS"
+},
+{
+  "id" : "average-number-of-meals-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/average-number-of-meals-vs",
+  "version" : "0.1.0",
+  "name" : "AverageNumberOfMealsVS"
+},
+{
+  "id" : "dhis2-org-unit-level",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/dhis2-org-unit-level",
+  "version" : "0.1.0",
+  "name" : "DHIS2OrgUnitLevelVS"
+},
+{
+  "id" : "extension-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/extension-vs",
+  "version" : "0.1.0",
+  "name" : "ExtensionVS"
+},
+{
+  "id" : "food-group-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/food-group-vs",
+  "version" : "0.1.0",
+  "name" : "FoodGroupVS"
+},
+{
+  "id" : "frequency-of-balanced-meals-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/frequency-of-balanced-meals-vs",
+  "version" : "0.1.0",
+  "name" : "FrequencyOfBalancedMealsVS"
+},
+{
+  "id" : "frequency-of-occurrence-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/frequency-of-occurrence-vs",
+  "version" : "0.1.0",
+  "name" : "FrequencyOfOccurrenceVS"
+},
+{
+  "id" : "gender-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/gender-vs",
+  "version" : "0.1.0",
+  "name" : "GenderVS"
+},
+{
+  "id" : "government-programs-for-medical-or-social-assistance-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/government-programs-for-medical-or-social-assistance-vs",
+  "version" : "0.1.0",
+  "name" : "GovernmentProgramsForMedicalOrSocialAssistanceVS"
+},
+{
+  "id" : "height-for-age-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/height-for-age-vs",
+  "version" : "0.1.0",
+  "name" : "HeightForAgeVS"
+},
+{
+  "id" : "hh-update-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/hh-update-vs",
+  "version" : "0.1.0",
+  "name" : "HHUpdateVS"
+},
+{
+  "id" : "household-member-status-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/household-member-status-vs",
+  "version" : "0.1.0",
+  "name" : "HouseholdMemberStatusVS"
+},
+{
+  "id" : "household-status-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/household-status-vs",
+  "version" : "0.1.0",
+  "name" : "HouseholdStatusVS"
+},
+{
+  "id" : "interview-result-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/interview-result-vs",
+  "version" : "0.1.0",
+  "name" : "InterviewResultVS"
+},
+{
+  "id" : "ip-group-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/ip-group-vs",
+  "version" : "0.1.0",
+  "name" : "IPGroupVS"
+},
+{
+  "id" : "menstrual-history-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/menstrual-history-vs",
+  "version" : "0.1.0",
+  "name" : "MenstrualHistoryVS"
+},
+{
+  "id" : "muac-findings-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/muac-findings-vs",
+  "version" : "0.1.0",
+  "name" : "MUACFindingsVS"
+},
+{
+  "id" : "pregnancy-status-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/pregnancy-status-vs",
+  "version" : "0.1.0",
+  "name" : "PregnancyStatusVS"
+},
+{
+  "id" : "primary-source-of-drinking-water-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/primary-source-of-drinking-water-vs",
+  "version" : "0.1.0",
+  "name" : "PrimarySourceOfDrinkingWaterVS"
+},
+{
+  "id" : "primary-source-of-water-for-handwashing-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/primary-source-of-water-for-handwashing-vs",
+  "version" : "0.1.0",
+  "name" : "PrimarySourceOfWaterForHandwashingVS"
+},
+{
+  "id" : "regions-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/regions-vs",
+  "version" : "0.1.0",
+  "name" : "RegionsVS"
+},
+{
+  "id" : "relationship-with-hh-head-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/relationship-with-hh-head-vs",
+  "version" : "0.1.0",
+  "name" : "RelationshipWithHHHeadVS"
+},
+{
+  "id" : "sbc-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/sbc-vs",
+  "version" : "0.1.0",
+  "name" : "SBCVS"
+},
+{
+  "id" : "severity-of-hunger-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/severity-of-hunger-vs",
+  "version" : "0.1.0",
+  "name" : "SeverityOfHungerVS"
+},
+{
+  "id" : "social-and-behaviour-change-sbc-sessions-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/social-and-behaviour-change-sbc-sessions-vs",
+  "version" : "0.1.0",
+  "name" : "SocialAndBehaviourChangeSbcSessionsVS"
+},
+{
+  "id" : "walking-distance-to-communal-areas-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/walking-distance-to-communal-areas-vs",
+  "version" : "0.1.0",
+  "name" : "WalkingDistanceToCommunalAreasVS"
+},
+{
+  "id" : "weight-for-age-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/weight-for-age-vs",
+  "version" : "0.1.0",
+  "name" : "WeightForAgeVS"
+},
+{
+  "id" : "weight-for-height-status-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/weight-for-height-status-vs",
+  "version" : "0.1.0",
+  "name" : "WeightForHeightStatusVS"
+},
+{
+  "id" : "year-quarters-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/year-quarters-vs",
+  "version" : "0.1.0",
+  "name" : "YearQuartersVS"
+},
+{
+  "id" : "yes-no-i-don-t-know-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/yes-no-i-don-t-know-vs",
+  "version" : "0.1.0",
+  "name" : "YesNoIDonTKnowVS"
+},
+{
+  "id" : "yes-no-na-vs",
+  "type" : "ValueSet",
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/yes-no-na-vs",
+  "version" : "0.1.0",
+  "name" : "YesNoNAVS"
+}]

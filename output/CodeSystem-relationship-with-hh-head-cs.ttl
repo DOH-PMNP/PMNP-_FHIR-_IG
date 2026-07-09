@@ -1,0 +1,89 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/relationship-with-hh-head-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "relationship-with-hh-head-cs"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem relationship-with-hh-head-cs</b></p><a name=\"relationship-with-hh-head-cs\"> </a><a name=\"hcrelationship-with-hh-head-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/relationship-with-hh-head-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">Ak3wIzaTDqN<a name=\"relationship-with-hh-head-cs-Ak3wIzaTDqN\"> </a></td><td>Household Head</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style=\"white-space:nowrap\">MzgoJYV8Dtd<a name=\"relationship-with-hh-head-cs-MzgoJYV8Dtd\"> </a></td><td>Spouse / Partner</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style=\"white-space:nowrap\">XtlUT88cKsc<a name=\"relationship-with-hh-head-cs-XtlUT88cKsc\"> </a></td><td>Children</td><td>Original DHIS2 option code: 3.</td></tr><tr><td style=\"white-space:nowrap\">iEM1rQeeOBJ<a name=\"relationship-with-hh-head-cs-iEM1rQeeOBJ\"> </a></td><td>Siblings</td><td>Original DHIS2 option code: 4.</td></tr><tr><td style=\"white-space:nowrap\">LUanv9SuYAi<a name=\"relationship-with-hh-head-cs-LUanv9SuYAi\"> </a></td><td>In-Laws</td><td>Original DHIS2 option code: 5.</td></tr><tr><td style=\"white-space:nowrap\">Vozj3Sn0MaR<a name=\"relationship-with-hh-head-cs-Vozj3Sn0MaR\"> </a></td><td>Grandchildren</td><td>Original DHIS2 option code: 6.</td></tr><tr><td style=\"white-space:nowrap\">kGNJadVAY2C<a name=\"relationship-with-hh-head-cs-kGNJadVAY2C\"> </a></td><td>Parents</td><td>Original DHIS2 option code: 7.</td></tr><tr><td style=\"white-space:nowrap\">y80uFA45wyX<a name=\"relationship-with-hh-head-cs-y80uFA45wyX\"> </a></td><td>Other relatives living in the house</td><td>Original DHIS2 option code: 8.</td></tr><tr><td style=\"white-space:nowrap\">OpgonBspMyv<a name=\"relationship-with-hh-head-cs-OpgonBspMyv\"> </a></td><td>Boarder</td><td>Original DHIS2 option code: 9.</td></tr><tr><td style=\"white-space:nowrap\">LSJBLHgopfM<a name=\"relationship-with-hh-head-cs-LSJBLHgopfM\"> </a></td><td>Domestic helper</td><td>Original DHIS2 option code: 10.</td></tr><tr><td style=\"white-space:nowrap\">JXqyVls9WXS<a name=\"relationship-with-hh-head-cs-JXqyVls9WXS\"> </a></td><td>Yaya/Taga-pag-alaga (Child caregiver)</td><td>Original DHIS2 option code: 11.</td></tr><tr><td style=\"white-space:nowrap\">VxIshHCRgbA<a name=\"relationship-with-hh-head-cs-VxIshHCRgbA\"> </a></td><td>Non-relative</td><td>Original DHIS2 option code: 12.</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/relationship-with-hh-head-cs"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/relationship-with-hh-head-cs>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "RelationshipWithHHHeadCS"] ; # 
+  fhir:title [ fhir:v "Relationship with HH Head CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "DHIS2 option values for Relationship with HH Head. Option UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "12"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "Ak3wIzaTDqN" ] ;
+     fhir:display [ fhir:v "Household Head" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 1." ]
+  ] [
+     fhir:code [ fhir:v "MzgoJYV8Dtd" ] ;
+     fhir:display [ fhir:v "Spouse / Partner" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 2." ]
+  ] [
+     fhir:code [ fhir:v "XtlUT88cKsc" ] ;
+     fhir:display [ fhir:v "Children" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 3." ]
+  ] [
+     fhir:code [ fhir:v "iEM1rQeeOBJ" ] ;
+     fhir:display [ fhir:v "Siblings" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 4." ]
+  ] [
+     fhir:code [ fhir:v "LUanv9SuYAi" ] ;
+     fhir:display [ fhir:v "In-Laws" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 5." ]
+  ] [
+     fhir:code [ fhir:v "Vozj3Sn0MaR" ] ;
+     fhir:display [ fhir:v "Grandchildren" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 6." ]
+  ] [
+     fhir:code [ fhir:v "kGNJadVAY2C" ] ;
+     fhir:display [ fhir:v "Parents" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 7." ]
+  ] [
+     fhir:code [ fhir:v "y80uFA45wyX" ] ;
+     fhir:display [ fhir:v "Other relatives living in the house" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 8." ]
+  ] [
+     fhir:code [ fhir:v "OpgonBspMyv" ] ;
+     fhir:display [ fhir:v "Boarder" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 9." ]
+  ] [
+     fhir:code [ fhir:v "LSJBLHgopfM" ] ;
+     fhir:display [ fhir:v "Domestic helper" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 10." ]
+  ] [
+     fhir:code [ fhir:v "JXqyVls9WXS" ] ;
+     fhir:display [ fhir:v "Yaya/Taga-pag-alaga (Child caregiver)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 11." ]
+  ] [
+     fhir:code [ fhir:v "VxIshHCRgbA" ] ;
+     fhir:display [ fhir:v "Non-relative" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 12." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

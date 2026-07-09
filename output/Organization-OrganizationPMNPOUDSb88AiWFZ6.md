@@ -1,0 +1,66 @@
+# Organization - Panaytayan - PMNP FHIR Implementation Guide v0.1.0
+
+* [**Table of Contents**](toc.md)
+* [**Artifacts Summary**](artifacts.md)
+* **Organization - Panaytayan**
+
+## Example Organization: Organization - Panaytayan
+
+Profile: [DHIS2 Organization](StructureDefinition-dhis2-organization.md)
+
+**identifier**: Resource identifier/DSb88AiWFZ6, Organization identifier/0501730026
+
+**active**: true
+
+**type**: Barangay
+
+**name**: Panaytayan
+
+**partOf**: [Organization Ragay](Organization-OrganizationPMNPOUv1v61RA27uG.md)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Organization",
+  "id" : "OrganizationPMNPOUDSb88AiWFZ6",
+  "meta" : {
+    "profile" : ["https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization"]
+  },
+  "identifier" : [{
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "RI"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit",
+    "value" : "DSb88AiWFZ6"
+  },
+  {
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "XX"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit-code",
+    "value" : "0501730026"
+  }],
+  "active" : true,
+  "type" : [{
+    "coding" : [{
+      "system" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level",
+      "code" : "barangay",
+      "display" : "Barangay"
+    }]
+  }],
+  "name" : "Panaytayan",
+  "partOf" : {
+    "reference" : "Organization/OrganizationPMNPOUv1v61RA27uG"
+  }
+}
+
+```

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="household-member-status-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem household-member-status-cs</b></p><a name="household-member-status-cs"> </a><a name="hchousehold-member-status-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/household-member-status-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">U6V3QvGDXc5<a name="household-member-status-cs-U6V3QvGDXc5"> </a></td><td>Currently part of the household</td><td>Original DHIS2 option code: 000.</td></tr><tr><td style="white-space:nowrap">yCRZnr8P14W<a name="household-member-status-cs-yCRZnr8P14W"> </a></td><td>Deceased</td><td>Original DHIS2 option code: 001.</td></tr><tr><td style="white-space:nowrap">SDceaXsmVrm<a name="household-member-status-cs-SDceaXsmVrm"> </a></td><td>Not part of the household</td><td>Original DHIS2 option code: 002.</td></tr><tr><td style="white-space:nowrap">iojPNR44NG6<a name="household-member-status-cs-iojPNR44NG6"> </a></td><td>Formed a new household</td><td>Original DHIS2 option code: 003.</td></tr><tr><td style="white-space:nowrap">SwDUxqkI6jJ<a name="household-member-status-cs-SwDUxqkI6jJ"> </a></td><td>Migrated</td><td>Original DHIS2 option code: 004.</td></tr><tr><td style="white-space:nowrap">fo7vS5xmSIP<a name="household-member-status-cs-fo7vS5xmSIP"> </a></td><td>Duplicate</td><td>Original DHIS2 option code: 008.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/household-member-status-cs"/>
+  <version value="0.1.0"/>
+  <name value="HouseholdMemberStatusCS"/>
+  <title value="Household Member Status CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Household Member Status. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="6"/>
+  <concept>
+    <code value="U6V3QvGDXc5"/>
+    <display value="Currently part of the household"/>
+    <definition value="Original DHIS2 option code: 000."/>
+  </concept>
+  <concept>
+    <code value="yCRZnr8P14W"/>
+    <display value="Deceased"/>
+    <definition value="Original DHIS2 option code: 001."/>
+  </concept>
+  <concept>
+    <code value="SDceaXsmVrm"/>
+    <display value="Not part of the household"/>
+    <definition value="Original DHIS2 option code: 002."/>
+  </concept>
+  <concept>
+    <code value="iojPNR44NG6"/>
+    <display value="Formed a new household"/>
+    <definition value="Original DHIS2 option code: 003."/>
+  </concept>
+  <concept>
+    <code value="SwDUxqkI6jJ"/>
+    <display value="Migrated"/>
+    <definition value="Original DHIS2 option code: 004."/>
+  </concept>
+  <concept>
+    <code value="fo7vS5xmSIP"/>
+    <display value="Duplicate"/>
+    <definition value="Original DHIS2 option code: 008."/>
+  </concept>
+</CodeSystem>

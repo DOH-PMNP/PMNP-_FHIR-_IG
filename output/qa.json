@@ -1,0 +1,19 @@
+{
+  "url" : "https://pmnpis.org.ph/fhir/survey/ImplementationGuide/pmnp.survey.ig",
+  "name" : "PMNPFHIRIG",
+  "title" : "PMNP FHIR Implementation Guide",
+  "description" : "Philippine Multisectoral Nutrition Project - PMNP FHIR Implementation Guide",
+  "status" : "draft",
+  "package-id" : "pmnp.survey.ig",
+  "ig-ver" : "0.1.0",
+  "date" : "Thu, 30 Apr, 2026 10:38:34 +0000",
+  "dateISO8601" : "2026-04-30T10:38:34+00:00",
+  "errs" : 150,
+  "warnings" : 13123,
+  "hints" : 631,
+  "suppressed-hints" : 0,
+  "suppressed-warnings" : 0,
+  "version" : "4.0.1",
+  "tool" : "5.0.0 (3)",
+  "maxMemory" : 3834509416
+}

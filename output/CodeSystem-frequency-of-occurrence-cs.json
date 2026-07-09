@@ -1,0 +1,42 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "frequency-of-occurrence-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem frequency-of-occurrence-cs</b></p><a name=\"frequency-of-occurrence-cs\"> </a><a name=\"hcfrequency-of-occurrence-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-occurrence-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">u2RHy2WYsoq<a name=\"frequency-of-occurrence-cs-u2RHy2WYsoq\"> </a></td><td>Rarely (1-2 times in the past 30 days)</td><td>Original DHIS2 option code: Rarely.</td></tr><tr><td style=\"white-space:nowrap\">OgBGvSYRCW2<a name=\"frequency-of-occurrence-cs-OgBGvSYRCW2\"> </a></td><td>Sometimes (3-10 times)</td><td>Original DHIS2 option code: Sometimes.</td></tr><tr><td style=\"white-space:nowrap\">uH5q7IvIOUk<a name=\"frequency-of-occurrence-cs-uH5q7IvIOUk\"> </a></td><td>Often (more than 10 times)</td><td>Original DHIS2 option code: Often.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-occurrence-cs",
+  "version" : "0.1.0",
+  "name" : "FrequencyOfOccurrenceCS",
+  "title" : "frequency of occurrence CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for frequency of occurrence. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 3,
+  "concept" : [{
+    "code" : "u2RHy2WYsoq",
+    "display" : "Rarely (1-2 times in the past 30 days)",
+    "definition" : "Original DHIS2 option code: Rarely."
+  },
+  {
+    "code" : "OgBGvSYRCW2",
+    "display" : "Sometimes (3-10 times)",
+    "definition" : "Original DHIS2 option code: Sometimes."
+  },
+  {
+    "code" : "uH5q7IvIOUk",
+    "display" : "Often (more than 10 times)",
+    "definition" : "Original DHIS2 option code: Often."
+  }]
+}

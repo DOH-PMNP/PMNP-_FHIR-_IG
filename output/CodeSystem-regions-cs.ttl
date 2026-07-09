@@ -1,0 +1,121 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/regions-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "regions-cs"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem regions-cs</b></p><a name=\"regions-cs\"> </a><a name=\"hcregions-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/regions-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">b82LEn1zzkA<a name=\"regions-cs-b82LEn1zzkA\"> </a></td><td>National Capital Region (NCR)</td><td>Original DHIS2 option code: National Capital Region (NCR).</td></tr><tr><td style=\"white-space:nowrap\">sCXr6uD6zhJ<a name=\"regions-cs-sCXr6uD6zhJ\"> </a></td><td>Cordillera Administrative Region (CAR)</td><td>Original DHIS2 option code: Cordillera Administrative Region (CAR).</td></tr><tr><td style=\"white-space:nowrap\">KfQMitTP9eu<a name=\"regions-cs-KfQMitTP9eu\"> </a></td><td>Region I (Ilocos Region)</td><td>Original DHIS2 option code: Region I (Ilocos Region).</td></tr><tr><td style=\"white-space:nowrap\">dSBMZfNyhxZ<a name=\"regions-cs-dSBMZfNyhxZ\"> </a></td><td>Region II (Cagayan Valley)</td><td>Original DHIS2 option code: Region II (Cagayan Valley).</td></tr><tr><td style=\"white-space:nowrap\">heEe5T3py3B<a name=\"regions-cs-heEe5T3py3B\"> </a></td><td>Region III (Central Luzon)</td><td>Original DHIS2 option code: Region III (Central Luzon).</td></tr><tr><td style=\"white-space:nowrap\">CnXw2zp9weK<a name=\"regions-cs-CnXw2zp9weK\"> </a></td><td>Region IV-A (Calabarzon)</td><td>Original DHIS2 option code: Region IV-A (Calabarzon).</td></tr><tr><td style=\"white-space:nowrap\">r6B4FNWAhMq<a name=\"regions-cs-r6B4FNWAhMq\"> </a></td><td>Region IV-B (Mimaropa)</td><td>Original DHIS2 option code: Region IV-B (Mimaropa).</td></tr><tr><td style=\"white-space:nowrap\">KeWmJKwauf9<a name=\"regions-cs-KeWmJKwauf9\"> </a></td><td>Region IX (Zamboanga Peninsula)</td><td>Original DHIS2 option code: Region IX (Zamboanga Peninsula).</td></tr><tr><td style=\"white-space:nowrap\">gGlJk5wc48y<a name=\"regions-cs-gGlJk5wc48y\"> </a></td><td>Region V (Bicol)</td><td>Original DHIS2 option code: Region V (Bicol).</td></tr><tr><td style=\"white-space:nowrap\">kXnORnsznJG<a name=\"regions-cs-kXnORnsznJG\"> </a></td><td>Region VI (Western Visayas)</td><td>Original DHIS2 option code: Region VI (Western Visayas).</td></tr><tr><td style=\"white-space:nowrap\">uGOEB1uEI3u<a name=\"regions-cs-uGOEB1uEI3u\"> </a></td><td>Negros Island Region (NIR)</td><td>Original DHIS2 option code: Negros Island Region (NIR).</td></tr><tr><td style=\"white-space:nowrap\">uPNdmK15KKG<a name=\"regions-cs-uPNdmK15KKG\"> </a></td><td>Region VII (Central Visayas)</td><td>Original DHIS2 option code: Region VII (Central Visayas).</td></tr><tr><td style=\"white-space:nowrap\">GsKVYhwPXGG<a name=\"regions-cs-GsKVYhwPXGG\"> </a></td><td>Region VIII (Eastern Visayas)</td><td>Original DHIS2 option code: Region VIII (Eastern Visayas).</td></tr><tr><td style=\"white-space:nowrap\">e51NdmAODRc<a name=\"regions-cs-e51NdmAODRc\"> </a></td><td>Region X (Northern Mindanao)</td><td>Original DHIS2 option code: Region X (Northern Mindanao).</td></tr><tr><td style=\"white-space:nowrap\">GKRFuB2IDZ2<a name=\"regions-cs-GKRFuB2IDZ2\"> </a></td><td>Region XI (Davao Region)</td><td>Original DHIS2 option code: Region XI (Davao Region).</td></tr><tr><td style=\"white-space:nowrap\">c6m0oOOxAli<a name=\"regions-cs-c6m0oOOxAli\"> </a></td><td>Region XII (Soccsksargen)</td><td>Original DHIS2 option code: Region XII (Soccsksargen).</td></tr><tr><td style=\"white-space:nowrap\">chYQfGaXhSf<a name=\"regions-cs-chYQfGaXhSf\"> </a></td><td>Region XIII (Caraga)</td><td>Original DHIS2 option code: Region XIII (Caraga).</td></tr><tr><td style=\"white-space:nowrap\">dQJwXxAg02y<a name=\"regions-cs-dQJwXxAg02y\"> </a></td><td>Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)</td><td>Original DHIS2 option code: Bangsamoro Autonomous Region In Muslim Mindanao (BARMM).</td></tr><tr><td style=\"white-space:nowrap\">nDGZuI2f670<a name=\"regions-cs-nDGZuI2f670\"> </a></td><td>Overseas</td><td>Original DHIS2 option code: Overseas.</td></tr><tr><td style=\"white-space:nowrap\">wvgQ2kgzEyn<a name=\"regions-cs-wvgQ2kgzEyn\"> </a></td><td>Unknown</td><td>Original DHIS2 option code: Unknown.</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/regions-cs"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/regions-cs>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "RegionsCS"] ; # 
+  fhir:title [ fhir:v "Regions CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "DHIS2 option values for Regions. Option UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "20"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "b82LEn1zzkA" ] ;
+     fhir:display [ fhir:v "National Capital Region (NCR)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: National Capital Region (NCR)." ]
+  ] [
+     fhir:code [ fhir:v "sCXr6uD6zhJ" ] ;
+     fhir:display [ fhir:v "Cordillera Administrative Region (CAR)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Cordillera Administrative Region (CAR)." ]
+  ] [
+     fhir:code [ fhir:v "KfQMitTP9eu" ] ;
+     fhir:display [ fhir:v "Region I (Ilocos Region)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region I (Ilocos Region)." ]
+  ] [
+     fhir:code [ fhir:v "dSBMZfNyhxZ" ] ;
+     fhir:display [ fhir:v "Region II (Cagayan Valley)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region II (Cagayan Valley)." ]
+  ] [
+     fhir:code [ fhir:v "heEe5T3py3B" ] ;
+     fhir:display [ fhir:v "Region III (Central Luzon)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region III (Central Luzon)." ]
+  ] [
+     fhir:code [ fhir:v "CnXw2zp9weK" ] ;
+     fhir:display [ fhir:v "Region IV-A (Calabarzon)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region IV-A (Calabarzon)." ]
+  ] [
+     fhir:code [ fhir:v "r6B4FNWAhMq" ] ;
+     fhir:display [ fhir:v "Region IV-B (Mimaropa)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region IV-B (Mimaropa)." ]
+  ] [
+     fhir:code [ fhir:v "KeWmJKwauf9" ] ;
+     fhir:display [ fhir:v "Region IX (Zamboanga Peninsula)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region IX (Zamboanga Peninsula)." ]
+  ] [
+     fhir:code [ fhir:v "gGlJk5wc48y" ] ;
+     fhir:display [ fhir:v "Region V (Bicol)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region V (Bicol)." ]
+  ] [
+     fhir:code [ fhir:v "kXnORnsznJG" ] ;
+     fhir:display [ fhir:v "Region VI (Western Visayas)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region VI (Western Visayas)." ]
+  ] [
+     fhir:code [ fhir:v "uGOEB1uEI3u" ] ;
+     fhir:display [ fhir:v "Negros Island Region (NIR)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Negros Island Region (NIR)." ]
+  ] [
+     fhir:code [ fhir:v "uPNdmK15KKG" ] ;
+     fhir:display [ fhir:v "Region VII (Central Visayas)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region VII (Central Visayas)." ]
+  ] [
+     fhir:code [ fhir:v "GsKVYhwPXGG" ] ;
+     fhir:display [ fhir:v "Region VIII (Eastern Visayas)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region VIII (Eastern Visayas)." ]
+  ] [
+     fhir:code [ fhir:v "e51NdmAODRc" ] ;
+     fhir:display [ fhir:v "Region X (Northern Mindanao)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region X (Northern Mindanao)." ]
+  ] [
+     fhir:code [ fhir:v "GKRFuB2IDZ2" ] ;
+     fhir:display [ fhir:v "Region XI (Davao Region)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region XI (Davao Region)." ]
+  ] [
+     fhir:code [ fhir:v "c6m0oOOxAli" ] ;
+     fhir:display [ fhir:v "Region XII (Soccsksargen)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region XII (Soccsksargen)." ]
+  ] [
+     fhir:code [ fhir:v "chYQfGaXhSf" ] ;
+     fhir:display [ fhir:v "Region XIII (Caraga)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Region XIII (Caraga)." ]
+  ] [
+     fhir:code [ fhir:v "dQJwXxAg02y" ] ;
+     fhir:display [ fhir:v "Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)." ]
+  ] [
+     fhir:code [ fhir:v "nDGZuI2f670" ] ;
+     fhir:display [ fhir:v "Overseas" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Overseas." ]
+  ] [
+     fhir:code [ fhir:v "wvgQ2kgzEyn" ] ;
+     fhir:display [ fhir:v "Unknown" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Unknown." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

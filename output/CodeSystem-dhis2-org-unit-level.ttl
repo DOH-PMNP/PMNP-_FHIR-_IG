@@ -1,0 +1,55 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "dhis2-org-unit-level"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem dhis2-org-unit-level</b></p><a name=\"dhis2-org-unit-level\"> </a><a name=\"hcdhis2-org-unit-level\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">national<a name=\"dhis2-org-unit-level-national\"> </a></td><td>National</td></tr><tr><td style=\"white-space:nowrap\">region<a name=\"dhis2-org-unit-level-region\"> </a></td><td>Region</td></tr><tr><td style=\"white-space:nowrap\">province<a name=\"dhis2-org-unit-level-province\"> </a></td><td>Province</td></tr><tr><td style=\"white-space:nowrap\">municipality<a name=\"dhis2-org-unit-level-municipality\"> </a></td><td>Municipality/City</td></tr><tr><td style=\"white-space:nowrap\">barangay<a name=\"dhis2-org-unit-level-barangay\"> </a></td><td>Barangay</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "DHIS2OrgUnitLevelCS"] ; # 
+  fhir:title [ fhir:v "DHIS2 Organisation Unit Level"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "PMNP DHIS2 organisation unit hierarchy levels."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "5"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "national" ] ;
+     fhir:display [ fhir:v "National" ]
+  ] [
+     fhir:code [ fhir:v "region" ] ;
+     fhir:display [ fhir:v "Region" ]
+  ] [
+     fhir:code [ fhir:v "province" ] ;
+     fhir:display [ fhir:v "Province" ]
+  ] [
+     fhir:code [ fhir:v "municipality" ] ;
+     fhir:display [ fhir:v "Municipality/City" ]
+  ] [
+     fhir:code [ fhir:v "barangay" ] ;
+     fhir:display [ fhir:v "Barangay" ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="walking-distance-to-communal-areas-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem walking-distance-to-communal-areas-cs</b></p><a name="walking-distance-to-communal-areas-cs"> </a><a name="hcwalking-distance-to-communal-areas-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/walking-distance-to-communal-areas-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">QF52FGn3bld<a name="walking-distance-to-communal-areas-cs-QF52FGn3bld"> </a></td><td>Less than 30 minutes</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style="white-space:nowrap">fUZbVk960Dl<a name="walking-distance-to-communal-areas-cs-fUZbVk960Dl"> </a></td><td>30 minutes to 1 hour</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style="white-space:nowrap">FrVT5Sluvy6<a name="walking-distance-to-communal-areas-cs-FrVT5Sluvy6"> </a></td><td>More than 1 hour</td><td>Original DHIS2 option code: 3.</td></tr><tr><td style="white-space:nowrap">zOuu7vScYXG<a name="walking-distance-to-communal-areas-cs-zOuu7vScYXG"> </a></td><td>Not applicable</td><td>Original DHIS2 option code: 4.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/walking-distance-to-communal-areas-cs"/>
+  <version value="0.1.0"/>
+  <name value="WalkingDistanceToCommunalAreasCS"/>
+  <title value="Walking distance to communal areas CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Walking distance to communal areas. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="4"/>
+  <concept>
+    <code value="QF52FGn3bld"/>
+    <display value="Less than 30 minutes"/>
+    <definition value="Original DHIS2 option code: 1."/>
+  </concept>
+  <concept>
+    <code value="fUZbVk960Dl"/>
+    <display value="30 minutes to 1 hour"/>
+    <definition value="Original DHIS2 option code: 2."/>
+  </concept>
+  <concept>
+    <code value="FrVT5Sluvy6"/>
+    <display value="More than 1 hour"/>
+    <definition value="Original DHIS2 option code: 3."/>
+  </concept>
+  <concept>
+    <code value="zOuu7vScYXG"/>
+    <display value="Not applicable"/>
+    <definition value="Original DHIS2 option code: 4."/>
+  </concept>
+</CodeSystem>

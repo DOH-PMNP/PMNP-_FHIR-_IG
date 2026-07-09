@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="primary-source-of-drinking-water-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem primary-source-of-drinking-water-cs</b></p><a name="primary-source-of-drinking-water-cs"> </a><a name="hcprimary-source-of-drinking-water-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/primary-source-of-drinking-water-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">SaJjveHVmEk<a name="primary-source-of-drinking-water-cs-SaJjveHVmEk"> </a></td><td>Level - 1</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style="white-space:nowrap">gLz4kh7M4e7<a name="primary-source-of-drinking-water-cs-gLz4kh7M4e7"> </a></td><td>Level - 2</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style="white-space:nowrap">CzjQbHLC5fj<a name="primary-source-of-drinking-water-cs-CzjQbHLC5fj"> </a></td><td>Level - 3</td><td>Original DHIS2 option code: 3.</td></tr><tr><td style="white-space:nowrap">Ohu3C91Kg91<a name="primary-source-of-drinking-water-cs-Ohu3C91Kg91"> </a></td><td>Bottled water</td><td>Original DHIS2 option code: 4.</td></tr><tr><td style="white-space:nowrap">ErcsQN8GSrd<a name="primary-source-of-drinking-water-cs-ErcsQN8GSrd"> </a></td><td>Water Refilling Station</td><td>Original DHIS2 option code: 5.</td></tr><tr><td style="white-space:nowrap">OIffmuV1wd4<a name="primary-source-of-drinking-water-cs-OIffmuV1wd4"> </a></td><td>Boiled Water</td><td>Original DHIS2 option code: 6.</td></tr><tr><td style="white-space:nowrap">vxm0xTBES0T<a name="primary-source-of-drinking-water-cs-vxm0xTBES0T"> </a></td><td>Rainwater Collection</td><td>Original DHIS2 option code: 7.</td></tr><tr><td style="white-space:nowrap">CGf5BOQFwhu<a name="primary-source-of-drinking-water-cs-CGf5BOQFwhu"> </a></td><td>Not Sure</td><td>Original DHIS2 option code: 8.</td></tr><tr><td style="white-space:nowrap">A13ERaqgx1p<a name="primary-source-of-drinking-water-cs-A13ERaqgx1p"> </a></td><td>No Source</td><td>Original DHIS2 option code: 99.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/primary-source-of-drinking-water-cs"/>
+  <version value="0.1.0"/>
+  <name value="PrimarySourceOfDrinkingWaterCS"/>
+  <title value="Primary source of drinking water CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Primary source of drinking water. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="9"/>
+  <concept>
+    <code value="SaJjveHVmEk"/>
+    <display value="Level - 1"/>
+    <definition value="Original DHIS2 option code: 1."/>
+  </concept>
+  <concept>
+    <code value="gLz4kh7M4e7"/>
+    <display value="Level - 2"/>
+    <definition value="Original DHIS2 option code: 2."/>
+  </concept>
+  <concept>
+    <code value="CzjQbHLC5fj"/>
+    <display value="Level - 3"/>
+    <definition value="Original DHIS2 option code: 3."/>
+  </concept>
+  <concept>
+    <code value="Ohu3C91Kg91"/>
+    <display value="Bottled water"/>
+    <definition value="Original DHIS2 option code: 4."/>
+  </concept>
+  <concept>
+    <code value="ErcsQN8GSrd"/>
+    <display value="Water Refilling Station"/>
+    <definition value="Original DHIS2 option code: 5."/>
+  </concept>
+  <concept>
+    <code value="OIffmuV1wd4"/>
+    <display value="Boiled Water"/>
+    <definition value="Original DHIS2 option code: 6."/>
+  </concept>
+  <concept>
+    <code value="vxm0xTBES0T"/>
+    <display value="Rainwater Collection"/>
+    <definition value="Original DHIS2 option code: 7."/>
+  </concept>
+  <concept>
+    <code value="CGf5BOQFwhu"/>
+    <display value="Not Sure"/>
+    <definition value="Original DHIS2 option code: 8."/>
+  </concept>
+  <concept>
+    <code value="A13ERaqgx1p"/>
+    <display value="No Source"/>
+    <definition value="Original DHIS2 option code: 99."/>
+  </concept>
+</CodeSystem>

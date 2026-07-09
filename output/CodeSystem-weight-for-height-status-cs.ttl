@@ -1,0 +1,57 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-height-status-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "weight-for-height-status-cs"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem weight-for-height-status-cs</b></p><a name=\"weight-for-height-status-cs\"> </a><a name=\"hcweight-for-height-status-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-height-status-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">VDvQMvr9HJb<a name=\"weight-for-height-status-cs-VDvQMvr9HJb\"> </a></td><td>Normal</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style=\"white-space:nowrap\">vIM2txhdkIV<a name=\"weight-for-height-status-cs-vIM2txhdkIV\"> </a></td><td>Moderately Wasted</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style=\"white-space:nowrap\">miMNbwmmetJ<a name=\"weight-for-height-status-cs-miMNbwmmetJ\"> </a></td><td>Severely Wasted</td><td>Original DHIS2 option code: 3.</td></tr><tr><td style=\"white-space:nowrap\">RLekyldDqZE<a name=\"weight-for-height-status-cs-RLekyldDqZE\"> </a></td><td>Overweight / Obese</td><td>Original DHIS2 option code: 4.</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-height-status-cs"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-height-status-cs>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "WeightForHeightStatusCS"] ; # 
+  fhir:title [ fhir:v "Weight for height status CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "DHIS2 option values for Weight for height status. Option UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "4"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "VDvQMvr9HJb" ] ;
+     fhir:display [ fhir:v "Normal" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 1." ]
+  ] [
+     fhir:code [ fhir:v "vIM2txhdkIV" ] ;
+     fhir:display [ fhir:v "Moderately Wasted" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 2." ]
+  ] [
+     fhir:code [ fhir:v "miMNbwmmetJ" ] ;
+     fhir:display [ fhir:v "Severely Wasted" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 3." ]
+  ] [
+     fhir:code [ fhir:v "RLekyldDqZE" ] ;
+     fhir:display [ fhir:v "Overweight / Obese" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 4." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

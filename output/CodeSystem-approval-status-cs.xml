@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="approval-status-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem approval-status-cs</b></p><a name="approval-status-cs"> </a><a name="hcapproval-status-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/approval-status-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">NnVKfJyOctb<a name="approval-status-cs-NnVKfJyOctb"> </a></td><td>Approved</td><td>Original DHIS2 option code: Approved.</td></tr><tr><td style="white-space:nowrap">ihjjiKbdi38<a name="approval-status-cs-ihjjiKbdi38"> </a></td><td>Needs updates</td><td>Original DHIS2 option code: Needs_updates.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/approval-status-cs"/>
+  <version value="0.1.0"/>
+  <name value="ApprovalStatusCS"/>
+  <title value="Approval status CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Approval status. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="2"/>
+  <concept>
+    <code value="NnVKfJyOctb"/>
+    <display value="Approved"/>
+    <definition value="Original DHIS2 option code: Approved."/>
+  </concept>
+  <concept>
+    <code value="ihjjiKbdi38"/>
+    <display value="Needs updates"/>
+    <definition value="Original DHIS2 option code: Needs_updates."/>
+  </concept>
+</CodeSystem>

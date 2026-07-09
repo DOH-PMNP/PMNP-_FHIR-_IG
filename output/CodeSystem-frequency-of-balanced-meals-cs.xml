@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="frequency-of-balanced-meals-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem frequency-of-balanced-meals-cs</b></p><a name="frequency-of-balanced-meals-cs"> </a><a name="hcfrequency-of-balanced-meals-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-balanced-meals-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">wVBvwyebT3q<a name="frequency-of-balanced-meals-cs-wVBvwyebT3q"> </a></td><td>0 times a day</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style="white-space:nowrap">OtGRuvdGWDI<a name="frequency-of-balanced-meals-cs-OtGRuvdGWDI"> </a></td><td>1-2 times a day</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style="white-space:nowrap">n2uzMN6EPQ5<a name="frequency-of-balanced-meals-cs-n2uzMN6EPQ5"> </a></td><td>3 or more times a day</td><td>Original DHIS2 option code: 3.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-balanced-meals-cs"/>
+  <version value="0.1.0"/>
+  <name value="FrequencyOfBalancedMealsCS"/>
+  <title value="Frequency of balanced meals CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Frequency of balanced meals. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="3"/>
+  <concept>
+    <code value="wVBvwyebT3q"/>
+    <display value="0 times a day"/>
+    <definition value="Original DHIS2 option code: 1."/>
+  </concept>
+  <concept>
+    <code value="OtGRuvdGWDI"/>
+    <display value="1-2 times a day"/>
+    <definition value="Original DHIS2 option code: 2."/>
+  </concept>
+  <concept>
+    <code value="n2uzMN6EPQ5"/>
+    <display value="3 or more times a day"/>
+    <definition value="Original DHIS2 option code: 3."/>
+  </concept>
+</CodeSystem>

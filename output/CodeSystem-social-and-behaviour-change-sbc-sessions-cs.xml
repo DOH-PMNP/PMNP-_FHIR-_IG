@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="social-and-behaviour-change-sbc-sessions-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem social-and-behaviour-change-sbc-sessions-cs</b></p><a name="social-and-behaviour-change-sbc-sessions-cs"> </a><a name="hcsocial-and-behaviour-change-sbc-sessions-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/social-and-behaviour-change-sbc-sessions-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">beWiSQ7THf6<a name="social-and-behaviour-change-sbc-sessions-cs-beWiSQ7THf6"> </a></td><td>Family development session (FDS)</td><td>Original DHIS2 option code: HUmVCV5nxQk.</td></tr><tr><td style="white-space:nowrap">lANWebpcOvO<a name="social-and-behaviour-change-sbc-sessions-cs-lANWebpcOvO"> </a></td><td>Idol ko si nanay</td><td>Original DHIS2 option code: QGADXm7RHxd.</td></tr><tr><td style="white-space:nowrap">lqY5xDyK1er<a name="social-and-behaviour-change-sbc-sessions-cs-lqY5xDyK1er"> </a></td><td>Idol ko si tatay</td><td>Original DHIS2 option code: bWEr2kYS1Hu.</td></tr><tr><td style="white-space:nowrap">EUx9sQLzHi8<a name="social-and-behaviour-change-sbc-sessions-cs-EUx9sQLzHi8"> </a></td><td>Class or any support group session</td><td>Original DHIS2 option code: QbV0Z7XBrQa.</td></tr><tr><td style="white-space:nowrap">QJWURM0t5pp<a name="social-and-behaviour-change-sbc-sessions-cs-QJWURM0t5pp"> </a></td><td>Parent effectiveness session (PES)</td><td>Original DHIS2 option code: l2IFllwbTWW.</td></tr><tr><td style="white-space:nowrap">ABRnOP82MZ7<a name="social-and-behaviour-change-sbc-sessions-cs-ABRnOP82MZ7"> </a></td><td>Other sessions</td><td>Original DHIS2 option code: qIS82s8psRN.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/social-and-behaviour-change-sbc-sessions-cs"/>
+  <version value="0.1.0"/>
+  <name value="SocialAndBehaviourChangeSbcSessionsCS"/>
+  <title value="Social and behaviour change (sbc) sessions CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Social and behaviour change (sbc) sessions. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="6"/>
+  <concept>
+    <code value="beWiSQ7THf6"/>
+    <display value="Family development session (FDS)"/>
+    <definition value="Original DHIS2 option code: HUmVCV5nxQk."/>
+  </concept>
+  <concept>
+    <code value="lANWebpcOvO"/>
+    <display value="Idol ko si nanay"/>
+    <definition value="Original DHIS2 option code: QGADXm7RHxd."/>
+  </concept>
+  <concept>
+    <code value="lqY5xDyK1er"/>
+    <display value="Idol ko si tatay"/>
+    <definition value="Original DHIS2 option code: bWEr2kYS1Hu."/>
+  </concept>
+  <concept>
+    <code value="EUx9sQLzHi8"/>
+    <display value="Class or any support group session"/>
+    <definition value="Original DHIS2 option code: QbV0Z7XBrQa."/>
+  </concept>
+  <concept>
+    <code value="QJWURM0t5pp"/>
+    <display value="Parent effectiveness session (PES)"/>
+    <definition value="Original DHIS2 option code: l2IFllwbTWW."/>
+  </concept>
+  <concept>
+    <code value="ABRnOP82MZ7"/>
+    <display value="Other sessions"/>
+    <definition value="Original DHIS2 option code: qIS82s8psRN."/>
+  </concept>
+</CodeSystem>

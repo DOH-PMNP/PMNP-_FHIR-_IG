@@ -1,0 +1,326 @@
+{
+  "package": "pmnp.survey.ig",
+  "version": "0.1.0",
+  "fhirVersion": "4.0.1",
+  "extensions": [
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-aafn0hwuzek",
+      "title": "Household Attribute Data collector",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-buezqeerqa7",
+      "title": "Household Attribute Registered Year",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-cnqaoqva9s2",
+      "title": "Household Attribute HH status",
+      "types": [
+        "Coding"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-d9fgfe9amkz",
+      "title": "Household Attribute Contact number",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-efagod4mt0u",
+      "title": "Household Attribute HH - Duplicate_new",
+      "types": [
+        "boolean"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-ehf1xzxtgkm",
+      "title": "Household Attribute HH- Person with disability (PWD)",
+      "types": [
+        "boolean"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-emybznrdn0t",
+      "title": "Household Attribute Barangay",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-ensvmksqovy",
+      "title": "Household Attribute HH - Duplicate",
+      "types": [
+        "boolean"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-gxs8sdjl19y",
+      "title": "Household Attribute Household Head",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-hynm3cjylje",
+      "title": "Household Attribute Street Address",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-ikossyjjzis",
+      "title": "Household Attribute Household ID",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-j2kmqw53crl",
+      "title": "Household Attribute Purok / Zone",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-zgpjg7g997n",
+      "title": "Household Attribute Number of families in the HH",
+      "types": [
+        "integer"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-d2n5w4zpxuo",
+      "title": "Household Member Attribute Age in days",
+      "types": [
+        "integer"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-g276qf2fxhi",
+      "title": "Household Member Attribute Name of IP group (Ethnicity)",
+      "types": [
+        "Coding"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-h42ayy9jmir",
+      "title": "Household Member Attribute Age in years",
+      "types": [
+        "integer"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-jjfcu1l7ll1",
+      "title": "Household Member Attribute PHIC membership",
+      "types": [
+        "Coding"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-ltrtlnwualg",
+      "title": "Household Member Attribute Household Member Status",
+      "types": [
+        "Coding"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-oiovgqveyy9",
+      "title": "Household Member Attribute IP Membership",
+      "types": [
+        "Coding"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-q0wegmbwi0p",
+      "title": "Household Member Attribute Mother\u0027s name",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-wxn2pulymoy",
+      "title": "Household Member Attribute 4Ps Membership",
+      "types": [
+        "Coding"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-x2oln1oyp5o",
+      "title": "Household Member Attribute Age in months",
+      "types": [
+        "integer"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-xdssvssunfs",
+      "title": "Household Member Attribute Age in weeks",
+      "types": [
+        "integer"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-xwmjheddpgc",
+      "title": "Household Member Attribute HHM - PWD membership",
+      "types": [
+        "Coding"
+      ]
+    },
+    {
+      "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-name-suffix-code",
+      "title": "Household Member Name Suffix Code",
+      "types": [
+        "Coding"
+      ]
+    }
+  ],
+  "profiles": {
+    "Organization": [
+      {
+        "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization",
+        "title": "DHIS2 Organization"
+      }
+    ],
+    "Group": [
+      {
+        "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/pmnp-household",
+        "title": "PMNP Household"
+      }
+    ],
+    "Patient": [
+      {
+        "url": "https://pmnpis.org.ph/fhir/survey/StructureDefinition/pmnp-household-member",
+        "title": "PMNP Household Member"
+      }
+    ]
+  },
+  "usage": {
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
+      "StructureDefinition.snapshot.element.constraint"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice-explanation": [
+      "StructureDefinition.snapshot.element.constraint"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName": [
+      "StructureDefinition.snapshot.element.binding"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet": [
+      "StructureDefinition.snapshot.element.binding"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-translatable": [
+      "StructureDefinition.snapshot.element"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/regex": [
+      "StructureDefinition.snapshot.element.type"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-fhir-type": [
+      "StructureDefinition.snapshot.element.type"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-hierarchy": [
+      "StructureDefinition.differential.element.type",
+      "StructureDefinition.snapshot.element.type"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
+      "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
+      "ImplementationGuide.definition.page",
+      "ImplementationGuide.definition.page.page"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
+      "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment": [
+      "ImplementationGuide.dependsOn"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
+      "ImplementationGuide.definition.resource"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
+      "StructureDefinition.snapshot"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description": [
+      "Questionnaire.item.item"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-aafn0hwuzek": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-buezqeerqa7": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-cnqaoqva9s2": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-d9fgfe9amkz": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-efagod4mt0u": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-ehf1xzxtgkm": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-emybznrdn0t": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-ensvmksqovy": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-gxs8sdjl19y": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-hynm3cjylje": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-ikossyjjzis": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-j2kmqw53crl": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-attr-zgpjg7g997n": [
+      "Group"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-d2n5w4zpxuo": [
+      "Patient"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-g276qf2fxhi": [
+      "Patient"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-h42ayy9jmir": [
+      "Patient"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-jjfcu1l7ll1": [
+      "Patient"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-ltrtlnwualg": [
+      "Patient"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-oiovgqveyy9": [
+      "Patient"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-q0wegmbwi0p": [
+      "Patient"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-wxn2pulymoy": [
+      "Patient"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-x2oln1oyp5o": [
+      "Patient"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-xdssvssunfs": [
+      "Patient"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-attr-xwmjheddpgc": [
+      "Patient"
+    ],
+    "https://pmnpis.org.ph/fhir/survey/StructureDefinition/household-member-name-suffix-code": [
+      "Patient.name.suffix"
+    ]
+  }
+}

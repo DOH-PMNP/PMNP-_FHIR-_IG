@@ -1,0 +1,42 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "menstrual-history-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem menstrual-history-cs</b></p><a name=\"menstrual-history-cs\"> </a><a name=\"hcmenstrual-history-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/menstrual-history-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">oiyARyMETNq<a name=\"menstrual-history-cs-oiyARyMETNq\"> </a></td><td>Yes (for female, WRA) </td><td>Original DHIS2 option code: 1.</td></tr><tr><td style=\"white-space:nowrap\">DI2qQ6pIMfG<a name=\"menstrual-history-cs-DI2qQ6pIMfG\"> </a></td><td>No (for female, Non-WRA and menopausal)</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style=\"white-space:nowrap\">OEhbqrM7CR8<a name=\"menstrual-history-cs-OEhbqrM7CR8\"> </a></td><td>NA</td><td>Original DHIS2 option code: 3.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/menstrual-history-cs",
+  "version" : "0.1.0",
+  "name" : "MenstrualHistoryCS",
+  "title" : "Menstrual History CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Menstrual History. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 3,
+  "concept" : [{
+    "code" : "oiyARyMETNq",
+    "display" : "Yes (for female, WRA) ",
+    "definition" : "Original DHIS2 option code: 1."
+  },
+  {
+    "code" : "DI2qQ6pIMfG",
+    "display" : "No (for female, Non-WRA and menopausal)",
+    "definition" : "Original DHIS2 option code: 2."
+  },
+  {
+    "code" : "OEhbqrM7CR8",
+    "display" : "NA",
+    "definition" : "Original DHIS2 option code: 3."
+  }]
+}

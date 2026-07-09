@@ -1,0 +1,57 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/height-for-age-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "height-for-age-cs"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem height-for-age-cs</b></p><a name=\"height-for-age-cs\"> </a><a name=\"hcheight-for-age-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/height-for-age-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">JwhmOjwELA8<a name=\"height-for-age-cs-JwhmOjwELA8\"> </a></td><td>Normal</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style=\"white-space:nowrap\">cG0KHR27WW2<a name=\"height-for-age-cs-cG0KHR27WW2\"> </a></td><td>Moderately Stunted</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style=\"white-space:nowrap\">RvRQdAryAYJ<a name=\"height-for-age-cs-RvRQdAryAYJ\"> </a></td><td>Severely Stunted</td><td>Original DHIS2 option code: 3.</td></tr><tr><td style=\"white-space:nowrap\">S6Ubt4n022l<a name=\"height-for-age-cs-S6Ubt4n022l\"> </a></td><td>Tall</td><td>Original DHIS2 option code: 4.</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/height-for-age-cs"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/height-for-age-cs>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "HeightForAgeCS"] ; # 
+  fhir:title [ fhir:v "Height for age CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "DHIS2 option values for Height for age. Option UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "4"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "JwhmOjwELA8" ] ;
+     fhir:display [ fhir:v "Normal" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 1." ]
+  ] [
+     fhir:code [ fhir:v "cG0KHR27WW2" ] ;
+     fhir:display [ fhir:v "Moderately Stunted" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 2." ]
+  ] [
+     fhir:code [ fhir:v "RvRQdAryAYJ" ] ;
+     fhir:display [ fhir:v "Severely Stunted" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 3." ]
+  ] [
+     fhir:code [ fhir:v "S6Ubt4n022l" ] ;
+     fhir:display [ fhir:v "Tall" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 4." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

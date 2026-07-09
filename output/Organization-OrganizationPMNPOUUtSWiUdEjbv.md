@@ -1,0 +1,66 @@
+# Organization - Madao - PMNP FHIR Implementation Guide v0.1.0
+
+* [**Table of Contents**](toc.md)
+* [**Artifacts Summary**](artifacts.md)
+* **Organization - Madao**
+
+## Example Organization: Organization - Madao
+
+Profile: [DHIS2 Organization](StructureDefinition-dhis2-organization.md)
+
+**identifier**: Resource identifier/UtSWiUdEjbv, Organization identifier/0504121016
+
+**active**: true
+
+**type**: Barangay
+
+**name**: Madao
+
+**partOf**: [Organization Uson](Organization-OrganizationPMNPOUa9OzKmOOIJj.md)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Organization",
+  "id" : "OrganizationPMNPOUUtSWiUdEjbv",
+  "meta" : {
+    "profile" : ["https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization"]
+  },
+  "identifier" : [{
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "RI"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit",
+    "value" : "UtSWiUdEjbv"
+  },
+  {
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "XX"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit-code",
+    "value" : "0504121016"
+  }],
+  "active" : true,
+  "type" : [{
+    "coding" : [{
+      "system" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level",
+      "code" : "barangay",
+      "display" : "Barangay"
+    }]
+  }],
+  "name" : "Madao",
+  "partOf" : {
+    "reference" : "Organization/OrganizationPMNPOUa9OzKmOOIJj"
+  }
+}
+
+```

@@ -1,0 +1,423 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix loinc: <https://loinc.org/rdf/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/Questionnaire/household-member-demographic-details-questionnaire> a fhir:Questionnaire ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "household-member-demographic-details-questionnaire"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "extensions" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Questionnaire household-member-demographic-details-questionnaire</b></p><a name=\"household-member-demographic-details-questionnaire\"> </a><a name=\"hchousehold-member-demographic-details-questionnaire\"> </a><table border=\"1\" cellpadding=\"0\" cellspacing=\"0\" style=\"border: 1px #F0F0F0 solid; font-size: 11px; font-family: verdana; vertical-align: top;\"><tr style=\"border: 2px #F0F0F0 solid; font-size: 11px; font-family: verdana; vertical-align: top\"><th style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; padding-top: 3px; padding-bottom: 3px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"The linkID for the item\">LinkID</a></th><th style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; padding-top: 3px; padding-bottom: 3px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"Text for the item\">Text</a></th><th style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; padding-top: 3px; padding-bottom: 3px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"Minimum and Maximum # of times the item can appear in the instance\">Cardinality</a></th><th style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; padding-top: 3px; padding-bottom: 3px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"The type of the item\">Type</a></th><th style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; padding-top: 3px; padding-bottom: 3px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"Additional information about the item\">Description &amp; Constraints</a><span style=\"float: right\"><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"Legend for this format\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC\" alt=\"doco\" style=\"background-color: inherit\"/></a></span></th></tr><tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck1.png)\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_q_root.gif\" alt=\".\" style=\"background-color: white; background-color: inherit\" title=\"QuestionnaireRoot\" class=\"hierarchy\"/> HouseholdMemberDemographicDetailsQuestionnaire</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Questionnaire generated from DHIS2 program stage Demographic details (LRJrFeDNEdT) in program Household Member (VVLirjoOGbj).</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"/><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Questionnaire</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">https://pmnpis.org.ph/fhir/survey/Questionnaire/household-member-demographic-details-questionnaire#0.1.0</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck01.png)\" id=\"item.LRJrFeDNEdT\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-group.png\" alt=\".\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"group\" class=\"hierarchy\"/> LRJrFeDNEdT</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Demographic details</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..*</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group\">group</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:program-stage:LRJrFeDNEdT</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.WbgQ0SZFiAU\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-coding.png\" alt=\".\" style=\"background-color: white; background-color: inherit\" title=\"coding\" class=\"hierarchy\"/> WbgQ0SZFiAU</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">HHM_Menstrual history</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-choice\">choice</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:WbgQ0SZFiAU<br/>Value Set: <a href=\"ValueSet-menstrual-history-vs.html\">Menstrual History ValueSet</a></td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.qlt8LOSENj8\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-date.png\" alt=\".\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"date\" class=\"hierarchy\"/> qlt8LOSENj8</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">HHM_Last Menstrual Period (LMP)</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date\">date</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:qlt8LOSENj8</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.ycBIHr9bYyw\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-coding.png\" alt=\".\" style=\"background-color: white; background-color: inherit\" title=\"coding\" class=\"hierarchy\"/> ycBIHr9bYyw</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">HHM_Pregnancy status</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-choice\">choice</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:ycBIHr9bYyw<br/>Value Set: <a href=\"ValueSet-pregnancy-status-vs.html\">Pregnancy status ValueSet</a></td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.WdnS7uGEKJT\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-boolean.png\" alt=\".\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"boolean\" class=\"hierarchy\"/> WdnS7uGEKJT</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">HHM_Caregiver of child 0-5 y</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean\">boolean</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:WdnS7uGEKJT</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.rvv5Hfyczyh\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-date.png\" alt=\".\" style=\"background-color: white; background-color: inherit\" title=\"date\" class=\"hierarchy\"/> rvv5Hfyczyh</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">HHM_Date of Delivery (Postpartum)</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date\">date</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:rvv5Hfyczyh</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.B3jiLplNUeS\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-text.png\" alt=\".\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"text\" class=\"hierarchy\"/> B3jiLplNUeS</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">HHM_HH member remarks</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-text\">text</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:B3jiLplNUeS</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.LRJrFeDNEdT.I5nbD6rXhmn\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-coding.png\" alt=\".\" style=\"background-color: white; background-color: inherit\" title=\"coding\" class=\"hierarchy\"/> LRJrFeDNEdT.I5nbD6rXhmn</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">INT_Interview Quarters</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-choice\">choice</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:I5nbD6rXhmn<br/>Value Set: <a href=\"ValueSet-year-quarters-vs.html\">Year Quarters ValueSet</a></td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.LRJrFeDNEdT.RND5auPDknz\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-string.png\" alt=\".\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"string\" class=\"hierarchy\"/> LRJrFeDNEdT.RND5auPDknz</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">INT_Interview ID</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string\">string</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:RND5auPDknz</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.se8TXlLUzh8\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-boolean.png\" alt=\".\" style=\"background-color: white; background-color: inherit\" title=\"boolean\" class=\"hierarchy\"/> se8TXlLUzh8</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">HHM_Postpartum</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean\">boolean</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:se8TXlLUzh8</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.LRJrFeDNEdT.Yc8hzLauWB3\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-boolean.png\" alt=\".\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"boolean\" class=\"hierarchy\"/> LRJrFeDNEdT.Yc8hzLauWB3</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">CIC Status</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean\">boolean</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:Yc8hzLauWB3</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.LRJrFeDNEdT.NrSC3yBU0AE\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-coding.png\" alt=\".\" style=\"background-color: white; background-color: inherit\" title=\"coding\" class=\"hierarchy\"/> LRJrFeDNEdT.NrSC3yBU0AE</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">HHM - Regions</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-choice\">choice</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:NrSC3yBU0AE<br/>Value Set: <a href=\"ValueSet-regions-vs.html\">Regions ValueSet</a></td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.LRJrFeDNEdT.lXHI4mZv6TU\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-boolean.png\" alt=\".\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"boolean\" class=\"hierarchy\"/> LRJrFeDNEdT.lXHI4mZv6TU</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">FIC Status</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean\">boolean</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:lXHI4mZv6TU</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.T7Mu1Ttmc6o\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-boolean.png\" alt=\".\" style=\"background-color: white; background-color: inherit\" title=\"boolean\" class=\"hierarchy\"/> T7Mu1Ttmc6o</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Unimmunized Status</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean\">boolean</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:T7Mu1Ttmc6o</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.Gds5wTiXoSK\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-integer.png\" alt=\".\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"integer\" class=\"hierarchy\"/> Gds5wTiXoSK</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Age in weeks</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-integer\">integer</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:Gds5wTiXoSK</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.ICbJBQoOsVt\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-integer.png\" alt=\".\" style=\"background-color: white; background-color: inherit\" title=\"integer\" class=\"hierarchy\"/> ICbJBQoOsVt</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Age in days</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-integer\">integer</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:ICbJBQoOsVt</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.Rb0k4fOdysI\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-coding.png\" alt=\".\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"coding\" class=\"hierarchy\"/> Rb0k4fOdysI</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Household Member Status</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-choice\">choice</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:Rb0k4fOdysI<br/>Value Set: <a href=\"ValueSet-household-member-status-vs.html\">Household Member Status ValueSet</a></td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)\" id=\"item.Hc9Vgt4LXjb\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-integer.png\" alt=\".\" style=\"background-color: white; background-color: inherit\" title=\"integer\" class=\"hierarchy\"/> Hc9Vgt4LXjb</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Age in years</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-integer\">integer</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:Hc9Vgt4LXjb</td></tr>#xD;\n<tr style=\"border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7\"><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck000.png)\" id=\"item.RoSxLAB5cfo\" class=\"hierarchy\"><img src=\"tbl_spacer.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\".\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-integer.png\" alt=\".\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"integer\" class=\"hierarchy\"/> RoSxLAB5cfo</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Age in months</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">0..1</td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\"><a href=\"https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-integer\">integer</a></td><td style=\"vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px\" class=\"hierarchy\">Definition: urn:dhis2:data-element:RoSxLAB5cfo</td></tr>#xD;\n<tr><td colspan=\"5\" class=\"hierarchy\"><br/><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"Legend for this format\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC\" alt=\"doco\" style=\"background-color: inherit\"/> Documentation for this format</a></td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/Questionnaire/household-member-demographic-details-questionnaire"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/Questionnaire/household-member-demographic-details-questionnaire>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "HouseholdMemberDemographicDetailsQuestionnaire"] ; # 
+  fhir:title [ fhir:v "Demographic details Questionnaire"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:subjectType ( [ fhir:v "Patient"] ) ; # 
+  fhir:date [ fhir:v "2026-04-28"^^xsd:date] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "Questionnaire generated from DHIS2 program stage Demographic details (LRJrFeDNEdT) in program Household Member (VVLirjoOGbj)."] ; # 
+  fhir:item ( [
+     fhir:linkId [ fhir:v "LRJrFeDNEdT" ] ;
+     fhir:definition [
+       fhir:v "urn:dhis2:program-stage:LRJrFeDNEdT"^^xsd:anyURI ;
+       fhir:l <urn:dhis2:program-stage:LRJrFeDNEdT>
+     ] ;
+     fhir:code ( [
+       fhir:system [
+         fhir:v "urn:dhis2:program-stage"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:program-stage>
+       ] ;
+       fhir:code [ fhir:v "LRJrFeDNEdT" ] ;
+       fhir:display [ fhir:v "Demographic details" ]
+     ] ) ;
+     fhir:text [ fhir:v "Demographic details" ] ;
+     fhir:type [ fhir:v "group" ] ;
+     fhir:repeats [ fhir:v true ] ;
+     fhir:item ( [
+       fhir:linkId [ fhir:v "WbgQ0SZFiAU" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:WbgQ0SZFiAU"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:WbgQ0SZFiAU>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "WbgQ0SZFiAU" ] ;
+         fhir:display [ fhir:v "HHM_Menstrual history" ]
+       ] ) ;
+       fhir:text [ fhir:v "HHM_Menstrual history" ] ;
+       fhir:type [ fhir:v "choice" ] ;
+       fhir:answerValueSet [
+         fhir:v "https://pmnpis.org.ph/fhir/survey/ValueSet/menstrual-history-vs"^^xsd:anyURI ;
+         fhir:l <https://pmnpis.org.ph/fhir/survey/ValueSet/menstrual-history-vs>
+       ]
+     ] [
+       fhir:linkId [ fhir:v "qlt8LOSENj8" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:qlt8LOSENj8"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:qlt8LOSENj8>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "qlt8LOSENj8" ] ;
+         fhir:display [ fhir:v "HHM_Last Menstrual Period (LMP)" ]
+       ] [
+         a loinc:8665-2 ;
+         fhir:system [
+           fhir:v "http://loinc.org"^^xsd:anyURI ;
+           fhir:l <http://loinc.org>
+         ] ;
+         fhir:code [ fhir:v "8665-2" ] ;
+         fhir:display [ fhir:v "Last menstrual period start date" ]
+       ] ) ;
+       fhir:text [ fhir:v "HHM_Last Menstrual Period (LMP)" ] ;
+       fhir:type [ fhir:v "date" ]
+     ] [
+       fhir:linkId [ fhir:v "ycBIHr9bYyw" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:ycBIHr9bYyw"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:ycBIHr9bYyw>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "ycBIHr9bYyw" ] ;
+         fhir:display [ fhir:v "HHM_Pregnancy status" ]
+       ] [
+         a loinc:82810-3 ;
+         fhir:system [
+           fhir:v "http://loinc.org"^^xsd:anyURI ;
+           fhir:l <http://loinc.org>
+         ] ;
+         fhir:code [ fhir:v "82810-3" ] ;
+         fhir:display [ fhir:v "Pregnancy status" ]
+       ] ) ;
+       fhir:text [ fhir:v "HHM_Pregnancy status" ] ;
+       fhir:type [ fhir:v "choice" ] ;
+       fhir:answerValueSet [
+         fhir:v "https://pmnpis.org.ph/fhir/survey/ValueSet/pregnancy-status-vs"^^xsd:anyURI ;
+         fhir:l <https://pmnpis.org.ph/fhir/survey/ValueSet/pregnancy-status-vs>
+       ]
+     ] [
+       fhir:linkId [ fhir:v "WdnS7uGEKJT" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:WdnS7uGEKJT"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:WdnS7uGEKJT>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "WdnS7uGEKJT" ] ;
+         fhir:display [ fhir:v "HHM_Caregiver of child 0-5 y" ]
+       ] ) ;
+       fhir:text [ fhir:v "HHM_Caregiver of child 0-5 y" ] ;
+       fhir:type [ fhir:v "boolean" ]
+     ] [
+       fhir:linkId [ fhir:v "rvv5Hfyczyh" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:rvv5Hfyczyh"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:rvv5Hfyczyh>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "rvv5Hfyczyh" ] ;
+         fhir:display [ fhir:v "HHM_Date of Delivery (Postpartum)" ]
+       ] ) ;
+       fhir:text [ fhir:v "HHM_Date of Delivery (Postpartum)" ] ;
+       fhir:type [ fhir:v "date" ]
+     ] [
+       fhir:linkId [ fhir:v "B3jiLplNUeS" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:B3jiLplNUeS"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:B3jiLplNUeS>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "B3jiLplNUeS" ] ;
+         fhir:display [ fhir:v "HHM_HH member remarks" ]
+       ] ) ;
+       fhir:text [ fhir:v "HHM_HH member remarks" ] ;
+       fhir:type [ fhir:v "text" ]
+     ] [
+       fhir:linkId [ fhir:v "LRJrFeDNEdT.I5nbD6rXhmn" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:I5nbD6rXhmn"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:I5nbD6rXhmn>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "I5nbD6rXhmn" ] ;
+         fhir:display [ fhir:v "INT_Interview Quarters" ]
+       ] ) ;
+       fhir:text [ fhir:v "INT_Interview Quarters" ] ;
+       fhir:type [ fhir:v "choice" ] ;
+       fhir:answerValueSet [
+         fhir:v "https://pmnpis.org.ph/fhir/survey/ValueSet/year-quarters-vs"^^xsd:anyURI ;
+         fhir:l <https://pmnpis.org.ph/fhir/survey/ValueSet/year-quarters-vs>
+       ]
+     ] [
+       fhir:linkId [ fhir:v "LRJrFeDNEdT.RND5auPDknz" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:RND5auPDknz"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:RND5auPDknz>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "RND5auPDknz" ] ;
+         fhir:display [ fhir:v "INT_Interview ID" ]
+       ] ) ;
+       fhir:text [ fhir:v "INT_Interview ID" ] ;
+       fhir:type [ fhir:v "string" ]
+     ] [
+       fhir:linkId [ fhir:v "se8TXlLUzh8" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:se8TXlLUzh8"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:se8TXlLUzh8>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "se8TXlLUzh8" ] ;
+         fhir:display [ fhir:v "HHM_Postpartum" ]
+       ] ) ;
+       fhir:text [ fhir:v "HHM_Postpartum" ] ;
+       fhir:type [ fhir:v "boolean" ]
+     ] [
+       fhir:linkId [ fhir:v "LRJrFeDNEdT.Yc8hzLauWB3" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:Yc8hzLauWB3"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:Yc8hzLauWB3>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "Yc8hzLauWB3" ] ;
+         fhir:display [ fhir:v "CIC Status" ]
+       ] ) ;
+       fhir:text [ fhir:v "CIC Status" ] ;
+       fhir:type [ fhir:v "boolean" ]
+     ] [
+       fhir:linkId [ fhir:v "LRJrFeDNEdT.NrSC3yBU0AE" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:NrSC3yBU0AE"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:NrSC3yBU0AE>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "NrSC3yBU0AE" ] ;
+         fhir:display [ fhir:v "HHM - Regions" ]
+       ] ) ;
+       fhir:text [ fhir:v "HHM - Regions" ] ;
+       fhir:type [ fhir:v "choice" ] ;
+       fhir:answerValueSet [
+         fhir:v "https://pmnpis.org.ph/fhir/survey/ValueSet/regions-vs"^^xsd:anyURI ;
+         fhir:l <https://pmnpis.org.ph/fhir/survey/ValueSet/regions-vs>
+       ]
+     ] [
+       fhir:linkId [ fhir:v "LRJrFeDNEdT.lXHI4mZv6TU" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:lXHI4mZv6TU"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:lXHI4mZv6TU>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "lXHI4mZv6TU" ] ;
+         fhir:display [ fhir:v "FIC Status" ]
+       ] ) ;
+       fhir:text [ fhir:v "FIC Status" ] ;
+       fhir:type [ fhir:v "boolean" ]
+     ] [
+       fhir:linkId [ fhir:v "T7Mu1Ttmc6o" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:T7Mu1Ttmc6o"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:T7Mu1Ttmc6o>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "T7Mu1Ttmc6o" ] ;
+         fhir:display [ fhir:v "Unimmunized Status" ]
+       ] [
+         a sct:33879002 ;
+         fhir:system [
+           fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
+           fhir:l <http://snomed.info/sct>
+         ] ;
+         fhir:code [ fhir:v "33879002" ] ;
+         fhir:display [ fhir:v "Administration of vaccine to produce active immunity" ]
+       ] ) ;
+       fhir:text [ fhir:v "Unimmunized Status" ] ;
+       fhir:type [ fhir:v "boolean" ]
+     ] [
+       fhir:linkId [ fhir:v "Gds5wTiXoSK" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:Gds5wTiXoSK"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:Gds5wTiXoSK>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "Gds5wTiXoSK" ] ;
+         fhir:display [ fhir:v "Age in weeks" ]
+       ] [
+         a loinc:30525-0 ;
+         fhir:system [
+           fhir:v "http://loinc.org"^^xsd:anyURI ;
+           fhir:l <http://loinc.org>
+         ] ;
+         fhir:code [ fhir:v "30525-0" ] ;
+         fhir:display [ fhir:v "Age" ]
+       ] ) ;
+       fhir:text [ fhir:v "Age in weeks" ] ;
+       fhir:type [ fhir:v "integer" ]
+     ] [
+       fhir:linkId [ fhir:v "ICbJBQoOsVt" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:ICbJBQoOsVt"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:ICbJBQoOsVt>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "ICbJBQoOsVt" ] ;
+         fhir:display [ fhir:v "Age in days" ]
+       ] [
+         a loinc:30525-0 ;
+         fhir:system [
+           fhir:v "http://loinc.org"^^xsd:anyURI ;
+           fhir:l <http://loinc.org>
+         ] ;
+         fhir:code [ fhir:v "30525-0" ] ;
+         fhir:display [ fhir:v "Age" ]
+       ] ) ;
+       fhir:text [ fhir:v "Age in days" ] ;
+       fhir:type [ fhir:v "integer" ]
+     ] [
+       fhir:linkId [ fhir:v "Rb0k4fOdysI" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:Rb0k4fOdysI"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:Rb0k4fOdysI>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "Rb0k4fOdysI" ] ;
+         fhir:display [ fhir:v "Household Member Status" ]
+       ] ) ;
+       fhir:text [ fhir:v "Household Member Status" ] ;
+       fhir:type [ fhir:v "choice" ] ;
+       fhir:answerValueSet [
+         fhir:v "https://pmnpis.org.ph/fhir/survey/ValueSet/household-member-status-vs"^^xsd:anyURI ;
+         fhir:l <https://pmnpis.org.ph/fhir/survey/ValueSet/household-member-status-vs>
+       ]
+     ] [
+       fhir:linkId [ fhir:v "Hc9Vgt4LXjb" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:Hc9Vgt4LXjb"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:Hc9Vgt4LXjb>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "Hc9Vgt4LXjb" ] ;
+         fhir:display [ fhir:v "Age in years" ]
+       ] [
+         a loinc:30525-0 ;
+         fhir:system [
+           fhir:v "http://loinc.org"^^xsd:anyURI ;
+           fhir:l <http://loinc.org>
+         ] ;
+         fhir:code [ fhir:v "30525-0" ] ;
+         fhir:display [ fhir:v "Age" ]
+       ] ) ;
+       fhir:text [ fhir:v "Age in years" ] ;
+       fhir:type [ fhir:v "integer" ]
+     ] [
+       fhir:linkId [ fhir:v "RoSxLAB5cfo" ] ;
+       fhir:definition [
+         fhir:v "urn:dhis2:data-element:RoSxLAB5cfo"^^xsd:anyURI ;
+         fhir:l <urn:dhis2:data-element:RoSxLAB5cfo>
+       ] ;
+       fhir:code ( [
+         fhir:system [
+           fhir:v "urn:dhis2:data-element"^^xsd:anyURI ;
+           fhir:l <urn:dhis2:data-element>
+         ] ;
+         fhir:code [ fhir:v "RoSxLAB5cfo" ] ;
+         fhir:display [ fhir:v "Age in months" ]
+       ] [
+         a loinc:30525-0 ;
+         fhir:system [
+           fhir:v "http://loinc.org"^^xsd:anyURI ;
+           fhir:l <http://loinc.org>
+         ] ;
+         fhir:code [ fhir:v "30525-0" ] ;
+         fhir:display [ fhir:v "Age" ]
+       ] ) ;
+       fhir:text [ fhir:v "Age in months" ] ;
+       fhir:type [ fhir:v "integer" ]
+     ] )
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

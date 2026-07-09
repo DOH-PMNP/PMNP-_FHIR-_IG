@@ -1,0 +1,57 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/year-quarters-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "year-quarters-cs"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem year-quarters-cs</b></p><a name=\"year-quarters-cs\"> </a><a name=\"hcyear-quarters-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/year-quarters-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">MJK75eO2ZPh<a name=\"year-quarters-cs-MJK75eO2ZPh\"> </a></td><td>Q1</td><td>Original DHIS2 option code: Q1.</td></tr><tr><td style=\"white-space:nowrap\">txsNMbeNPhj<a name=\"year-quarters-cs-txsNMbeNPhj\"> </a></td><td>Q2</td><td>Original DHIS2 option code: Q2.</td></tr><tr><td style=\"white-space:nowrap\">a3mJ3oI1Q67<a name=\"year-quarters-cs-a3mJ3oI1Q67\"> </a></td><td>Q3</td><td>Original DHIS2 option code: Q3.</td></tr><tr><td style=\"white-space:nowrap\">HzgpIAvM267<a name=\"year-quarters-cs-HzgpIAvM267\"> </a></td><td>Q4</td><td>Original DHIS2 option code: Q4.</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/year-quarters-cs"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/year-quarters-cs>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "YearQuartersCS"] ; # 
+  fhir:title [ fhir:v "Year Quarters CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "DHIS2 option values for Year Quarters. Option UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "4"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "MJK75eO2ZPh" ] ;
+     fhir:display [ fhir:v "Q1" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Q1." ]
+  ] [
+     fhir:code [ fhir:v "txsNMbeNPhj" ] ;
+     fhir:display [ fhir:v "Q2" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Q2." ]
+  ] [
+     fhir:code [ fhir:v "a3mJ3oI1Q67" ] ;
+     fhir:display [ fhir:v "Q3" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Q3." ]
+  ] [
+     fhir:code [ fhir:v "HzgpIAvM267" ] ;
+     fhir:display [ fhir:v "Q4" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Q4." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

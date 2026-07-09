@@ -1,0 +1,42 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "yes-no-i-don-t-know-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem yes-no-i-don-t-know-cs</b></p><a name=\"yes-no-i-don-t-know-cs\"> </a><a name=\"hcyes-no-i-don-t-know-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/yes-no-i-don-t-know-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">NYVtsB5BMBt<a name=\"yes-no-i-don-t-know-cs-NYVtsB5BMBt\"> </a></td><td>Yes</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style=\"white-space:nowrap\">Ca0XUk03UTx<a name=\"yes-no-i-don-t-know-cs-Ca0XUk03UTx\"> </a></td><td>No</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style=\"white-space:nowrap\">Om9Rbn4TXAJ<a name=\"yes-no-i-don-t-know-cs-Om9Rbn4TXAJ\"> </a></td><td>I don't know</td><td>Original DHIS2 option code: 3.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/yes-no-i-don-t-know-cs",
+  "version" : "0.1.0",
+  "name" : "YesNoIDonTKnowCS",
+  "title" : "Yes/No/I don't know CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Yes/No/I don't know. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 3,
+  "concept" : [{
+    "code" : "NYVtsB5BMBt",
+    "display" : "Yes",
+    "definition" : "Original DHIS2 option code: 1."
+  },
+  {
+    "code" : "Ca0XUk03UTx",
+    "display" : "No",
+    "definition" : "Original DHIS2 option code: 2."
+  },
+  {
+    "code" : "Om9Rbn4TXAJ",
+    "display" : "I don't know",
+    "definition" : "Original DHIS2 option code: 3."
+  }]
+}

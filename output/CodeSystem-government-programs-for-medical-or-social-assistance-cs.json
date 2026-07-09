@@ -1,0 +1,107 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "government-programs-for-medical-or-social-assistance-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem government-programs-for-medical-or-social-assistance-cs</b></p><a name=\"government-programs-for-medical-or-social-assistance-cs\"> </a><a name=\"hcgovernment-programs-for-medical-or-social-assistance-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/government-programs-for-medical-or-social-assistance-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">xt54Akpfs12<a name=\"government-programs-for-medical-or-social-assistance-cs-xt54Akpfs12\"> </a></td><td>Conditional cash transfer</td><td>Original DHIS2 option code: EHarklYlTLs.</td></tr><tr><td style=\"white-space:nowrap\">eTSk3GXLutE<a name=\"government-programs-for-medical-or-social-assistance-cs-eTSk3GXLutE\"> </a></td><td>Sustainable livelihood program (SLP)</td><td>Original DHIS2 option code: DoYnclQM17A.</td></tr><tr><td style=\"white-space:nowrap\">IhXTZ3RFfiL<a name=\"government-programs-for-medical-or-social-assistance-cs-IhXTZ3RFfiL\"> </a></td><td>PAG-ABOT program</td><td>Original DHIS2 option code: yCvjacN3cOQ.</td></tr><tr><td style=\"white-space:nowrap\">M7xaZgOToOn<a name=\"government-programs-for-medical-or-social-assistance-cs-M7xaZgOToOn\"> </a></td><td>Unconditional cash transfer</td><td>Original DHIS2 option code: q6VmG07hLSn.</td></tr><tr><td style=\"white-space:nowrap\">ig6inOSJym4<a name=\"government-programs-for-medical-or-social-assistance-cs-ig6inOSJym4\"> </a></td><td>Walang gutom</td><td>Original DHIS2 option code: cJ0kjwz8Wn2.</td></tr><tr><td style=\"white-space:nowrap\">D0TqWvAbfe3<a name=\"government-programs-for-medical-or-social-assistance-cs-D0TqWvAbfe3\"> </a></td><td>Cash for work (TARA, BASA, CCAM, KC SUC, C4W for PWDs)</td><td>Original DHIS2 option code: rarFeNRcsHD.</td></tr><tr><td style=\"white-space:nowrap\">r8pMqnyCtP2<a name=\"government-programs-for-medical-or-social-assistance-cs-r8pMqnyCtP2\"> </a></td><td>Assistance to individuals in crisis situation (AICS)</td><td>Original DHIS2 option code: lKwZndL5FVt.</td></tr><tr><td style=\"white-space:nowrap\">agKibeT4et8<a name=\"government-programs-for-medical-or-social-assistance-cs-agKibeT4et8\"> </a></td><td>Malasakit</td><td>Original DHIS2 option code: NkievhX4GVH.</td></tr><tr><td style=\"white-space:nowrap\">Of0xu6o3zsG<a name=\"government-programs-for-medical-or-social-assistance-cs-Of0xu6o3zsG\"> </a></td><td>LGU medical program</td><td>Original DHIS2 option code: kXAv2Gft7HK.</td></tr><tr><td style=\"white-space:nowrap\">dCl8wTLYJ1x<a name=\"government-programs-for-medical-or-social-assistance-cs-dCl8wTLYJ1x\"> </a></td><td>LGU social assistance</td><td>Original DHIS2 option code: ePwVN929ctj.</td></tr><tr><td style=\"white-space:nowrap\">Y3awS58Qepk<a name=\"government-programs-for-medical-or-social-assistance-cs-Y3awS58Qepk\"> </a></td><td>AYUDA</td><td>Original DHIS2 option code: aGTNmzg89b4.</td></tr><tr><td style=\"white-space:nowrap\">fVJG0ANN5sU<a name=\"government-programs-for-medical-or-social-assistance-cs-fVJG0ANN5sU\"> </a></td><td>AKAP</td><td>Original DHIS2 option code: UvD526OKXd3.</td></tr><tr><td style=\"white-space:nowrap\">BSAWP35Qed0<a name=\"government-programs-for-medical-or-social-assistance-cs-BSAWP35Qed0\"> </a></td><td>TUPAD</td><td>Original DHIS2 option code: ixGznRVHxD4.</td></tr><tr><td style=\"white-space:nowrap\">SXO7YIsSsR6<a name=\"government-programs-for-medical-or-social-assistance-cs-SXO7YIsSsR6\"> </a></td><td>MAIFP</td><td>Original DHIS2 option code: nugyL4vNljG.</td></tr><tr><td style=\"white-space:nowrap\">GmKt3vwlhoP<a name=\"government-programs-for-medical-or-social-assistance-cs-GmKt3vwlhoP\"> </a></td><td>Philhealth</td><td>Original DHIS2 option code: aM5X02BmHaC.</td></tr><tr><td style=\"white-space:nowrap\">WIUrxCXcqzW<a name=\"government-programs-for-medical-or-social-assistance-cs-WIUrxCXcqzW\"> </a></td><td>Others</td><td>Original DHIS2 option code: SKZZ4LQ7bWS.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/government-programs-for-medical-or-social-assistance-cs",
+  "version" : "0.1.0",
+  "name" : "GovernmentProgramsForMedicalOrSocialAssistanceCS",
+  "title" : "Government programs for medical or social assistance CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Government programs for medical or social assistance. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 16,
+  "concept" : [{
+    "code" : "xt54Akpfs12",
+    "display" : "Conditional cash transfer",
+    "definition" : "Original DHIS2 option code: EHarklYlTLs."
+  },
+  {
+    "code" : "eTSk3GXLutE",
+    "display" : "Sustainable livelihood program (SLP)",
+    "definition" : "Original DHIS2 option code: DoYnclQM17A."
+  },
+  {
+    "code" : "IhXTZ3RFfiL",
+    "display" : "PAG-ABOT program",
+    "definition" : "Original DHIS2 option code: yCvjacN3cOQ."
+  },
+  {
+    "code" : "M7xaZgOToOn",
+    "display" : "Unconditional cash transfer",
+    "definition" : "Original DHIS2 option code: q6VmG07hLSn."
+  },
+  {
+    "code" : "ig6inOSJym4",
+    "display" : "Walang gutom",
+    "definition" : "Original DHIS2 option code: cJ0kjwz8Wn2."
+  },
+  {
+    "code" : "D0TqWvAbfe3",
+    "display" : "Cash for work (TARA, BASA, CCAM, KC SUC, C4W for PWDs)",
+    "definition" : "Original DHIS2 option code: rarFeNRcsHD."
+  },
+  {
+    "code" : "r8pMqnyCtP2",
+    "display" : "Assistance to individuals in crisis situation (AICS)",
+    "definition" : "Original DHIS2 option code: lKwZndL5FVt."
+  },
+  {
+    "code" : "agKibeT4et8",
+    "display" : "Malasakit",
+    "definition" : "Original DHIS2 option code: NkievhX4GVH."
+  },
+  {
+    "code" : "Of0xu6o3zsG",
+    "display" : "LGU medical program",
+    "definition" : "Original DHIS2 option code: kXAv2Gft7HK."
+  },
+  {
+    "code" : "dCl8wTLYJ1x",
+    "display" : "LGU social assistance",
+    "definition" : "Original DHIS2 option code: ePwVN929ctj."
+  },
+  {
+    "code" : "Y3awS58Qepk",
+    "display" : "AYUDA",
+    "definition" : "Original DHIS2 option code: aGTNmzg89b4."
+  },
+  {
+    "code" : "fVJG0ANN5sU",
+    "display" : "AKAP",
+    "definition" : "Original DHIS2 option code: UvD526OKXd3."
+  },
+  {
+    "code" : "BSAWP35Qed0",
+    "display" : "TUPAD",
+    "definition" : "Original DHIS2 option code: ixGznRVHxD4."
+  },
+  {
+    "code" : "SXO7YIsSsR6",
+    "display" : "MAIFP",
+    "definition" : "Original DHIS2 option code: nugyL4vNljG."
+  },
+  {
+    "code" : "GmKt3vwlhoP",
+    "display" : "Philhealth",
+    "definition" : "Original DHIS2 option code: aM5X02BmHaC."
+  },
+  {
+    "code" : "WIUrxCXcqzW",
+    "display" : "Others",
+    "definition" : "Original DHIS2 option code: SKZZ4LQ7bWS."
+  }]
+}

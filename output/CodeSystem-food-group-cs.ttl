@@ -1,0 +1,73 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/food-group-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "food-group-cs"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem food-group-cs</b></p><a name=\"food-group-cs\"> </a><a name=\"hcfood-group-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/food-group-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">XYLmlJWgF9N<a name=\"food-group-cs-XYLmlJWgF9N\"> </a></td><td>Breastmilk</td><td>Original DHIS2 option code: YJEM6K4r8B6.</td></tr><tr><td style=\"white-space:nowrap\">f3QP4dNm5x9<a name=\"food-group-cs-f3QP4dNm5x9\"> </a></td><td>Grains</td><td>Original DHIS2 option code: aIMeDdwzVQQ.</td></tr><tr><td style=\"white-space:nowrap\">DFbolXoOWEL<a name=\"food-group-cs-DFbolXoOWEL\"> </a></td><td>Legumes</td><td>Original DHIS2 option code: nVFnpIJFBtP.</td></tr><tr><td style=\"white-space:nowrap\">NqeGAoNfuT7<a name=\"food-group-cs-NqeGAoNfuT7\"> </a></td><td>Dairy</td><td>Original DHIS2 option code: iiAjifuwYOE.</td></tr><tr><td style=\"white-space:nowrap\">MSehnAmIIMs<a name=\"food-group-cs-MSehnAmIIMs\"> </a></td><td>Flesh foods</td><td>Original DHIS2 option code: hQgU2xbT2CL.</td></tr><tr><td style=\"white-space:nowrap\">mhULac6QAXY<a name=\"food-group-cs-mhULac6QAXY\"> </a></td><td>Eggs</td><td>Original DHIS2 option code: xbPC3AWgDrB.</td></tr><tr><td style=\"white-space:nowrap\">WXqFCBDPSiQ<a name=\"food-group-cs-WXqFCBDPSiQ\"> </a></td><td>Vitamin A rich fruits and vegetables</td><td>Original DHIS2 option code: qfYU7s0EylE.</td></tr><tr><td style=\"white-space:nowrap\">akvVHzvv9q4<a name=\"food-group-cs-akvVHzvv9q4\"> </a></td><td>Other fruits and vegetables</td><td>Original DHIS2 option code: ZxGgsjfOje1.</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/food-group-cs"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/food-group-cs>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "FoodGroupCS"] ; # 
+  fhir:title [ fhir:v "Food group CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "DHIS2 option values for Food group. Option UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "8"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "XYLmlJWgF9N" ] ;
+     fhir:display [ fhir:v "Breastmilk" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: YJEM6K4r8B6." ]
+  ] [
+     fhir:code [ fhir:v "f3QP4dNm5x9" ] ;
+     fhir:display [ fhir:v "Grains" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: aIMeDdwzVQQ." ]
+  ] [
+     fhir:code [ fhir:v "DFbolXoOWEL" ] ;
+     fhir:display [ fhir:v "Legumes" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: nVFnpIJFBtP." ]
+  ] [
+     fhir:code [ fhir:v "NqeGAoNfuT7" ] ;
+     fhir:display [ fhir:v "Dairy" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: iiAjifuwYOE." ]
+  ] [
+     fhir:code [ fhir:v "MSehnAmIIMs" ] ;
+     fhir:display [ fhir:v "Flesh foods" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: hQgU2xbT2CL." ]
+  ] [
+     fhir:code [ fhir:v "mhULac6QAXY" ] ;
+     fhir:display [ fhir:v "Eggs" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: xbPC3AWgDrB." ]
+  ] [
+     fhir:code [ fhir:v "WXqFCBDPSiQ" ] ;
+     fhir:display [ fhir:v "Vitamin A rich fruits and vegetables" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: qfYU7s0EylE." ]
+  ] [
+     fhir:code [ fhir:v "akvVHzvv9q4" ] ;
+     fhir:display [ fhir:v "Other fruits and vegetables" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: ZxGgsjfOje1." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="frequency-of-occurrence-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem frequency-of-occurrence-cs</b></p><a name="frequency-of-occurrence-cs"> </a><a name="hcfrequency-of-occurrence-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-occurrence-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">u2RHy2WYsoq<a name="frequency-of-occurrence-cs-u2RHy2WYsoq"> </a></td><td>Rarely (1-2 times in the past 30 days)</td><td>Original DHIS2 option code: Rarely.</td></tr><tr><td style="white-space:nowrap">OgBGvSYRCW2<a name="frequency-of-occurrence-cs-OgBGvSYRCW2"> </a></td><td>Sometimes (3-10 times)</td><td>Original DHIS2 option code: Sometimes.</td></tr><tr><td style="white-space:nowrap">uH5q7IvIOUk<a name="frequency-of-occurrence-cs-uH5q7IvIOUk"> </a></td><td>Often (more than 10 times)</td><td>Original DHIS2 option code: Often.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-occurrence-cs"/>
+  <version value="0.1.0"/>
+  <name value="FrequencyOfOccurrenceCS"/>
+  <title value="frequency of occurrence CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for frequency of occurrence. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="3"/>
+  <concept>
+    <code value="u2RHy2WYsoq"/>
+    <display value="Rarely (1-2 times in the past 30 days)"/>
+    <definition value="Original DHIS2 option code: Rarely."/>
+  </concept>
+  <concept>
+    <code value="OgBGvSYRCW2"/>
+    <display value="Sometimes (3-10 times)"/>
+    <definition value="Original DHIS2 option code: Sometimes."/>
+  </concept>
+  <concept>
+    <code value="uH5q7IvIOUk"/>
+    <display value="Often (more than 10 times)"/>
+    <definition value="Original DHIS2 option code: Often."/>
+  </concept>
+</CodeSystem>

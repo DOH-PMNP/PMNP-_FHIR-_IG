@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Organization xmlns="http://hl7.org/fhir">
+  <id value="OrganizationPMNPOUFcvu36oM0jc"/>
+  <meta>
+    <profile value="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Organization OrganizationPMNPOUFcvu36oM0jc</b></p><a name="OrganizationPMNPOUFcvu36oM0jc"> </a><a name="hcOrganizationPMNPOUFcvu36oM0jc"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-dhis2-organization.html">DHIS2 Organization</a></p></div><p><b>identifier</b>: Resource identifier/Fcvu36oM0jc, Organization identifier/0501719010</p><p><b>active</b>: true</p><p><b>type</b>: <span title="Codes:{https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level barangay}">Barangay</span></p><p><b>name</b>: Buenasuerte</p><p><b>partOf</b>: <a href="Organization-OrganizationPMNPOURH3cCdC5NeC.html">Organization Lupi</a></p></div>
+  </text>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="RI"/>
+      </coding>
+    </type>
+    <system value="urn:dhis2:organisation-unit"/>
+    <value value="Fcvu36oM0jc"/>
+  </identifier>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="XX"/>
+      </coding>
+    </type>
+    <system value="urn:dhis2:organisation-unit-code"/>
+    <value value="0501719010"/>
+  </identifier>
+  <active value="true"/>
+  <type>
+    <coding>
+      <system value="https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level"/>
+      <code value="barangay"/>
+      <display value="Barangay"/>
+    </coding>
+  </type>
+  <name value="Buenasuerte"/>
+  <partOf>
+    <reference value="Organization/OrganizationPMNPOURH3cCdC5NeC"/>
+  </partOf>
+</Organization>

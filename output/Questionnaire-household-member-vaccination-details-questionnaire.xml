@@ -1,0 +1,1243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Questionnaire xmlns="http://hl7.org/fhir">
+  <id value="household-member-vaccination-details-questionnaire"/>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Questionnaire household-member-vaccination-details-questionnaire</b></p><a name="household-member-vaccination-details-questionnaire"> </a><a name="hchousehold-member-vaccination-details-questionnaire"> </a><table border="1" cellpadding="0" cellspacing="0" style="border: 1px #F0F0F0 solid; font-size: 11px; font-family: verdana; vertical-align: top;"><tr style="border: 2px #F0F0F0 solid; font-size: 11px; font-family: verdana; vertical-align: top"><th style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; padding-top: 3px; padding-bottom: 3px" class="hierarchy"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The linkID for the item">LinkID</a></th><th style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; padding-top: 3px; padding-bottom: 3px" class="hierarchy"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Text for the item">Text</a></th><th style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; padding-top: 3px; padding-bottom: 3px" class="hierarchy"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Minimum and Maximum # of times the item can appear in the instance">Cardinality</a></th><th style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; padding-top: 3px; padding-bottom: 3px" class="hierarchy"><a href="https://hl7.org/fhir/R4/formats.html#table" title="The type of the item">Type</a></th><th style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; padding-top: 3px; padding-bottom: 3px" class="hierarchy"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Additional information about the item">Description &amp; Constraints</a><span style="float: right"><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC" alt="doco" style="background-color: inherit"/></a></span></th></tr><tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck1.png)" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon_q_root.gif" alt="." style="background-color: white; background-color: inherit" title="QuestionnaireRoot" class="hierarchy"/> HouseholdMemberVaccinationDetailsQuestionnaire</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Questionnaire generated from DHIS2 tracked entity attributes in vaccinedetails.json for program Household Member (VVLirjoOGbj). Discrepancy fields are set to yes when the recorded vaccination date falls outside the designated period or is overdue.</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"/><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Questionnaire</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">https://pmnpis.org.ph/fhir/survey/Questionnaire/household-member-vaccination-details-questionnaire#0.1.0</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck01.png)" id="item.VVLirjoOGbj.vaccination-details" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> VVLirjoOGbj.vaccination-details</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Vaccination details</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-group">group</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:program:VVLirjoOGbj:vaccination-details</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.K37pq3b5Qra" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> K37pq3b5Qra</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_BCG vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:K37pq3b5Qra</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.v98slN2SMpf" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> v98slN2SMpf</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_BCG vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:v98slN2SMpf</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.Z7pjlseI2ox" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> Z7pjlseI2ox</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_BCG discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:Z7pjlseI2ox</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.AF4aauVCm9B" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> AF4aauVCm9B</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_Hepatitis B vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:AF4aauVCm9B</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.bsPGbR6F18a" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> bsPGbR6F18a</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_Hepatitis B vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:bsPGbR6F18a</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.zSrRt5X4Go7" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> zSrRt5X4Go7</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_Hepatitis B discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:zSrRt5X4Go7</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.Lp9Y5Z5P78t" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> Lp9Y5Z5P78t</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_HEXA 1 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:Lp9Y5Z5P78t</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.DHXhabUfBHA" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> DHXhabUfBHA</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_HEXA 1 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:DHXhabUfBHA</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.AUyZi2f2etM" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> AUyZi2f2etM</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_HEXA 1 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:AUyZi2f2etM</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.zQK0SZQ7Dot" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> zQK0SZQ7Dot</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_HEXA 2 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:zQK0SZQ7Dot</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.i4gomCWd0y9" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> i4gomCWd0y9</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_HEXA 2 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:i4gomCWd0y9</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.KJJUAVNBYOw" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> KJJUAVNBYOw</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_HEXA 2 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:KJJUAVNBYOw</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.IjbZlh5uehM" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> IjbZlh5uehM</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_HEXA 3 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:IjbZlh5uehM</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.ew3lMYvyfeV" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> ew3lMYvyfeV</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_HEXA 3 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:ew3lMYvyfeV</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.zM9agTnKXP1" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> zM9agTnKXP1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_HEXA 3 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:zM9agTnKXP1</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.YkaEO9PDBvy" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> YkaEO9PDBvy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_IPV 1 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:YkaEO9PDBvy</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.LE5EQiIK7Lz" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> LE5EQiIK7Lz</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_IPV 1 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:LE5EQiIK7Lz</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.io1c00FtaI5" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> io1c00FtaI5</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_IPV 1 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:io1c00FtaI5</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.tkOnbJSiKXy" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> tkOnbJSiKXy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_IPV 2 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:tkOnbJSiKXy</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.WfeWZFMoy6E" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> WfeWZFMoy6E</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_IPV 2 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:WfeWZFMoy6E</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.PtTNvb6pNcO" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> PtTNvb6pNcO</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_IPV 2 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:PtTNvb6pNcO</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.r3zAoTxKpTt" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> r3zAoTxKpTt</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_MMR 1, MCV 1, measles-containing vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:r3zAoTxKpTt</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.NL22zOZXlvb" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> NL22zOZXlvb</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_MMR 1, MCV 1, measles-containing vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:NL22zOZXlvb</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.p368waQHLvD" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> p368waQHLvD</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_MMR 1, MCV 1, measles-containing vaccine discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:p368waQHLvD</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.tQbe491SjPw" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> tQbe491SjPw</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_MMR 2 or MCV 2 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:tQbe491SjPw</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.vxIQzyyUq1M" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> vxIQzyyUq1M</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_MMR 2 or MCV 2 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:vxIQzyyUq1M</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.yv5e81MGJlK" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> yv5e81MGJlK</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_MMR 2 or MCV 2 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:yv5e81MGJlK</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.uxGX9k4mJ51" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> uxGX9k4mJ51</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_OPV 1 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:uxGX9k4mJ51</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.EH1L3NCv2tC" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> EH1L3NCv2tC</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_OPV 1 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:EH1L3NCv2tC</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.U1vWDWFwQgS" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> U1vWDWFwQgS</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_OPV 1 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:U1vWDWFwQgS</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.l48paDcsu9Y" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> l48paDcsu9Y</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_OPV 2 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:l48paDcsu9Y</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.AVpmlIXDUmW" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> AVpmlIXDUmW</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_OPV 2 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:AVpmlIXDUmW</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.XRMg3n4CNIU" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> XRMg3n4CNIU</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_OPV 2 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:XRMg3n4CNIU</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.v6emyxZlDds" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> v6emyxZlDds</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_OPV 3 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:v6emyxZlDds</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.qD6ZrhRMGjk" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> qD6ZrhRMGjk</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_OPV 3 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:qD6ZrhRMGjk</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.KrkQEnxvyTK" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> KrkQEnxvyTK</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_OPV 3 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:KrkQEnxvyTK</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.g7do0N1hjSt" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> g7do0N1hjSt</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_PCV 1 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:g7do0N1hjSt</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.By0qcLTxEPN" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> By0qcLTxEPN</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_PCV 1 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:By0qcLTxEPN</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.GLhTUJhwLkm" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> GLhTUJhwLkm</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_PCV 1 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:GLhTUJhwLkm</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.gY3CmzKjYL7" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> gY3CmzKjYL7</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_PCV 2 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:gY3CmzKjYL7</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.d5WhzyidsX8" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> d5WhzyidsX8</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_PCV 2 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:d5WhzyidsX8</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.svI1JO2Rc7o" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> svI1JO2Rc7o</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_PCV 2 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:svI1JO2Rc7o</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.e42qQtK3tRM" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> e42qQtK3tRM</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_PCV 3 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:e42qQtK3tRM</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.jnumk6j4OJ3" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> jnumk6j4OJ3</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_PCV 3 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:jnumk6j4OJ3</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.wyBkuawmGlY" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> wyBkuawmGlY</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_PCV 3 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:wyBkuawmGlY</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.XhrgV4nfrRK" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> XhrgV4nfrRK</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_Pentavalent 1 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:XhrgV4nfrRK</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.kzaCPuPzy6o" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> kzaCPuPzy6o</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_Pentavalent 1 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:kzaCPuPzy6o</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.x1mb26EuGjd" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> x1mb26EuGjd</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_Pentavalent 1 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:x1mb26EuGjd</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.mSfZRdFRWdh" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> mSfZRdFRWdh</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_Pentavalent 2 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:mSfZRdFRWdh</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.PQS3vSrsIBO" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> PQS3vSrsIBO</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_Pentavalent 2 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:PQS3vSrsIBO</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.TdaW1MryBat" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> TdaW1MryBat</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_Pentavalent 2 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:TdaW1MryBat</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.eXwMBOUSwuB" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> eXwMBOUSwuB</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_Pentavalent 3 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:eXwMBOUSwuB</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.EhIlZ6OO8Fu" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: white; background-color: inherit" title="date" class="hierarchy"/> EhIlZ6OO8Fu</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_Pentavalent 3 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:EhIlZ6OO8Fu</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.V3ZtczKhq8L" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> V3ZtczKhq8L</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">CH_Pentavalent 3 discrepancy</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:V3ZtczKhq8L</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.RDQQ3t9oXw5" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="." style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> RDQQ3t9oXw5</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Household UID</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:RDQQ3t9oXw5</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.X5YLeBE3BzL" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> X5YLeBE3BzL</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Show Middle Name</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:X5YLeBE3BzL</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.QcMlcgBJaM4" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="." style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> QcMlcgBJaM4</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">HHM_HH member remarks</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:QcMlcgBJaM4</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.vcVNGyzdJ2l" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> vcVNGyzdJ2l</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">HH Member status</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:vcVNGyzdJ2l</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.GoIB6wTqQq1" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="." style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> GoIB6wTqQq1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">HHM - Region</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:GoIB6wTqQq1</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.wLc3kaB9MAk" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> wLc3kaB9MAk</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Other IP Membership</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:wLc3kaB9MAk</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.mDdoqGKJDOU" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="." style="background-color: white; background-color: inherit" title="string" class="hierarchy"/> mDdoqGKJDOU</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">HHM Soundex Name</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:mDdoqGKJDOU</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.VQ9dyZbj843" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> VQ9dyZbj843</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">TTD1 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:VQ9dyZbj843</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.Fk5ZMoIlXT8" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> Fk5ZMoIlXT8</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">TTD1 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:Fk5ZMoIlXT8</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.sBzNt7bbggE" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> sBzNt7bbggE</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">TTD2 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:sBzNt7bbggE</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.RHPYuRqBfes" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> RHPYuRqBfes</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">TTD2 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:RHPYuRqBfes</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.EeL84itsEVm" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> EeL84itsEVm</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">TTD3 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:EeL84itsEVm</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.t1bww8nlliW" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> t1bww8nlliW</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">TTD3 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:t1bww8nlliW</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.dxM5jWLEKXq" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> dxM5jWLEKXq</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">TTD4 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:dxM5jWLEKXq</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.PBpaWllxVXI" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> PBpaWllxVXI</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">TTD4 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:PBpaWllxVXI</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.lRI8oJTn3jL" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-date.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="date" class="hierarchy"/> lRI8oJTn3jL</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">TTD5 vaccine date</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-date">date</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:lRI8oJTn3jL</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck010.png)" id="item.mStnGYOeEX3" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="." style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> mStnGYOeEX3</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">TTD5 vaccine given</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-boolean">boolean</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:mStnGYOeEX3</td></tr>
+<tr style="border: 1px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7"><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px; white-space: nowrap; background-image: url(tbl_bck000.png)" id="item.KqXbvzxxwQl" class="hierarchy"><img src="tbl_spacer.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="." style="background-color: inherit" class="hierarchy"/><img src="icon-q-string.png" alt="." style="background-color: #F7F7F7; background-color: inherit" title="string" class="hierarchy"/> KqXbvzxxwQl</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">HHM - Barangay</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="https://hl7.org/fhir/R4/codesystem-item-type.html#item-type-string">string</a></td><td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 1px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Definition: urn:dhis2:tracked-entity-attribute:KqXbvzxxwQl</td></tr>
+<tr><td colspan="5" class="hierarchy"><br/><a href="https://hl7.org/fhir/R4/formats.html#table" title="Legend for this format"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/Questionnaire/household-member-vaccination-details-questionnaire"/>
+  <version value="0.1.0"/>
+  <name value="HouseholdMemberVaccinationDetailsQuestionnaire"/>
+  <title value="Vaccination details Questionnaire"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <subjectType value="Patient"/>
+  <date value="2026-04-28"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="Questionnaire generated from DHIS2 tracked entity attributes in vaccinedetails.json for program Household Member (VVLirjoOGbj). Discrepancy fields are set to yes when the recorded vaccination date falls outside the designated period or is overdue."/>
+  <item>
+    <linkId value="VVLirjoOGbj.vaccination-details"/>
+    <definition value="urn:dhis2:program:VVLirjoOGbj:vaccination-details"/>
+    <code>
+      <system value="urn:dhis2:program"/>
+      <code value="VVLirjoOGbj"/>
+      <display value="Vaccination details"/>
+    </code>
+    <text value="Vaccination details"/>
+    <type value="group"/>
+    <repeats value="false"/>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: K37pq3b5Qra. Description: Date when BCG vaccine was given to the child"/>
+      </extension>
+      <linkId value="K37pq3b5Qra"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:K37pq3b5Qra"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="K37pq3b5Qra"/>
+        <display value="CH_BCG vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_BCG vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: v98slN2SMpf. Description: BCG vaccine was given to the child"/>
+      </extension>
+      <linkId value="v98slN2SMpf"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:v98slN2SMpf"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="v98slN2SMpf"/>
+        <display value="CH_BCG vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_BCG vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: Z7pjlseI2ox. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="Z7pjlseI2ox"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:Z7pjlseI2ox"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="Z7pjlseI2ox"/>
+        <display value="CH_BCG discrepancy"/>
+      </code>
+      <text value="CH_BCG discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="AF4aauVCm9B"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:AF4aauVCm9B"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="AF4aauVCm9B"/>
+        <display value="CH_Hepatitis B vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_Hepatitis B vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="bsPGbR6F18a"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:bsPGbR6F18a"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="bsPGbR6F18a"/>
+        <display value="CH_Hepatitis B vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_Hepatitis B vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: zSrRt5X4Go7. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="zSrRt5X4Go7"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:zSrRt5X4Go7"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="zSrRt5X4Go7"/>
+        <display value="CH_Hepatitis B discrepancy"/>
+      </code>
+      <text value="CH_Hepatitis B discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="Lp9Y5Z5P78t"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:Lp9Y5Z5P78t"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="Lp9Y5Z5P78t"/>
+        <display value="CH_HEXA 1 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_HEXA 1 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="DHXhabUfBHA"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:DHXhabUfBHA"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="DHXhabUfBHA"/>
+        <display value="CH_HEXA 1 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_HEXA 1 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: AUyZi2f2etM. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="AUyZi2f2etM"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:AUyZi2f2etM"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="AUyZi2f2etM"/>
+        <display value="CH_HEXA 1 discrepancy"/>
+      </code>
+      <text value="CH_HEXA 1 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="zQK0SZQ7Dot"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:zQK0SZQ7Dot"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="zQK0SZQ7Dot"/>
+        <display value="CH_HEXA 2 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_HEXA 2 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="i4gomCWd0y9"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:i4gomCWd0y9"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="i4gomCWd0y9"/>
+        <display value="CH_HEXA 2 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_HEXA 2 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: KJJUAVNBYOw. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="KJJUAVNBYOw"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:KJJUAVNBYOw"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="KJJUAVNBYOw"/>
+        <display value="CH_HEXA 2 discrepancy"/>
+      </code>
+      <text value="CH_HEXA 2 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="IjbZlh5uehM"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:IjbZlh5uehM"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="IjbZlh5uehM"/>
+        <display value="CH_HEXA 3 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_HEXA 3 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="ew3lMYvyfeV"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:ew3lMYvyfeV"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="ew3lMYvyfeV"/>
+        <display value="CH_HEXA 3 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_HEXA 3 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: zM9agTnKXP1. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="zM9agTnKXP1"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:zM9agTnKXP1"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="zM9agTnKXP1"/>
+        <display value="CH_HEXA 3 discrepancy"/>
+      </code>
+      <text value="CH_HEXA 3 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="YkaEO9PDBvy"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:YkaEO9PDBvy"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="YkaEO9PDBvy"/>
+        <display value="CH_IPV 1 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_IPV 1 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="LE5EQiIK7Lz"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:LE5EQiIK7Lz"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="LE5EQiIK7Lz"/>
+        <display value="CH_IPV 1 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_IPV 1 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: io1c00FtaI5. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="io1c00FtaI5"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:io1c00FtaI5"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="io1c00FtaI5"/>
+        <display value="CH_IPV 1 discrepancy"/>
+      </code>
+      <text value="CH_IPV 1 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="tkOnbJSiKXy"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:tkOnbJSiKXy"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="tkOnbJSiKXy"/>
+        <display value="CH_IPV 2 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_IPV 2 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="WfeWZFMoy6E"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:WfeWZFMoy6E"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="WfeWZFMoy6E"/>
+        <display value="CH_IPV 2 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_IPV 2 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: PtTNvb6pNcO. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="PtTNvb6pNcO"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:PtTNvb6pNcO"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="PtTNvb6pNcO"/>
+        <display value="CH_IPV 2 discrepancy"/>
+      </code>
+      <text value="CH_IPV 2 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="r3zAoTxKpTt"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:r3zAoTxKpTt"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="r3zAoTxKpTt"/>
+        <display value="CH_MMR 1, MCV 1, measles-containing vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_MMR 1, MCV 1, measles-containing vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="NL22zOZXlvb"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:NL22zOZXlvb"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="NL22zOZXlvb"/>
+        <display value="CH_MMR 1, MCV 1, measles-containing vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_MMR 1, MCV 1, measles-containing vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <linkId value="p368waQHLvD"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:p368waQHLvD"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="p368waQHLvD"/>
+        <display value="CH_MMR 1, MCV 1, measles-containing vaccine discrepancy"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_MMR 1, MCV 1, measles-containing vaccine discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="tQbe491SjPw"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:tQbe491SjPw"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="tQbe491SjPw"/>
+        <display value="CH_MMR 2 or MCV 2 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_MMR 2 or MCV 2 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="vxIQzyyUq1M"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:vxIQzyyUq1M"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="vxIQzyyUq1M"/>
+        <display value="CH_MMR 2 or MCV 2 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_MMR 2 or MCV 2 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: yv5e81MGJlK. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="yv5e81MGJlK"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:yv5e81MGJlK"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="yv5e81MGJlK"/>
+        <display value="CH_MMR 2 or MCV 2 discrepancy"/>
+      </code>
+      <text value="CH_MMR 2 or MCV 2 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="uxGX9k4mJ51"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:uxGX9k4mJ51"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="uxGX9k4mJ51"/>
+        <display value="CH_OPV 1 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_OPV 1 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="EH1L3NCv2tC"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:EH1L3NCv2tC"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="EH1L3NCv2tC"/>
+        <display value="CH_OPV 1 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_OPV 1 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: U1vWDWFwQgS. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="U1vWDWFwQgS"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:U1vWDWFwQgS"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="U1vWDWFwQgS"/>
+        <display value="CH_OPV 1 discrepancy"/>
+      </code>
+      <text value="CH_OPV 1 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="l48paDcsu9Y"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:l48paDcsu9Y"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="l48paDcsu9Y"/>
+        <display value="CH_OPV 2 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_OPV 2 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="AVpmlIXDUmW"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:AVpmlIXDUmW"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="AVpmlIXDUmW"/>
+        <display value="CH_OPV 2 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_OPV 2 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: XRMg3n4CNIU. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="XRMg3n4CNIU"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:XRMg3n4CNIU"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="XRMg3n4CNIU"/>
+        <display value="CH_OPV 2 discrepancy"/>
+      </code>
+      <text value="CH_OPV 2 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="v6emyxZlDds"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:v6emyxZlDds"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="v6emyxZlDds"/>
+        <display value="CH_OPV 3 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_OPV 3 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="qD6ZrhRMGjk"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:qD6ZrhRMGjk"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="qD6ZrhRMGjk"/>
+        <display value="CH_OPV 3 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_OPV 3 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: KrkQEnxvyTK. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="KrkQEnxvyTK"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:KrkQEnxvyTK"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="KrkQEnxvyTK"/>
+        <display value="CH_OPV 3 discrepancy"/>
+      </code>
+      <text value="CH_OPV 3 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="g7do0N1hjSt"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:g7do0N1hjSt"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="g7do0N1hjSt"/>
+        <display value="CH_PCV 1 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_PCV 1 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="By0qcLTxEPN"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:By0qcLTxEPN"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="By0qcLTxEPN"/>
+        <display value="CH_PCV 1 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_PCV 1 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: GLhTUJhwLkm. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="GLhTUJhwLkm"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:GLhTUJhwLkm"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="GLhTUJhwLkm"/>
+        <display value="CH_PCV 1 discrepancy"/>
+      </code>
+      <text value="CH_PCV 1 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="gY3CmzKjYL7"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:gY3CmzKjYL7"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="gY3CmzKjYL7"/>
+        <display value="CH_PCV 2 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_PCV 2 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="d5WhzyidsX8"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:d5WhzyidsX8"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="d5WhzyidsX8"/>
+        <display value="CH_PCV 2 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_PCV 2 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: svI1JO2Rc7o. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="svI1JO2Rc7o"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:svI1JO2Rc7o"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="svI1JO2Rc7o"/>
+        <display value="CH_PCV 2 discrepancy"/>
+      </code>
+      <text value="CH_PCV 2 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="e42qQtK3tRM"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:e42qQtK3tRM"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="e42qQtK3tRM"/>
+        <display value="CH_PCV 3 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_PCV 3 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="jnumk6j4OJ3"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:jnumk6j4OJ3"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="jnumk6j4OJ3"/>
+        <display value="CH_PCV 3 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_PCV 3 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: wyBkuawmGlY. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="wyBkuawmGlY"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:wyBkuawmGlY"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="wyBkuawmGlY"/>
+        <display value="CH_PCV 3 discrepancy"/>
+      </code>
+      <text value="CH_PCV 3 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: XhrgV4nfrRK. Description: Pentavalent 1 vaccine was given to the child"/>
+      </extension>
+      <linkId value="XhrgV4nfrRK"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:XhrgV4nfrRK"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="XhrgV4nfrRK"/>
+        <display value="CH_Pentavalent 1 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_Pentavalent 1 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: kzaCPuPzy6o. Description: Date when Pentavalent 1 vaccine was given to the child"/>
+      </extension>
+      <linkId value="kzaCPuPzy6o"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:kzaCPuPzy6o"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="kzaCPuPzy6o"/>
+        <display value="CH_Pentavalent 1 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_Pentavalent 1 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: x1mb26EuGjd. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="x1mb26EuGjd"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:x1mb26EuGjd"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="x1mb26EuGjd"/>
+        <display value="CH_Pentavalent 1 discrepancy"/>
+      </code>
+      <text value="CH_Pentavalent 1 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: mSfZRdFRWdh. Description: Pentavalent 2 vaccine was given to the child"/>
+      </extension>
+      <linkId value="mSfZRdFRWdh"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:mSfZRdFRWdh"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="mSfZRdFRWdh"/>
+        <display value="CH_Pentavalent 2 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_Pentavalent 2 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: PQS3vSrsIBO. Description: Date when Pentavalent 2 vaccine was given to the child"/>
+      </extension>
+      <linkId value="PQS3vSrsIBO"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:PQS3vSrsIBO"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="PQS3vSrsIBO"/>
+        <display value="CH_Pentavalent 2 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_Pentavalent 2 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: TdaW1MryBat. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="TdaW1MryBat"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:TdaW1MryBat"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="TdaW1MryBat"/>
+        <display value="CH_Pentavalent 2 discrepancy"/>
+      </code>
+      <text value="CH_Pentavalent 2 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: eXwMBOUSwuB. Description: Pentavalent 3 vaccine was given to the child"/>
+      </extension>
+      <linkId value="eXwMBOUSwuB"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:eXwMBOUSwuB"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="eXwMBOUSwuB"/>
+        <display value="CH_Pentavalent 3 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_Pentavalent 3 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: EhIlZ6OO8Fu. Description: Date when Pentavalent 3 vaccine was given to the child"/>
+      </extension>
+      <linkId value="EhIlZ6OO8Fu"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:EhIlZ6OO8Fu"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="EhIlZ6OO8Fu"/>
+        <display value="CH_Pentavalent 3 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="CH_Pentavalent 3 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: V3ZtczKhq8L. Description: Difference between date of vaccination and recommended period of vaccine.Yes if the date of vaccination is beyond range of recommended period of vaccination"/>
+      </extension>
+      <linkId value="V3ZtczKhq8L"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:V3ZtczKhq8L"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="V3ZtczKhq8L"/>
+        <display value="CH_Pentavalent 3 discrepancy"/>
+      </code>
+      <text value="CH_Pentavalent 3 discrepancy"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="RDQQ3t9oXw5"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:RDQQ3t9oXw5"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="RDQQ3t9oXw5"/>
+        <display value="Household UID"/>
+      </code>
+      <text value="Household UID"/>
+      <type value="string"/>
+    </item>
+    <item>
+      <linkId value="X5YLeBE3BzL"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:X5YLeBE3BzL"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="X5YLeBE3BzL"/>
+        <display value="Show Middle Name"/>
+      </code>
+      <text value="Show Middle Name"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="QcMlcgBJaM4"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:QcMlcgBJaM4"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="QcMlcgBJaM4"/>
+        <display value="HHM_HH member remarks"/>
+      </code>
+      <text value="HHM_HH member remarks"/>
+      <type value="string"/>
+    </item>
+    <item>
+      <linkId value="vcVNGyzdJ2l"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:vcVNGyzdJ2l"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="vcVNGyzdJ2l"/>
+        <display value="HH Member status"/>
+      </code>
+      <text value="HH Member status"/>
+      <type value="string"/>
+    </item>
+    <item>
+      <linkId value="GoIB6wTqQq1"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:GoIB6wTqQq1"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="GoIB6wTqQq1"/>
+        <display value="HHM - Region"/>
+      </code>
+      <text value="HHM - Region"/>
+      <type value="string"/>
+    </item>
+    <item>
+      <linkId value="wLc3kaB9MAk"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:wLc3kaB9MAk"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="wLc3kaB9MAk"/>
+        <display value="Other IP Membership"/>
+      </code>
+      <text value="Other IP Membership"/>
+      <type value="string"/>
+    </item>
+    <item>
+      <linkId value="mDdoqGKJDOU"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:mDdoqGKJDOU"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="mDdoqGKJDOU"/>
+        <display value="HHM Soundex Name"/>
+      </code>
+      <text value="HHM Soundex Name"/>
+      <type value="string"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: VQ9dyZbj843. Description: Date of the tetanus dose 1 given"/>
+      </extension>
+      <linkId value="VQ9dyZbj843"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:VQ9dyZbj843"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="VQ9dyZbj843"/>
+        <display value="TTD1 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="TTD1 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: Fk5ZMoIlXT8. Description: Tetanus Dose 1 given"/>
+      </extension>
+      <linkId value="Fk5ZMoIlXT8"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:Fk5ZMoIlXT8"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="Fk5ZMoIlXT8"/>
+        <display value="TTD1 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="TTD1 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: sBzNt7bbggE. Description: Date of the tetanus dose 2 given"/>
+      </extension>
+      <linkId value="sBzNt7bbggE"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:sBzNt7bbggE"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="sBzNt7bbggE"/>
+        <display value="TTD2 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="TTD2 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: RHPYuRqBfes. Description: Tetanus Dose 2 given"/>
+      </extension>
+      <linkId value="RHPYuRqBfes"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:RHPYuRqBfes"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="RHPYuRqBfes"/>
+        <display value="TTD2 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="TTD2 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: EeL84itsEVm. Description: Date of the tetanus dose 3 given"/>
+      </extension>
+      <linkId value="EeL84itsEVm"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:EeL84itsEVm"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="EeL84itsEVm"/>
+        <display value="TTD3 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="TTD3 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: t1bww8nlliW. Description: Tetanus Dose 3 given"/>
+      </extension>
+      <linkId value="t1bww8nlliW"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:t1bww8nlliW"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="t1bww8nlliW"/>
+        <display value="TTD3 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="TTD3 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: dxM5jWLEKXq. Description: Date of the tetanus dose 4 given"/>
+      </extension>
+      <linkId value="dxM5jWLEKXq"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:dxM5jWLEKXq"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="dxM5jWLEKXq"/>
+        <display value="TTD4 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="TTD4 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: PBpaWllxVXI. Description: Tetanus Dose 4 given"/>
+      </extension>
+      <linkId value="PBpaWllxVXI"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:PBpaWllxVXI"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="PBpaWllxVXI"/>
+        <display value="TTD4 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="TTD4 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: lRI8oJTn3jL. Description: Date of the tetanus dose 5 given"/>
+      </extension>
+      <linkId value="lRI8oJTn3jL"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:lRI8oJTn3jL"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="lRI8oJTn3jL"/>
+        <display value="TTD5 vaccine date"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="TTD5 vaccine date"/>
+      <type value="date"/>
+    </item>
+    <item>
+      <extension url="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-item-description">
+        <valueString value="DHIS2 UID: mStnGYOeEX3. Description: Tetanus Dose 5 given"/>
+      </extension>
+      <linkId value="mStnGYOeEX3"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:mStnGYOeEX3"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="mStnGYOeEX3"/>
+        <display value="TTD5 vaccine given"/>
+      </code>
+      <code>
+        <system value="http://snomed.info/sct"/>
+        <code value="33879002"/>
+        <display value="Administration of vaccine to produce active immunity"/>
+      </code>
+      <text value="TTD5 vaccine given"/>
+      <type value="boolean"/>
+    </item>
+    <item>
+      <linkId value="KqXbvzxxwQl"/>
+      <definition value="urn:dhis2:tracked-entity-attribute:KqXbvzxxwQl"/>
+      <code>
+        <system value="urn:dhis2:tracked-entity-attribute"/>
+        <code value="KqXbvzxxwQl"/>
+        <display value="HHM - Barangay"/>
+      </code>
+      <text value="HHM - Barangay"/>
+      <type value="string"/>
+    </item>
+  </item>
+</Questionnaire>

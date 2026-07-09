@@ -1,0 +1,53 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/severity-of-hunger-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "severity-of-hunger-cs"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem severity-of-hunger-cs</b></p><a name=\"severity-of-hunger-cs\"> </a><a name=\"hcseverity-of-hunger-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/severity-of-hunger-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">qxVhBphpc0b<a name=\"severity-of-hunger-cs-qxVhBphpc0b\"> </a></td><td>There was no food of any kind to eat</td><td>Original DHIS2 option code: There was no food of any kind to eat.</td></tr><tr><td style=\"white-space:nowrap\">gvOdH8MyYIp<a name=\"severity-of-hunger-cs-gvOdH8MyYIp\"> </a></td><td>Went to sleep hungry</td><td>Original DHIS2 option code: Went to sleep hungry.</td></tr><tr><td style=\"white-space:nowrap\">NuT0gtDGB6Z<a name=\"severity-of-hunger-cs-NuT0gtDGB6Z\"> </a></td><td>Went an entire day without eating</td><td>Original DHIS2 option code: Went an entire day without eating.</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/severity-of-hunger-cs"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/severity-of-hunger-cs>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "SeverityOfHungerCS"] ; # 
+  fhir:title [ fhir:v "Severity of hunger CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "DHIS2 option values for Severity of hunger. Option UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "3"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "qxVhBphpc0b" ] ;
+     fhir:display [ fhir:v "There was no food of any kind to eat" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: There was no food of any kind to eat." ]
+  ] [
+     fhir:code [ fhir:v "gvOdH8MyYIp" ] ;
+     fhir:display [ fhir:v "Went to sleep hungry" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Went to sleep hungry." ]
+  ] [
+     fhir:code [ fhir:v "NuT0gtDGB6Z" ] ;
+     fhir:display [ fhir:v "Went an entire day without eating" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Went an entire day without eating." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

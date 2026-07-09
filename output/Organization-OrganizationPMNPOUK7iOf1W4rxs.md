@@ -1,0 +1,66 @@
+# Organization - Bawang - PMNP FHIR Implementation Guide v0.1.0
+
+* [**Table of Contents**](toc.md)
+* [**Artifacts Summary**](artifacts.md)
+* **Organization - Bawang**
+
+## Example Organization: Organization - Bawang
+
+Profile: [DHIS2 Organization](StructureDefinition-dhis2-organization.md)
+
+**identifier**: Resource identifier/K7iOf1W4rxs, Organization identifier/0804808005
+
+**active**: true
+
+**type**: Barangay
+
+**name**: Bawang
+
+**partOf**: [Organization Laoang](Organization-OrganizationPMNPOUhXG942T9njf.md)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Organization",
+  "id" : "OrganizationPMNPOUK7iOf1W4rxs",
+  "meta" : {
+    "profile" : ["https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization"]
+  },
+  "identifier" : [{
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "RI"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit",
+    "value" : "K7iOf1W4rxs"
+  },
+  {
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "XX"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit-code",
+    "value" : "0804808005"
+  }],
+  "active" : true,
+  "type" : [{
+    "coding" : [{
+      "system" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level",
+      "code" : "barangay",
+      "display" : "Barangay"
+    }]
+  }],
+  "name" : "Bawang",
+  "partOf" : {
+    "reference" : "Organization/OrganizationPMNPOUhXG942T9njf"
+  }
+}
+
+```

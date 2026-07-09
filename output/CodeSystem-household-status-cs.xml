@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="household-status-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem household-status-cs</b></p><a name="household-status-cs"> </a><a name="hchousehold-status-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/household-status-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">UxaJ94Apy70<a name="household-status-cs-UxaJ94Apy70"> </a></td><td>Approved</td><td>Original DHIS2 option code: Approved.</td></tr><tr><td style="white-space:nowrap">Jrue9ddLaW6<a name="household-status-cs-Jrue9ddLaW6"> </a></td><td>Needs updates</td><td>Original DHIS2 option code: Needs_updates.</td></tr><tr><td style="white-space:nowrap">RtxZqsZKZbP<a name="household-status-cs-RtxZqsZKZbP"> </a></td><td>Ongoing</td><td>Original DHIS2 option code: Ongoing.</td></tr><tr><td style="white-space:nowrap">ACcBTHt47Qa<a name="household-status-cs-ACcBTHt47Qa"> </a></td><td>Pending</td><td>Original DHIS2 option code: Pending.</td></tr><tr><td style="white-space:nowrap">NcW4EgFW5gN<a name="household-status-cs-NcW4EgFW5gN"> </a></td><td>Refused</td><td>Original DHIS2 option code: Refused.</td></tr><tr><td style="white-space:nowrap">CHNWaIN5337<a name="household-status-cs-CHNWaIN5337"> </a></td><td>Submitted</td><td>Original DHIS2 option code: Submitted.</td></tr><tr><td style="white-space:nowrap">nw61g3zEwef<a name="household-status-cs-nw61g3zEwef"> </a></td><td>For Masterlist Update</td><td>Original DHIS2 option code: Synced.</td></tr><tr><td style="white-space:nowrap">d6wAmcHcrR2<a name="household-status-cs-d6wAmcHcrR2"> </a></td><td>Non-Eligible</td><td>Original DHIS2 option code: Non-Eligible.</td></tr><tr><td style="white-space:nowrap">HgyDSGcVwLO<a name="household-status-cs-HgyDSGcVwLO"> </a></td><td>Duplicate</td><td>Original DHIS2 option code: Duplicate.</td></tr><tr><td style="white-space:nowrap">lQ4rqVmnchN<a name="household-status-cs-lQ4rqVmnchN"> </a></td><td>Migrated</td><td>Original DHIS2 option code: Migrated.</td></tr><tr><td style="white-space:nowrap">ejLWFlCYp7D<a name="household-status-cs-ejLWFlCYp7D"> </a></td><td>Other</td><td>Original DHIS2 option code: Other.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/household-status-cs"/>
+  <version value="0.1.0"/>
+  <name value="HouseholdStatusCS"/>
+  <title value="Household Status CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Household Status. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="11"/>
+  <concept>
+    <code value="UxaJ94Apy70"/>
+    <display value="Approved"/>
+    <definition value="Original DHIS2 option code: Approved."/>
+  </concept>
+  <concept>
+    <code value="Jrue9ddLaW6"/>
+    <display value="Needs updates"/>
+    <definition value="Original DHIS2 option code: Needs_updates."/>
+  </concept>
+  <concept>
+    <code value="RtxZqsZKZbP"/>
+    <display value="Ongoing"/>
+    <definition value="Original DHIS2 option code: Ongoing."/>
+  </concept>
+  <concept>
+    <code value="ACcBTHt47Qa"/>
+    <display value="Pending"/>
+    <definition value="Original DHIS2 option code: Pending."/>
+  </concept>
+  <concept>
+    <code value="NcW4EgFW5gN"/>
+    <display value="Refused"/>
+    <definition value="Original DHIS2 option code: Refused."/>
+  </concept>
+  <concept>
+    <code value="CHNWaIN5337"/>
+    <display value="Submitted"/>
+    <definition value="Original DHIS2 option code: Submitted."/>
+  </concept>
+  <concept>
+    <code value="nw61g3zEwef"/>
+    <display value="For Masterlist Update"/>
+    <definition value="Original DHIS2 option code: Synced."/>
+  </concept>
+  <concept>
+    <code value="d6wAmcHcrR2"/>
+    <display value="Non-Eligible"/>
+    <definition value="Original DHIS2 option code: Non-Eligible."/>
+  </concept>
+  <concept>
+    <code value="HgyDSGcVwLO"/>
+    <display value="Duplicate"/>
+    <definition value="Original DHIS2 option code: Duplicate."/>
+  </concept>
+  <concept>
+    <code value="lQ4rqVmnchN"/>
+    <display value="Migrated"/>
+    <definition value="Original DHIS2 option code: Migrated."/>
+  </concept>
+  <concept>
+    <code value="ejLWFlCYp7D"/>
+    <display value="Other"/>
+    <definition value="Original DHIS2 option code: Other."/>
+  </concept>
+</CodeSystem>

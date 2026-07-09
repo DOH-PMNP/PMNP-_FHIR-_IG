@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="dhis2-org-unit-level"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem dhis2-org-unit-level</b></p><a name="dhis2-org-unit-level"> </a><a name="hcdhis2-org-unit-level"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">national<a name="dhis2-org-unit-level-national"> </a></td><td>National</td></tr><tr><td style="white-space:nowrap">region<a name="dhis2-org-unit-level-region"> </a></td><td>Region</td></tr><tr><td style="white-space:nowrap">province<a name="dhis2-org-unit-level-province"> </a></td><td>Province</td></tr><tr><td style="white-space:nowrap">municipality<a name="dhis2-org-unit-level-municipality"> </a></td><td>Municipality/City</td></tr><tr><td style="white-space:nowrap">barangay<a name="dhis2-org-unit-level-barangay"> </a></td><td>Barangay</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level"/>
+  <version value="0.1.0"/>
+  <name value="DHIS2OrgUnitLevelCS"/>
+  <title value="DHIS2 Organisation Unit Level"/>
+  <status value="draft"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="PMNP DHIS2 organisation unit hierarchy levels."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="5"/>
+  <concept>
+    <code value="national"/>
+    <display value="National"/>
+  </concept>
+  <concept>
+    <code value="region"/>
+    <display value="Region"/>
+  </concept>
+  <concept>
+    <code value="province"/>
+    <display value="Province"/>
+  </concept>
+  <concept>
+    <code value="municipality"/>
+    <display value="Municipality/City"/>
+  </concept>
+  <concept>
+    <code value="barangay"/>
+    <display value="Barangay"/>
+  </concept>
+</CodeSystem>

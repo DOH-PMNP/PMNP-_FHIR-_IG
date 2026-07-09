@@ -1,0 +1,47 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "height-for-age-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem height-for-age-cs</b></p><a name=\"height-for-age-cs\"> </a><a name=\"hcheight-for-age-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/height-for-age-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">JwhmOjwELA8<a name=\"height-for-age-cs-JwhmOjwELA8\"> </a></td><td>Normal</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style=\"white-space:nowrap\">cG0KHR27WW2<a name=\"height-for-age-cs-cG0KHR27WW2\"> </a></td><td>Moderately Stunted</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style=\"white-space:nowrap\">RvRQdAryAYJ<a name=\"height-for-age-cs-RvRQdAryAYJ\"> </a></td><td>Severely Stunted</td><td>Original DHIS2 option code: 3.</td></tr><tr><td style=\"white-space:nowrap\">S6Ubt4n022l<a name=\"height-for-age-cs-S6Ubt4n022l\"> </a></td><td>Tall</td><td>Original DHIS2 option code: 4.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/height-for-age-cs",
+  "version" : "0.1.0",
+  "name" : "HeightForAgeCS",
+  "title" : "Height for age CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Height for age. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "JwhmOjwELA8",
+    "display" : "Normal",
+    "definition" : "Original DHIS2 option code: 1."
+  },
+  {
+    "code" : "cG0KHR27WW2",
+    "display" : "Moderately Stunted",
+    "definition" : "Original DHIS2 option code: 2."
+  },
+  {
+    "code" : "RvRQdAryAYJ",
+    "display" : "Severely Stunted",
+    "definition" : "Original DHIS2 option code: 3."
+  },
+  {
+    "code" : "S6Ubt4n022l",
+    "display" : "Tall",
+    "definition" : "Original DHIS2 option code: 4."
+  }]
+}

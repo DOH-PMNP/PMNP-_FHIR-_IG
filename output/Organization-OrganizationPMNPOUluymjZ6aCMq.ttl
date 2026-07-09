@@ -1,0 +1,71 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/Organization/OrganizationPMNPOUluymjZ6aCMq> a fhir:Organization ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "OrganizationPMNPOUluymjZ6aCMq"] ; # 
+  fhir:meta [
+     fhir:profile ( [
+       fhir:v "https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization"^^xsd:anyURI ;
+       fhir:l <https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization>
+     ] )
+  ] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Organization OrganizationPMNPOUluymjZ6aCMq</b></p><a name=\"OrganizationPMNPOUluymjZ6aCMq\"> </a><a name=\"hcOrganizationPMNPOUluymjZ6aCMq\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dhis2-organization.html\">DHIS2 Organization</a></p></div><p><b>identifier</b>: Resource identifier/luymjZ6aCMq, Organization identifier/0803743015</p><p><b>active</b>: true</p><p><b>type</b>: <span title=\"Codes:{https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level barangay}\">Barangay</span></p><p><b>name</b>: Malaguinabot</p><p><b>partOf</b>: <a href=\"Organization-OrganizationPMNPOUUUEteoJ6Wr0.html\">Organization San Miguel</a></p></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:identifier ( [
+     fhir:type [
+       fhir:coding ( [
+         fhir:system [
+           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
+           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
+         ] ;
+         fhir:code [ fhir:v "RI" ]
+       ] )
+     ] ;
+     fhir:system [
+       fhir:v "urn:dhis2:organisation-unit"^^xsd:anyURI ;
+       fhir:l <urn:dhis2:organisation-unit>
+     ] ;
+     fhir:value [ fhir:v "luymjZ6aCMq" ]
+  ] [
+     fhir:type [
+       fhir:coding ( [
+         fhir:system [
+           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
+           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
+         ] ;
+         fhir:code [ fhir:v "XX" ]
+       ] )
+     ] ;
+     fhir:system [
+       fhir:v "urn:dhis2:organisation-unit-code"^^xsd:anyURI ;
+       fhir:l <urn:dhis2:organisation-unit-code>
+     ] ;
+     fhir:value [ fhir:v "0803743015" ]
+  ] ) ; # 
+  fhir:active [ fhir:v true] ; # 
+  fhir:type ( [
+     fhir:coding ( [
+       fhir:system [
+         fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level"^^xsd:anyURI ;
+         fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level>
+       ] ;
+       fhir:code [ fhir:v "barangay" ] ;
+       fhir:display [ fhir:v "Barangay" ]
+     ] )
+  ] ) ; # 
+  fhir:name [ fhir:v "Malaguinabot"] ; # 
+  fhir:partOf [
+     fhir:l <https://pmnpis.org.ph/fhir/survey/Organization/OrganizationPMNPOUUUEteoJ6Wr0> ;
+     fhir:reference [ fhir:v "Organization/OrganizationPMNPOUUUEteoJ6Wr0" ]
+  ] . # 
+
+# -------------------------------------------------------------------------------------
+

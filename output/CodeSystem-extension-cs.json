@@ -1,0 +1,62 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "extension-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem extension-cs</b></p><a name=\"extension-cs\"> </a><a name=\"hcextension-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/extension-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">yuSAJclvHTb<a name=\"extension-cs-yuSAJclvHTb\"> </a></td><td>I</td><td>Original DHIS2 option code: I.</td></tr><tr><td style=\"white-space:nowrap\">boNwpkXTO80<a name=\"extension-cs-boNwpkXTO80\"> </a></td><td>II</td><td>Original DHIS2 option code: II.</td></tr><tr><td style=\"white-space:nowrap\">iblXAnffHwH<a name=\"extension-cs-iblXAnffHwH\"> </a></td><td>III</td><td>Original DHIS2 option code: III.</td></tr><tr><td style=\"white-space:nowrap\">y0iYNjExeKy<a name=\"extension-cs-y0iYNjExeKy\"> </a></td><td>IV</td><td>Original DHIS2 option code: IV.</td></tr><tr><td style=\"white-space:nowrap\">NmtIf3BE4NQ<a name=\"extension-cs-NmtIf3BE4NQ\"> </a></td><td>V</td><td>Original DHIS2 option code: V.</td></tr><tr><td style=\"white-space:nowrap\">da23u0AfGNX<a name=\"extension-cs-da23u0AfGNX\"> </a></td><td>Jr</td><td>Original DHIS2 option code: Jr.</td></tr><tr><td style=\"white-space:nowrap\">j95bDzGv74w<a name=\"extension-cs-j95bDzGv74w\"> </a></td><td>Sr</td><td>Original DHIS2 option code: Sr.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/extension-cs",
+  "version" : "0.1.0",
+  "name" : "ExtensionCS",
+  "title" : "Extension CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Extension. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 7,
+  "concept" : [{
+    "code" : "yuSAJclvHTb",
+    "display" : "I",
+    "definition" : "Original DHIS2 option code: I."
+  },
+  {
+    "code" : "boNwpkXTO80",
+    "display" : "II",
+    "definition" : "Original DHIS2 option code: II."
+  },
+  {
+    "code" : "iblXAnffHwH",
+    "display" : "III",
+    "definition" : "Original DHIS2 option code: III."
+  },
+  {
+    "code" : "y0iYNjExeKy",
+    "display" : "IV",
+    "definition" : "Original DHIS2 option code: IV."
+  },
+  {
+    "code" : "NmtIf3BE4NQ",
+    "display" : "V",
+    "definition" : "Original DHIS2 option code: V."
+  },
+  {
+    "code" : "da23u0AfGNX",
+    "display" : "Jr",
+    "definition" : "Original DHIS2 option code: Jr."
+  },
+  {
+    "code" : "j95bDzGv74w",
+    "display" : "Sr",
+    "definition" : "Original DHIS2 option code: Sr."
+  }]
+}

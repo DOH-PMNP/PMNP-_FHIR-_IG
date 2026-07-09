@@ -1,0 +1,66 @@
+# Organization - Balucanad - PMNP FHIR Implementation Guide v0.1.0
+
+* [**Table of Contents**](toc.md)
+* [**Artifacts Summary**](artifacts.md)
+* **Organization - Balucanad**
+
+## Example Organization: Organization - Balucanad
+
+Profile: [DHIS2 Organization](StructureDefinition-dhis2-organization.md)
+
+**identifier**: Resource identifier/Tcat7d820lJ, Organization identifier/0803714001
+
+**active**: true
+
+**type**: Barangay
+
+**name**: Balucanad
+
+**partOf**: [Organization Capoocan](Organization-OrganizationPMNPOUYZM0OH3XPfR.md)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Organization",
+  "id" : "OrganizationPMNPOUTcat7d820lJ",
+  "meta" : {
+    "profile" : ["https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization"]
+  },
+  "identifier" : [{
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "RI"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit",
+    "value" : "Tcat7d820lJ"
+  },
+  {
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "XX"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit-code",
+    "value" : "0803714001"
+  }],
+  "active" : true,
+  "type" : [{
+    "coding" : [{
+      "system" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level",
+      "code" : "barangay",
+      "display" : "Barangay"
+    }]
+  }],
+  "name" : "Balucanad",
+  "partOf" : {
+    "reference" : "Organization/OrganizationPMNPOUYZM0OH3XPfR"
+  }
+}
+
+```

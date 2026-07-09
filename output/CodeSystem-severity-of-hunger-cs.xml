@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="severity-of-hunger-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem severity-of-hunger-cs</b></p><a name="severity-of-hunger-cs"> </a><a name="hcseverity-of-hunger-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/severity-of-hunger-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">qxVhBphpc0b<a name="severity-of-hunger-cs-qxVhBphpc0b"> </a></td><td>There was no food of any kind to eat</td><td>Original DHIS2 option code: There was no food of any kind to eat.</td></tr><tr><td style="white-space:nowrap">gvOdH8MyYIp<a name="severity-of-hunger-cs-gvOdH8MyYIp"> </a></td><td>Went to sleep hungry</td><td>Original DHIS2 option code: Went to sleep hungry.</td></tr><tr><td style="white-space:nowrap">NuT0gtDGB6Z<a name="severity-of-hunger-cs-NuT0gtDGB6Z"> </a></td><td>Went an entire day without eating</td><td>Original DHIS2 option code: Went an entire day without eating.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/severity-of-hunger-cs"/>
+  <version value="0.1.0"/>
+  <name value="SeverityOfHungerCS"/>
+  <title value="Severity of hunger CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Severity of hunger. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="3"/>
+  <concept>
+    <code value="qxVhBphpc0b"/>
+    <display value="There was no food of any kind to eat"/>
+    <definition value="Original DHIS2 option code: There was no food of any kind to eat."/>
+  </concept>
+  <concept>
+    <code value="gvOdH8MyYIp"/>
+    <display value="Went to sleep hungry"/>
+    <definition value="Original DHIS2 option code: Went to sleep hungry."/>
+  </concept>
+  <concept>
+    <code value="NuT0gtDGB6Z"/>
+    <display value="Went an entire day without eating"/>
+    <definition value="Original DHIS2 option code: Went an entire day without eating."/>
+  </concept>
+</CodeSystem>

@@ -1,0 +1,53 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/muac-findings-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "muac-findings-cs"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem muac-findings-cs</b></p><a name=\"muac-findings-cs\"> </a><a name=\"hcmuac-findings-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/muac-findings-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">Te6RDtjdHXr<a name=\"muac-findings-cs-Te6RDtjdHXr\"> </a></td><td>Normal</td><td>Original DHIS2 option code: Normal.</td></tr><tr><td style=\"white-space:nowrap\">n3RHnVeHzWC<a name=\"muac-findings-cs-n3RHnVeHzWC\"> </a></td><td>Severe Acute Malnutrition (SAM)</td><td>Original DHIS2 option code: Severe Acute Malnutrition (SAM).</td></tr><tr><td style=\"white-space:nowrap\">Yzavx934PEJ<a name=\"muac-findings-cs-Yzavx934PEJ\"> </a></td><td>Moderate Acute Malnutrition (MAM)</td><td>Original DHIS2 option code: Moderate Acute Malnutrition (MAM).</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/muac-findings-cs"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/muac-findings-cs>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "MUACFindingsCS"] ; # 
+  fhir:title [ fhir:v "MUAC findings CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "DHIS2 option values for MUAC findings. Option UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "3"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "Te6RDtjdHXr" ] ;
+     fhir:display [ fhir:v "Normal" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Normal." ]
+  ] [
+     fhir:code [ fhir:v "n3RHnVeHzWC" ] ;
+     fhir:display [ fhir:v "Severe Acute Malnutrition (SAM)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Severe Acute Malnutrition (SAM)." ]
+  ] [
+     fhir:code [ fhir:v "Yzavx934PEJ" ] ;
+     fhir:display [ fhir:v "Moderate Acute Malnutrition (MAM)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Moderate Acute Malnutrition (MAM)." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

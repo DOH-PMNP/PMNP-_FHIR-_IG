@@ -1,0 +1,14 @@
+# macOS archive artifacts
+__MACOSX/
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Local tooling
+.qodo/
+.cursor/
+
+# Generated IG artifacts
+output/full-ig.zip

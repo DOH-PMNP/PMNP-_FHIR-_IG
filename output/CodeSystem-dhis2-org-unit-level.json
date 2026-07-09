@@ -1,0 +1,46 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "dhis2-org-unit-level",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem dhis2-org-unit-level</b></p><a name=\"dhis2-org-unit-level\"> </a><a name=\"hcdhis2-org-unit-level\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">national<a name=\"dhis2-org-unit-level-national\"> </a></td><td>National</td></tr><tr><td style=\"white-space:nowrap\">region<a name=\"dhis2-org-unit-level-region\"> </a></td><td>Region</td></tr><tr><td style=\"white-space:nowrap\">province<a name=\"dhis2-org-unit-level-province\"> </a></td><td>Province</td></tr><tr><td style=\"white-space:nowrap\">municipality<a name=\"dhis2-org-unit-level-municipality\"> </a></td><td>Municipality/City</td></tr><tr><td style=\"white-space:nowrap\">barangay<a name=\"dhis2-org-unit-level-barangay\"> </a></td><td>Barangay</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level",
+  "version" : "0.1.0",
+  "name" : "DHIS2OrgUnitLevelCS",
+  "title" : "DHIS2 Organisation Unit Level",
+  "status" : "draft",
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "PMNP DHIS2 organisation unit hierarchy levels.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 5,
+  "concept" : [{
+    "code" : "national",
+    "display" : "National"
+  },
+  {
+    "code" : "region",
+    "display" : "Region"
+  },
+  {
+    "code" : "province",
+    "display" : "Province"
+  },
+  {
+    "code" : "municipality",
+    "display" : "Municipality/City"
+  },
+  {
+    "code" : "barangay",
+    "display" : "Barangay"
+  }]
+}

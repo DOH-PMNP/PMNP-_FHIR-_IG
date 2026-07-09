@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="access-to-a-sanitary-toilet-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem access-to-a-sanitary-toilet-cs</b></p><a name="access-to-a-sanitary-toilet-cs"> </a><a name="hcaccess-to-a-sanitary-toilet-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/access-to-a-sanitary-toilet-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">lvuAwVCfmbL<a name="access-to-a-sanitary-toilet-cs-lvuAwVCfmbL"> </a></td><td>Yes, household level</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style="white-space:nowrap">Ye8FUECutDI<a name="access-to-a-sanitary-toilet-cs-Ye8FUECutDI"> </a></td><td>Yes, communal level</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style="white-space:nowrap">eYybMtWVMJ8<a name="access-to-a-sanitary-toilet-cs-eYybMtWVMJ8"> </a></td><td>No</td><td>Original DHIS2 option code: 3.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/access-to-a-sanitary-toilet-cs"/>
+  <version value="0.1.0"/>
+  <name value="AccessToASanitaryToiletCS"/>
+  <title value="Access to a sanitary toilet CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Access to a sanitary toilet. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="3"/>
+  <concept>
+    <code value="lvuAwVCfmbL"/>
+    <display value="Yes, household level"/>
+    <definition value="Original DHIS2 option code: 1."/>
+  </concept>
+  <concept>
+    <code value="Ye8FUECutDI"/>
+    <display value="Yes, communal level"/>
+    <definition value="Original DHIS2 option code: 2."/>
+  </concept>
+  <concept>
+    <code value="eYybMtWVMJ8"/>
+    <display value="No"/>
+    <definition value="Original DHIS2 option code: 3."/>
+  </concept>
+</CodeSystem>

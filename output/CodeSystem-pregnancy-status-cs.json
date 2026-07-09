@@ -1,0 +1,42 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "pregnancy-status-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem pregnancy-status-cs</b></p><a name=\"pregnancy-status-cs\"> </a><a name=\"hcpregnancy-status-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/pregnancy-status-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">koC348UXM0a<a name=\"pregnancy-status-cs-koC348UXM0a\"> </a></td><td>Yes</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style=\"white-space:nowrap\">KOm3nq8aYw7<a name=\"pregnancy-status-cs-KOm3nq8aYw7\"> </a></td><td>No</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style=\"white-space:nowrap\">zOhrlt0F60n<a name=\"pregnancy-status-cs-zOhrlt0F60n\"> </a></td><td>I don't know</td><td>Original DHIS2 option code: 3.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/pregnancy-status-cs",
+  "version" : "0.1.0",
+  "name" : "PregnancyStatusCS",
+  "title" : "Pregnancy status CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Pregnancy status. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 3,
+  "concept" : [{
+    "code" : "koC348UXM0a",
+    "display" : "Yes",
+    "definition" : "Original DHIS2 option code: 1."
+  },
+  {
+    "code" : "KOm3nq8aYw7",
+    "display" : "No",
+    "definition" : "Original DHIS2 option code: 2."
+  },
+  {
+    "code" : "zOhrlt0F60n",
+    "display" : "I don't know",
+    "definition" : "Original DHIS2 option code: 3."
+  }]
+}

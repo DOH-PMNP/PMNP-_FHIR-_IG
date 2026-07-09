@@ -1,0 +1,815 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/pmnp-quarterly-data-elements> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "pmnp-quarterly-data-elements"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem pmnp-quarterly-data-elements</b></p><a name=\"pmnp-quarterly-data-elements\"> </a><a name=\"hcpmnp-quarterly-data-elements\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/pmnp-quarterly-data-elements</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">XPFIIqyc2wW<a name=\"pmnp-quarterly-data-elements-XPFIIqyc2wW\"> </a></td><td>Number of IP Women of Reproductive Age</td></tr><tr><td style=\"white-space:nowrap\">lcQr67VVab4<a name=\"pmnp-quarterly-data-elements-lcQr67VVab4\"> </a></td><td>Number of Children (6-23.9 mos) who received adequate diet diversity</td></tr><tr><td style=\"white-space:nowrap\">MFu5tIr0L0M<a name=\"pmnp-quarterly-data-elements-MFu5tIr0L0M\"> </a></td><td>Number of Children who were exclusively breastfed in the last 24 hours</td></tr><tr><td style=\"white-space:nowrap\">jp5NPU7EFry<a name=\"pmnp-quarterly-data-elements-jp5NPU7EFry\"> </a></td><td>Households status of interview - Approved</td></tr><tr><td style=\"white-space:nowrap\">ekmNBaTYem0<a name=\"pmnp-quarterly-data-elements-ekmNBaTYem0\"> </a></td><td>Number of Children with wasting status as 'Severely Wasted'</td></tr><tr><td style=\"white-space:nowrap\">Hvl6iMnJwRO<a name=\"pmnp-quarterly-data-elements-Hvl6iMnJwRO\"> </a></td><td>Number of IP Pregnant Women</td></tr><tr><td style=\"white-space:nowrap\">SrAE88Nq2BX<a name=\"pmnp-quarterly-data-elements-SrAE88Nq2BX\"> </a></td><td>CH- received adequate diet diversity</td></tr><tr><td style=\"white-space:nowrap\">nkHVSQNwWIF<a name=\"pmnp-quarterly-data-elements-nkHVSQNwWIF\"> </a></td><td>HH with less than 3 average meals per day</td></tr><tr><td style=\"white-space:nowrap\">Su8VZeDUHXs<a name=\"pmnp-quarterly-data-elements-Su8VZeDUHXs\"> </a></td><td>WFA Status of Children - Overweight / Obese</td></tr><tr><td style=\"white-space:nowrap\">aRUv7PCaRLO<a name=\"pmnp-quarterly-data-elements-aRUv7PCaRLO\"> </a></td><td>WFH/L Status of Children - Overweight / Obese</td></tr><tr><td style=\"white-space:nowrap\">BFii1qyEsz2<a name=\"pmnp-quarterly-data-elements-BFii1qyEsz2\"> </a></td><td>Number of Eligible Children less than 6 months old</td></tr><tr><td style=\"white-space:nowrap\">rk4jfp6tTmv<a name=\"pmnp-quarterly-data-elements-rk4jfp6tTmv\"> </a></td><td>Number of household with accessibility distance of 30 minutes to 1 hour</td></tr><tr><td style=\"white-space:nowrap\">YrFpa06H3b1<a name=\"pmnp-quarterly-data-elements-YrFpa06H3b1\"> </a></td><td>Number of Children who were not exclusively breastfed</td></tr><tr><td style=\"white-space:nowrap\">LCFxpB8LfaJ<a name=\"pmnp-quarterly-data-elements-LCFxpB8LfaJ\"> </a></td><td>Number of Children with health checks within 1 month of birth</td></tr><tr><td style=\"white-space:nowrap\">OSnfu7oXkPx<a name=\"pmnp-quarterly-data-elements-OSnfu7oXkPx\"> </a></td><td>Number of household with Stunted/Severely Stunted</td></tr><tr><td style=\"white-space:nowrap\">ssBTgsfHVUE<a name=\"pmnp-quarterly-data-elements-ssBTgsfHVUE\"> </a></td><td>Number of 4Ps Members</td></tr><tr><td style=\"white-space:nowrap\">cAiBneAK55e<a name=\"pmnp-quarterly-data-elements-cAiBneAK55e\"> </a></td><td>Number of Children with MUAC status as 'Normal'</td></tr><tr><td style=\"white-space:nowrap\">b24CmQobl56<a name=\"pmnp-quarterly-data-elements-b24CmQobl56\"> </a></td><td>WFA Status of Children - Underweight</td></tr><tr><td style=\"white-space:nowrap\">LokZj6icWSm<a name=\"pmnp-quarterly-data-elements-LokZj6icWSm\"> </a></td><td>Number of Children who were not given Micronutrient Powder</td></tr><tr><td style=\"white-space:nowrap\">i8lBqJk4cA1<a name=\"pmnp-quarterly-data-elements-i8lBqJk4cA1\"> </a></td><td>Government Assistance/Programs - Others</td></tr><tr><td style=\"white-space:nowrap\">vfU3xvKM5oI<a name=\"pmnp-quarterly-data-elements-vfU3xvKM5oI\"> </a></td><td>HH with eligible IP child</td></tr><tr><td style=\"white-space:nowrap\">ORPnUjEgFXU<a name=\"pmnp-quarterly-data-elements-ORPnUjEgFXU\"> </a></td><td>Number of women who did not take medicine for intestinal worms while pregnant with the child- Maternal Care</td></tr><tr><td style=\"white-space:nowrap\">QTpMnFoGirv<a name=\"pmnp-quarterly-data-elements-QTpMnFoGirv\"> </a></td><td>Number of Children who consumed grains</td></tr><tr><td style=\"white-space:nowrap\">zf4ADyiUS6B<a name=\"pmnp-quarterly-data-elements-zf4ADyiUS6B\"> </a></td><td>Source of Primary Drinking Water - Bottled Water</td></tr><tr><td style=\"white-space:nowrap\">zFuq4Sev0bU<a name=\"pmnp-quarterly-data-elements-zFuq4Sev0bU\"> </a></td><td>Number of household with food hunger experience in last 3 months</td></tr><tr><td style=\"white-space:nowrap\">su6JoMReZZc<a name=\"pmnp-quarterly-data-elements-su6JoMReZZc\"> </a></td><td>Number of household with underweight/severely Underweight</td></tr><tr><td style=\"white-space:nowrap\">v0RcKipXXS2<a name=\"pmnp-quarterly-data-elements-v0RcKipXXS2\"> </a></td><td>Eligible children 0-5 mos</td></tr><tr><td style=\"white-space:nowrap\">oVVvN7h8Zki<a name=\"pmnp-quarterly-data-elements-oVVvN7h8Zki\"> </a></td><td>Government Assistance/Programs - Sustainable livelihood program (SLP)</td></tr><tr><td style=\"white-space:nowrap\">OHkjoaRIQhj<a name=\"pmnp-quarterly-data-elements-OHkjoaRIQhj\"> </a></td><td>Number of pregnant who visited health facility for prenatal check-up - PW</td></tr><tr><td style=\"white-space:nowrap\">j5815z5bnFI<a name=\"pmnp-quarterly-data-elements-j5815z5bnFI\"> </a></td><td>Eligible WRA</td></tr><tr><td style=\"white-space:nowrap\">aY5Jpue1fc5<a name=\"pmnp-quarterly-data-elements-aY5Jpue1fc5\"> </a></td><td>Number of women who visited health facility for antenatal check-up</td></tr><tr><td style=\"white-space:nowrap\">LuPM6N9Ecyq<a name=\"pmnp-quarterly-data-elements-LuPM6N9Ecyq\"> </a></td><td>Household has no access to a handwashing water source</td></tr><tr><td style=\"white-space:nowrap\">siiaQMrMlDA<a name=\"pmnp-quarterly-data-elements-siiaQMrMlDA\"> </a></td><td>Source of Primary Drinking Water - No Source</td></tr><tr><td style=\"white-space:nowrap\">reqQifpvmQT<a name=\"pmnp-quarterly-data-elements-reqQifpvmQT\"> </a></td><td>Number of women who did not take Iron-Folic or MMS - Maternal Care</td></tr><tr><td style=\"white-space:nowrap\">Tpq4v4qroKY<a name=\"pmnp-quarterly-data-elements-Tpq4v4qroKY\"> </a></td><td>Government Assistance/Programs - Malasakit</td></tr><tr><td style=\"white-space:nowrap\">NXJ4kaVMvZc<a name=\"pmnp-quarterly-data-elements-NXJ4kaVMvZc\"> </a></td><td>Number of Eligible Children 6-11 months old</td></tr><tr><td style=\"white-space:nowrap\">IYHrnl2fwsy<a name=\"pmnp-quarterly-data-elements-IYHrnl2fwsy\"> </a></td><td>Number of household with 180 allocated supplements finished (MC)</td></tr><tr><td style=\"white-space:nowrap\">J5TvXsvU317<a name=\"pmnp-quarterly-data-elements-J5TvXsvU317\"> </a></td><td>Child given micronutrient powder</td></tr><tr><td style=\"white-space:nowrap\">BCAIW8jea9b<a name=\"pmnp-quarterly-data-elements-BCAIW8jea9b\"> </a></td><td>H/LFA Status of Children - Tall</td></tr><tr><td style=\"white-space:nowrap\">EQB2QHKKtVC<a name=\"pmnp-quarterly-data-elements-EQB2QHKKtVC\"> </a></td><td>Households status of interview - Submitted</td></tr><tr><td style=\"white-space:nowrap\">YNze0sgRblK<a name=\"pmnp-quarterly-data-elements-YNze0sgRblK\"> </a></td><td>Eligible HH including WRA only HH</td></tr><tr><td style=\"white-space:nowrap\">SdHwEITetd9<a name=\"pmnp-quarterly-data-elements-SdHwEITetd9\"> </a></td><td>Number of women who took iron tablets with folic acid in the last 3 months - WRA</td></tr><tr><td style=\"white-space:nowrap\">H50RcQ6yMLl<a name=\"pmnp-quarterly-data-elements-H50RcQ6yMLl\"> </a></td><td>Number of household with accessibility distance of more than 1 hour</td></tr><tr><td style=\"white-space:nowrap\">zGFJ5LH0MSD<a name=\"pmnp-quarterly-data-elements-zGFJ5LH0MSD\"> </a></td><td>Number of household where supplements taken within 1 month of delivery</td></tr><tr><td style=\"white-space:nowrap\">PNN9YsN5CNy<a name=\"pmnp-quarterly-data-elements-PNN9YsN5CNy\"> </a></td><td>Households status of interview - Pending</td></tr><tr><td style=\"white-space:nowrap\">yHKKaMWThHy<a name=\"pmnp-quarterly-data-elements-yHKKaMWThHy\"> </a></td><td>Number of Eligible Children 0-59 months old</td></tr><tr><td style=\"white-space:nowrap\">GtbvGQhu5vJ<a name=\"pmnp-quarterly-data-elements-GtbvGQhu5vJ\"> </a></td><td>Number of IP 4Ps Members</td></tr><tr><td style=\"white-space:nowrap\">xxbWjJMvlKq<a name=\"pmnp-quarterly-data-elements-xxbWjJMvlKq\"> </a></td><td>PW - Tetanus Toxoid (Td) Vaccination</td></tr><tr><td style=\"white-space:nowrap\">EherIrpD2SG<a name=\"pmnp-quarterly-data-elements-EherIrpD2SG\"> </a></td><td>Number of Eligible Household</td></tr><tr><td style=\"white-space:nowrap\">zW7vMCtUIqf<a name=\"pmnp-quarterly-data-elements-zW7vMCtUIqf\"> </a></td><td>Eligible for deworming</td></tr><tr><td style=\"white-space:nowrap\">nz4Ehd9G0jt<a name=\"pmnp-quarterly-data-elements-nz4Ehd9G0jt\"> </a></td><td>Number of Children (0-6 mos) who received adequate diet</td></tr><tr><td style=\"white-space:nowrap\">LCLioecp63B<a name=\"pmnp-quarterly-data-elements-LCLioecp63B\"> </a></td><td>Number of IP Children (0-6 mos) who received adequate diet</td></tr><tr><td style=\"white-space:nowrap\">UJDbcnwZuZK<a name=\"pmnp-quarterly-data-elements-UJDbcnwZuZK\"> </a></td><td>Number of Children who didn't get the age-appropriate vaccine based on their age</td></tr><tr><td style=\"white-space:nowrap\">ZfmDHEb9uQe<a name=\"pmnp-quarterly-data-elements-ZfmDHEb9uQe\"> </a></td><td>Government Assistance/Programs - AKAP</td></tr><tr><td style=\"white-space:nowrap\">jizR0WIz5qI<a name=\"pmnp-quarterly-data-elements-jizR0WIz5qI\"> </a></td><td>Number of Children who were not given Vitamin A supplementation</td></tr><tr><td style=\"white-space:nowrap\">MsjseP4SmXp<a name=\"pmnp-quarterly-data-elements-MsjseP4SmXp\"> </a></td><td>PHIC HH</td></tr><tr><td style=\"white-space:nowrap\">Qtl8XjtsIr4<a name=\"pmnp-quarterly-data-elements-Qtl8XjtsIr4\"> </a></td><td>Number of women who did not take Vitamin A capsule within one month</td></tr><tr><td style=\"white-space:nowrap\">z2wAgTXuMHo<a name=\"pmnp-quarterly-data-elements-z2wAgTXuMHo\"> </a></td><td>Convergent to maternal services</td></tr><tr><td style=\"white-space:nowrap\">PYxyvMuv25c<a name=\"pmnp-quarterly-data-elements-PYxyvMuv25c\"> </a></td><td>Number of Children with Stunting status as 'Severely Stunded'</td></tr><tr><td style=\"white-space:nowrap\">ULlcKXcoJEI<a name=\"pmnp-quarterly-data-elements-ULlcKXcoJEI\"> </a></td><td>Number of women who took medicine for intestinal worms</td></tr><tr><td style=\"white-space:nowrap\">mcg3r5P8WqN<a name=\"pmnp-quarterly-data-elements-mcg3r5P8WqN\"> </a></td><td>Convergent households</td></tr><tr><td style=\"white-space:nowrap\">ydbfAKfcNxr<a name=\"pmnp-quarterly-data-elements-ydbfAKfcNxr\"> </a></td><td>IP Parents / Caregivers for &lt;5 y/o</td></tr><tr><td style=\"white-space:nowrap\">VrCKYKoPK7H<a name=\"pmnp-quarterly-data-elements-VrCKYKoPK7H\"> </a></td><td>Households eating nutritious and balanced food - 0 times</td></tr><tr><td style=\"white-space:nowrap\">dg2UpjNAHl8<a name=\"pmnp-quarterly-data-elements-dg2UpjNAHl8\"> </a></td><td>Number of women who did not take iron tablets with folic acid in the last 3 months - WRA</td></tr><tr><td style=\"white-space:nowrap\">Iwbysylb8WL<a name=\"pmnp-quarterly-data-elements-Iwbysylb8WL\"> </a></td><td>H/LFA Status of Children - Severely Stunted</td></tr><tr><td style=\"white-space:nowrap\">UcDuyhxqMkL<a name=\"pmnp-quarterly-data-elements-UcDuyhxqMkL\"> </a></td><td>Number of Eligible IP Children less than 6 months old</td></tr><tr><td style=\"white-space:nowrap\">TS0evQHnpi8<a name=\"pmnp-quarterly-data-elements-TS0evQHnpi8\"> </a></td><td>Number of IP Children (6-59 mos) who were given Vitamin A supplementation</td></tr><tr><td style=\"white-space:nowrap\">cBy5NpYxtZz<a name=\"pmnp-quarterly-data-elements-cBy5NpYxtZz\"> </a></td><td>WFH/L Status of Children - Moderately Wasted</td></tr><tr><td style=\"white-space:nowrap\">NklajDEmNxA<a name=\"pmnp-quarterly-data-elements-NklajDEmNxA\"> </a></td><td>Number of women who did not give birth in the health facility</td></tr><tr><td style=\"white-space:nowrap\">Jdsh6VEwy1p<a name=\"pmnp-quarterly-data-elements-Jdsh6VEwy1p\"> </a></td><td>Household members</td></tr><tr><td style=\"white-space:nowrap\">zwNkB7N6pyx<a name=\"pmnp-quarterly-data-elements-zwNkB7N6pyx\"> </a></td><td>Number of household with Severe/moderate acute malnutrition</td></tr><tr><td style=\"white-space:nowrap\">OqNbpVRnkli<a name=\"pmnp-quarterly-data-elements-OqNbpVRnkli\"> </a></td><td>Number of Eligible Pregnant</td></tr><tr><td style=\"white-space:nowrap\">llq2CIvc3xL<a name=\"pmnp-quarterly-data-elements-llq2CIvc3xL\"> </a></td><td>Household members registered (male)</td></tr><tr><td style=\"white-space:nowrap\">LCaS3efvHLG<a name=\"pmnp-quarterly-data-elements-LCaS3efvHLG\"> </a></td><td>WFA Status of Children - Normal</td></tr><tr><td style=\"white-space:nowrap\">e30cQ9cV7U2<a name=\"pmnp-quarterly-data-elements-e30cQ9cV7U2\"> </a></td><td>Number of household took Vitamin capsule within 1 month of delivery</td></tr><tr><td style=\"white-space:nowrap\">sijQyNYrYfk<a name=\"pmnp-quarterly-data-elements-sijQyNYrYfk\"> </a></td><td>Number of pregnant women who took Iron folic acid or multiple micronutrient</td></tr><tr><td style=\"white-space:nowrap\">VHaKanpFYtf<a name=\"pmnp-quarterly-data-elements-VHaKanpFYtf\"> </a></td><td>Number of Eligible IP Children 6-59 mos old</td></tr><tr><td style=\"white-space:nowrap\">QC3eyCK6Q10<a name=\"pmnp-quarterly-data-elements-QC3eyCK6Q10\"> </a></td><td>Number of Children with Stunting status as 'Tall'</td></tr><tr><td style=\"white-space:nowrap\">CNbWkhlyuuu<a name=\"pmnp-quarterly-data-elements-CNbWkhlyuuu\"> </a></td><td>Underweight/ Severely Underweight Child</td></tr><tr><td style=\"white-space:nowrap\">baumhnipTt5<a name=\"pmnp-quarterly-data-elements-baumhnipTt5\"> </a></td><td>Follow-up Growth Monitoring not done</td></tr><tr><td style=\"white-space:nowrap\">uTSZLLcqOyE<a name=\"pmnp-quarterly-data-elements-uTSZLLcqOyE\"> </a></td><td>Number of Women with Post Natal care</td></tr><tr><td style=\"white-space:nowrap\">dRPtoTuyDuT<a name=\"pmnp-quarterly-data-elements-dRPtoTuyDuT\"> </a></td><td>Child's health check within 1 month of birth</td></tr><tr><td style=\"white-space:nowrap\">BR6c9KBA79O<a name=\"pmnp-quarterly-data-elements-BR6c9KBA79O\"> </a></td><td>Number of household where medicine was taken for intestinal worms(MC)</td></tr><tr><td style=\"white-space:nowrap\">HfsMIIu0cSY<a name=\"pmnp-quarterly-data-elements-HfsMIIu0cSY\"> </a></td><td>Household with no experience of hunger</td></tr><tr><td style=\"white-space:nowrap\">lmckPIYwvKN<a name=\"pmnp-quarterly-data-elements-lmckPIYwvKN\"> </a></td><td>Number of women who took Iron-Folic or MMS within 1 month after delivery- PPW</td></tr><tr><td style=\"white-space:nowrap\">KcKM7Ltsm7m<a name=\"pmnp-quarterly-data-elements-KcKM7Ltsm7m\"> </a></td><td>Number of women who took Vitamin A capsule within one month</td></tr><tr><td style=\"white-space:nowrap\">cT16DZDHGZ9<a name=\"pmnp-quarterly-data-elements-cT16DZDHGZ9\"> </a></td><td>Exclusive breastfed children</td></tr><tr><td style=\"white-space:nowrap\">zgyyhAhisWO<a name=\"pmnp-quarterly-data-elements-zgyyhAhisWO\"> </a></td><td>SBC Session - Family development session (FDS)</td></tr><tr><td style=\"white-space:nowrap\">BrFUqSJXtel<a name=\"pmnp-quarterly-data-elements-BrFUqSJXtel\"> </a></td><td>Wasting/ Severely Wasting Child</td></tr><tr><td style=\"white-space:nowrap\">saT8HKbw2o8<a name=\"pmnp-quarterly-data-elements-saT8HKbw2o8\"> </a></td><td>Post Natal Care Given</td></tr><tr><td style=\"white-space:nowrap\">k2dO6h2JG3W<a name=\"pmnp-quarterly-data-elements-k2dO6h2JG3W\"> </a></td><td>Number of household with ideal number of meals in a month</td></tr><tr><td style=\"white-space:nowrap\">Rsix8wXN7LQ<a name=\"pmnp-quarterly-data-elements-Rsix8wXN7LQ\"> </a></td><td>IP Household attendance to SBC Session on Health and Nutrition</td></tr><tr><td style=\"white-space:nowrap\">qA12pt8YvX7<a name=\"pmnp-quarterly-data-elements-qA12pt8YvX7\"> </a></td><td>WFA Status of Children - Severely Underweight</td></tr><tr><td style=\"white-space:nowrap\">MX2UZlVh2UK<a name=\"pmnp-quarterly-data-elements-MX2UZlVh2UK\"> </a></td><td>Number of household  where child was given micronutrient powder</td></tr><tr><td style=\"white-space:nowrap\">m7zxvx6ZZLO<a name=\"pmnp-quarterly-data-elements-m7zxvx6ZZLO\"> </a></td><td>Eligible children for vaccination</td></tr><tr><td style=\"white-space:nowrap\">Uo0cNGu7vGe<a name=\"pmnp-quarterly-data-elements-Uo0cNGu7vGe\"> </a></td><td>Number of IPs</td></tr><tr><td style=\"white-space:nowrap\">RRFhG6FyYur<a name=\"pmnp-quarterly-data-elements-RRFhG6FyYur\"> </a></td><td>Number of household took iron tabs and folic acid in last 3 months</td></tr><tr><td style=\"white-space:nowrap\">Bk1OkJ204x8<a name=\"pmnp-quarterly-data-elements-Bk1OkJ204x8\"> </a></td><td>Convergent to child services</td></tr><tr><td style=\"white-space:nowrap\">jgmROhXiAJs<a name=\"pmnp-quarterly-data-elements-jgmROhXiAJs\"> </a></td><td>Eligible pregnant women</td></tr><tr><td style=\"white-space:nowrap\">dAqJKQ4OZJE<a name=\"pmnp-quarterly-data-elements-dAqJKQ4OZJE\"> </a></td><td>Government Assistance/Programs - Assistance to individuals in crisis situation (AICS)</td></tr><tr><td style=\"white-space:nowrap\">BKorBU0vUbs<a name=\"pmnp-quarterly-data-elements-BKorBU0vUbs\"> </a></td><td>IP HH with Parents / Caregivers attendance to SBC Session</td></tr><tr><td style=\"white-space:nowrap\">e54uVFVAnOV<a name=\"pmnp-quarterly-data-elements-e54uVFVAnOV\"> </a></td><td>Number of households who did not receive medical and social assistance from government programs</td></tr><tr><td style=\"white-space:nowrap\">OIA0eEtyiK2<a name=\"pmnp-quarterly-data-elements-OIA0eEtyiK2\"> </a></td><td>CH- consumed other fruits and vegetables</td></tr><tr><td style=\"white-space:nowrap\">UCRyAYEDcJq<a name=\"pmnp-quarterly-data-elements-UCRyAYEDcJq\"> </a></td><td>Number of Children with wasting status as 'Overweight / Obese'</td></tr><tr><td style=\"white-space:nowrap\">qpcgKkZLKUv<a name=\"pmnp-quarterly-data-elements-qpcgKkZLKUv\"> </a></td><td>Number of Household with Post Natal care</td></tr><tr><td style=\"white-space:nowrap\">yF24DjOgUh7<a name=\"pmnp-quarterly-data-elements-yF24DjOgUh7\"> </a></td><td>WFH/L Status of Children - Severely Wasted</td></tr><tr><td style=\"white-space:nowrap\">GAKQLNkf4IA<a name=\"pmnp-quarterly-data-elements-GAKQLNkf4IA\"> </a></td><td>HH PW - Tetanus Vaccine</td></tr><tr><td style=\"white-space:nowrap\">RLP708qxvL0<a name=\"pmnp-quarterly-data-elements-RLP708qxvL0\"> </a></td><td>Household has access to a safely managed drinking water source</td></tr><tr><td style=\"white-space:nowrap\">UN1kylBm76p<a name=\"pmnp-quarterly-data-elements-UN1kylBm76p\"> </a></td><td>Primary Water Source for Handwashing - Level 2</td></tr><tr><td style=\"white-space:nowrap\">qcxHzd6UtHF<a name=\"pmnp-quarterly-data-elements-qcxHzd6UtHF\"> </a></td><td>Number of Households surveyed</td></tr><tr><td style=\"white-space:nowrap\">Gybh6FmdNSR<a name=\"pmnp-quarterly-data-elements-Gybh6FmdNSR\"> </a></td><td>Number of Children who consumed dairy</td></tr><tr><td style=\"white-space:nowrap\">w3GaHmfdvYJ<a name=\"pmnp-quarterly-data-elements-w3GaHmfdvYJ\"> </a></td><td>Household with access to improved toilet</td></tr><tr><td style=\"white-space:nowrap\">DWEzB30n5nL<a name=\"pmnp-quarterly-data-elements-DWEzB30n5nL\"> </a></td><td>Households status of interview - Needs updates</td></tr><tr><td style=\"white-space:nowrap\">gfKpnM232B2<a name=\"pmnp-quarterly-data-elements-gfKpnM232B2\"> </a></td><td>Source of Primary Drinking Water - Rainwater Collection</td></tr><tr><td style=\"white-space:nowrap\">llOUV9SShQw<a name=\"pmnp-quarterly-data-elements-llOUV9SShQw\"> </a></td><td>Number of Children with Stunting status as 'Stunted'</td></tr><tr><td style=\"white-space:nowrap\">B05JhxZS6Vy<a name=\"pmnp-quarterly-data-elements-B05JhxZS6Vy\"> </a></td><td>Number of household visited Health facility visit for prenatal check-up (MC)</td></tr><tr><td style=\"white-space:nowrap\">IvLXsQrfAO9<a name=\"pmnp-quarterly-data-elements-IvLXsQrfAO9\"> </a></td><td>HH with no access to food production site</td></tr><tr><td style=\"white-space:nowrap\">xDFKLGcmI4Y<a name=\"pmnp-quarterly-data-elements-xDFKLGcmI4Y\"> </a></td><td>Number of Households registered</td></tr><tr><td style=\"white-space:nowrap\">bdYCSZPAWeh<a name=\"pmnp-quarterly-data-elements-bdYCSZPAWeh\"> </a></td><td>Number of convergent households</td></tr><tr><td style=\"white-space:nowrap\">fXNJTIv0v1f<a name=\"pmnp-quarterly-data-elements-fXNJTIv0v1f\"> </a></td><td>Number of household who took consultation within 24 hours after delivery</td></tr><tr><td style=\"white-space:nowrap\">jIn9G9WPC3l<a name=\"pmnp-quarterly-data-elements-jIn9G9WPC3l\"> </a></td><td>Primary Water Source for Handwashing - Boiled Water</td></tr><tr><td style=\"white-space:nowrap\">TMlCf3F7UyF<a name=\"pmnp-quarterly-data-elements-TMlCf3F7UyF\"> </a></td><td>Live Births</td></tr><tr><td style=\"white-space:nowrap\">skz1XUlSgWk<a name=\"pmnp-quarterly-data-elements-skz1XUlSgWk\"> </a></td><td>HH with no alternative sources of food</td></tr><tr><td style=\"white-space:nowrap\">oIQVVB6mkTK<a name=\"pmnp-quarterly-data-elements-oIQVVB6mkTK\"> </a></td><td>Number of Children who did not received adequate diet diversity</td></tr><tr><td style=\"white-space:nowrap\">znDfGyig4r9<a name=\"pmnp-quarterly-data-elements-znDfGyig4r9\"> </a></td><td>Number of household where Injection for tetanus was given (MC)</td></tr><tr><td style=\"white-space:nowrap\">b7yhA5SW4lV<a name=\"pmnp-quarterly-data-elements-b7yhA5SW4lV\"> </a></td><td>Number of Children with MUAC status as ' Moderate Acute Malnutrition (MAM)'</td></tr><tr><td style=\"white-space:nowrap\">cw20y4i6mWx<a name=\"pmnp-quarterly-data-elements-cw20y4i6mWx\"> </a></td><td>Number of IP Household Heads</td></tr><tr><td style=\"white-space:nowrap\">QPwt60voMCL<a name=\"pmnp-quarterly-data-elements-QPwt60voMCL\"> </a></td><td>Number of household with accessibility distance of less than 30 minutes</td></tr><tr><td style=\"white-space:nowrap\">VjtFqZXrVVr<a name=\"pmnp-quarterly-data-elements-VjtFqZXrVVr\"> </a></td><td>Number of household with adequate Diet Diversity Score</td></tr><tr><td style=\"white-space:nowrap\">UuoWuIJiHLe<a name=\"pmnp-quarterly-data-elements-UuoWuIJiHLe\"> </a></td><td>H/LFA Status of Children - Stunted</td></tr><tr><td style=\"white-space:nowrap\">IfB7AcCZYnD<a name=\"pmnp-quarterly-data-elements-IfB7AcCZYnD\"> </a></td><td>Eligible children 6-23 mos</td></tr><tr><td style=\"white-space:nowrap\">VPSxESqtKJm<a name=\"pmnp-quarterly-data-elements-VPSxESqtKJm\"> </a></td><td>WFH/L Status of Children - Normal</td></tr><tr><td style=\"white-space:nowrap\">H0D0bWTkzik<a name=\"pmnp-quarterly-data-elements-H0D0bWTkzik\"> </a></td><td>Number of pregnant who did not visited health facility for prenatal check-up - PW</td></tr><tr><td style=\"white-space:nowrap\">EACDK8l9sIf<a name=\"pmnp-quarterly-data-elements-EACDK8l9sIf\"> </a></td><td>Number of children who were given micronutrient powder</td></tr><tr><td style=\"white-space:nowrap\">DZl1yGtHDnl<a name=\"pmnp-quarterly-data-elements-DZl1yGtHDnl\"> </a></td><td>Primary Water Source for Handwashing - Bottled water</td></tr><tr><td style=\"white-space:nowrap\">kMAHWHTzUJx<a name=\"pmnp-quarterly-data-elements-kMAHWHTzUJx\"> </a></td><td>Primary Water Source for Handwashing - Rainwater Collection</td></tr><tr><td style=\"white-space:nowrap\">kocmZInbVMe<a name=\"pmnp-quarterly-data-elements-kocmZInbVMe\"> </a></td><td>Number of household where medicine was taken for intestinal worms(PW)</td></tr><tr><td style=\"white-space:nowrap\">y0Bh5msKopY<a name=\"pmnp-quarterly-data-elements-y0Bh5msKopY\"> </a></td><td>Number of Children who consumed breastmilk</td></tr><tr><td style=\"white-space:nowrap\">xaQPSZ0PBvn<a name=\"pmnp-quarterly-data-elements-xaQPSZ0PBvn\"> </a></td><td>PW - Iron-Folic Acid (IFA) or Multiple Micronutrient Supplement (MMS)</td></tr><tr><td style=\"white-space:nowrap\">V5lL8dIEkma<a name=\"pmnp-quarterly-data-elements-V5lL8dIEkma\"> </a></td><td>Number of Philhealth Members</td></tr><tr><td style=\"white-space:nowrap\">E7a2wm4nV9G<a name=\"pmnp-quarterly-data-elements-E7a2wm4nV9G\"> </a></td><td>Tetanus injection (PW)</td></tr><tr><td style=\"white-space:nowrap\">uLFynJjHNBf<a name=\"pmnp-quarterly-data-elements-uLFynJjHNBf\"> </a></td><td>Number of pregnant who did not visit health facility for prenatal check-up - Maternal Care</td></tr><tr><td style=\"white-space:nowrap\">Z9Oj6Ccyszf<a name=\"pmnp-quarterly-data-elements-Z9Oj6Ccyszf\"> </a></td><td>HH with PPW</td></tr><tr><td style=\"white-space:nowrap\">WHAzYFYUzRD<a name=\"pmnp-quarterly-data-elements-WHAzYFYUzRD\"> </a></td><td>Convergent to household services</td></tr><tr><td style=\"white-space:nowrap\">aIdk9BwVRsw<a name=\"pmnp-quarterly-data-elements-aIdk9BwVRsw\"> </a></td><td>Source of Primary Drinking Water - Level 3</td></tr><tr><td style=\"white-space:nowrap\">uI0fI20A4qs<a name=\"pmnp-quarterly-data-elements-uI0fI20A4qs\"> </a></td><td>Households</td></tr><tr><td style=\"white-space:nowrap\">Qf5pnpi5q3J<a name=\"pmnp-quarterly-data-elements-Qf5pnpi5q3J\"> </a></td><td>Number of Eligible Children 6-23 months old</td></tr><tr><td style=\"white-space:nowrap\">GMKq8tpfXwg<a name=\"pmnp-quarterly-data-elements-GMKq8tpfXwg\"> </a></td><td>Number of non-convergent households</td></tr><tr><td style=\"white-space:nowrap\">yWQwNXYc36f<a name=\"pmnp-quarterly-data-elements-yWQwNXYc36f\"> </a></td><td>Household does not have access to a safely managed drinking water source</td></tr><tr><td style=\"white-space:nowrap\">STuVG1XHGmm<a name=\"pmnp-quarterly-data-elements-STuVG1XHGmm\"> </a></td><td>Number of household with access to alternative food source</td></tr><tr><td style=\"white-space:nowrap\">kzzT4XOMZXM<a name=\"pmnp-quarterly-data-elements-kzzT4XOMZXM\"> </a></td><td>Number of Children with MUAC status as 'Severe Acute Malnutrition (SAM)'</td></tr><tr><td style=\"white-space:nowrap\">asWDgkKlG2r<a name=\"pmnp-quarterly-data-elements-asWDgkKlG2r\"> </a></td><td>Household with no Nutrition Security</td></tr><tr><td style=\"white-space:nowrap\">eyEs4ubRnhJ<a name=\"pmnp-quarterly-data-elements-eyEs4ubRnhJ\"> </a></td><td>Number of Children with Stunting status as 'Normal'</td></tr><tr><td style=\"white-space:nowrap\">KrYLnwlmznJ<a name=\"pmnp-quarterly-data-elements-KrYLnwlmznJ\"> </a></td><td>Primary Water Source for Handwashing - Level 3</td></tr><tr><td style=\"white-space:nowrap\">BC8ZOPIZaqV<a name=\"pmnp-quarterly-data-elements-BC8ZOPIZaqV\"> </a></td><td>Government Assistance/Programs - Unconditional cash transfer</td></tr><tr><td style=\"white-space:nowrap\">ZPTRpVUBjOp<a name=\"pmnp-quarterly-data-elements-ZPTRpVUBjOp\"> </a></td><td>Number of Children with height measured during OPT Plus</td></tr><tr><td style=\"white-space:nowrap\">RanmiYVBHos<a name=\"pmnp-quarterly-data-elements-RanmiYVBHos\"> </a></td><td>Household with Access to Sanitary Toilet - No</td></tr><tr><td style=\"white-space:nowrap\">tXaSFxhYjIz<a name=\"pmnp-quarterly-data-elements-tXaSFxhYjIz\"> </a></td><td>Number of women who did not take Iron-Folic or MMS - PPW</td></tr><tr><td style=\"white-space:nowrap\">Wnpbp6DpzE2<a name=\"pmnp-quarterly-data-elements-Wnpbp6DpzE2\"> </a></td><td>Government Assistance/Programs - MAIFP</td></tr><tr><td style=\"white-space:nowrap\">CzSAtWT2o1u<a name=\"pmnp-quarterly-data-elements-CzSAtWT2o1u\"> </a></td><td>Source of Primary Drinking Water - Not Sure</td></tr><tr><td style=\"white-space:nowrap\">H6vjq4Wc7rQ<a name=\"pmnp-quarterly-data-elements-H6vjq4Wc7rQ\"> </a></td><td>Number of women who received injection to prevent baby from tetanus while pregnant with the child - Maternal Care</td></tr><tr><td style=\"white-space:nowrap\">pyeKP1dqzWi<a name=\"pmnp-quarterly-data-elements-pyeKP1dqzWi\"> </a></td><td>Number of household with Wasted/Obese</td></tr><tr><td style=\"white-space:nowrap\">C0ETaWN9KH3<a name=\"pmnp-quarterly-data-elements-C0ETaWN9KH3\"> </a></td><td>SBC Session - Other sessions</td></tr><tr><td style=\"white-space:nowrap\">oLTrwJEDOtt<a name=\"pmnp-quarterly-data-elements-oLTrwJEDOtt\"> </a></td><td>HH with Parents / Caregivers attendance to SBC Session</td></tr><tr><td style=\"white-space:nowrap\">mYcyLPIq6WH<a name=\"pmnp-quarterly-data-elements-mYcyLPIq6WH\"> </a></td><td>Number of women who did not receive injection to prevent baby from tetanus while pregnant with the child</td></tr><tr><td style=\"white-space:nowrap\">aw38urZMJhI<a name=\"pmnp-quarterly-data-elements-aw38urZMJhI\"> </a></td><td>Number of Children who consumed eggs</td></tr><tr><td style=\"white-space:nowrap\">DlDgg64JyYk<a name=\"pmnp-quarterly-data-elements-DlDgg64JyYk\"> </a></td><td>Source of Primary Drinking Water - Boiled Water</td></tr><tr><td style=\"white-space:nowrap\">itbSGNrXU6N<a name=\"pmnp-quarterly-data-elements-itbSGNrXU6N\"> </a></td><td>Number of women who received injection to prevent baby from tetanus</td></tr><tr><td style=\"white-space:nowrap\">tMnec4aBAxA<a name=\"pmnp-quarterly-data-elements-tMnec4aBAxA\"> </a></td><td>Number of household with availability of child minding/ Early learning service in community</td></tr><tr><td style=\"white-space:nowrap\">sQ4qIkSI278<a name=\"pmnp-quarterly-data-elements-sQ4qIkSI278\"> </a></td><td>HH with PW</td></tr><tr><td style=\"white-space:nowrap\">R5Wk3QjbCvI<a name=\"pmnp-quarterly-data-elements-R5Wk3QjbCvI\"> </a></td><td>HH with Facility Based Delivery</td></tr><tr><td style=\"white-space:nowrap\">IIRnpYnjTKS<a name=\"pmnp-quarterly-data-elements-IIRnpYnjTKS\"> </a></td><td>CH- got age-appropriate vaccine based on their age</td></tr><tr><td style=\"white-space:nowrap\">SWUTyQIG7p4<a name=\"pmnp-quarterly-data-elements-SWUTyQIG7p4\"> </a></td><td>Source of Primary Drinking Water - Level 2</td></tr><tr><td style=\"white-space:nowrap\">FQdo73hw1b8<a name=\"pmnp-quarterly-data-elements-FQdo73hw1b8\"> </a></td><td>Prenatal check-up done (PW)</td></tr><tr><td style=\"white-space:nowrap\">MaASM7AxfBI<a name=\"pmnp-quarterly-data-elements-MaASM7AxfBI\"> </a></td><td>Number of PWD members</td></tr><tr><td style=\"white-space:nowrap\">PAd4c9qG3co<a name=\"pmnp-quarterly-data-elements-PAd4c9qG3co\"> </a></td><td>Deworming (PW)</td></tr><tr><td style=\"white-space:nowrap\">dcvPuoevjBy<a name=\"pmnp-quarterly-data-elements-dcvPuoevjBy\"> </a></td><td>Number of household with child's health check-up done within 1 month of birth</td></tr><tr><td style=\"white-space:nowrap\">qaHtUpS9kUs<a name=\"pmnp-quarterly-data-elements-qaHtUpS9kUs\"> </a></td><td>Government Assistance/Programs - Conditional cash transfer</td></tr><tr><td style=\"white-space:nowrap\">jggZlcZhx4L<a name=\"pmnp-quarterly-data-elements-jggZlcZhx4L\"> </a></td><td>Primary Water Source for Handwashing - Level 1</td></tr><tr><td style=\"white-space:nowrap\">jVaEW4hXBpy<a name=\"pmnp-quarterly-data-elements-jVaEW4hXBpy\"> </a></td><td>Number of Eligible Women of Reproductive Age</td></tr><tr><td style=\"white-space:nowrap\">h0VxIW48EIq<a name=\"pmnp-quarterly-data-elements-h0VxIW48EIq\"> </a></td><td>Number of Children who were given Vitamin A supplementation</td></tr><tr><td style=\"white-space:nowrap\">zs7pUuC3M2D<a name=\"pmnp-quarterly-data-elements-zs7pUuC3M2D\"> </a></td><td>Number of Women with no Post Natal care</td></tr><tr><td style=\"white-space:nowrap\">HafY3WXNRhb<a name=\"pmnp-quarterly-data-elements-HafY3WXNRhb\"> </a></td><td>Household with Access to Sanitary Toilet - Yes, household level</td></tr><tr><td style=\"white-space:nowrap\">yLz52SYho3I<a name=\"pmnp-quarterly-data-elements-yLz52SYho3I\"> </a></td><td>Exclusive Breastfeeding/ Diet Diversity Score</td></tr><tr><td style=\"white-space:nowrap\">zElKInr8FHB<a name=\"pmnp-quarterly-data-elements-zElKInr8FHB\"> </a></td><td>SBC Session - Class or any support group session</td></tr><tr><td style=\"white-space:nowrap\">IuSSX9mh0aq<a name=\"pmnp-quarterly-data-elements-IuSSX9mh0aq\"> </a></td><td>Number of household with no availability of child minding/ Early learning service in community</td></tr><tr><td style=\"white-space:nowrap\">Gqiy05nFdz6<a name=\"pmnp-quarterly-data-elements-Gqiy05nFdz6\"> </a></td><td>Household with no access to improved toilet</td></tr><tr><td style=\"white-space:nowrap\">NJdf9FrXn6f<a name=\"pmnp-quarterly-data-elements-NJdf9FrXn6f\"> </a></td><td>Number of women who took Iron-Folic or MMS - Maternal Care</td></tr><tr><td style=\"white-space:nowrap\">WIwOPHkXrib<a name=\"pmnp-quarterly-data-elements-WIwOPHkXrib\"> </a></td><td>Government Assistance/Programs - Cash for work</td></tr><tr><td style=\"white-space:nowrap\">TaMBTuifMAj<a name=\"pmnp-quarterly-data-elements-TaMBTuifMAj\"> </a></td><td>HH with eligible child</td></tr><tr><td style=\"white-space:nowrap\">FUNpIngBpNa<a name=\"pmnp-quarterly-data-elements-FUNpIngBpNa\"> </a></td><td>Number of 4P households</td></tr><tr><td style=\"white-space:nowrap\">LabBoNwNvL1<a name=\"pmnp-quarterly-data-elements-LabBoNwNvL1\"> </a></td><td>Primary Water Source for Handwashing - No Source</td></tr><tr><td style=\"white-space:nowrap\">MEcIqV9DvI4<a name=\"pmnp-quarterly-data-elements-MEcIqV9DvI4\"> </a></td><td>Household has access to a handwashing water source</td></tr><tr><td style=\"white-space:nowrap\">IE8u8MnzpRH<a name=\"pmnp-quarterly-data-elements-IE8u8MnzpRH\"> </a></td><td>Fully immunised children</td></tr><tr><td style=\"white-space:nowrap\">RGmeOlU71Pu<a name=\"pmnp-quarterly-data-elements-RGmeOlU71Pu\"> </a></td><td>HH PW Intake of Iron + Folic or  MMS</td></tr><tr><td style=\"white-space:nowrap\">PNLSCkClGTt<a name=\"pmnp-quarterly-data-elements-PNLSCkClGTt\"> </a></td><td>Number of pregnant women who did not take Iron folic acid or multiple micronutrient</td></tr><tr><td style=\"white-space:nowrap\">q7616TmWxcO<a name=\"pmnp-quarterly-data-elements-q7616TmWxcO\"> </a></td><td>No Attendance to SBC Session on Health and Nutrition</td></tr><tr><td style=\"white-space:nowrap\">XWPZmcodtrS<a name=\"pmnp-quarterly-data-elements-XWPZmcodtrS\"> </a></td><td>Households status of interview - Ongoing</td></tr><tr><td style=\"white-space:nowrap\">InSjnD7KAX4<a name=\"pmnp-quarterly-data-elements-InSjnD7KAX4\"> </a></td><td>Number of Children (12-59 mos) who were given Vitamin A supplementation</td></tr><tr><td style=\"white-space:nowrap\">tjQFc0lprR2<a name=\"pmnp-quarterly-data-elements-tjQFc0lprR2\"> </a></td><td>Weight and height not monitored</td></tr><tr><td style=\"white-space:nowrap\">Q4nb6clRJ2D<a name=\"pmnp-quarterly-data-elements-Q4nb6clRJ2D\"> </a></td><td>Number of Eligible Children 12-59 months old</td></tr><tr><td style=\"white-space:nowrap\">NLgMib0ZMmU<a name=\"pmnp-quarterly-data-elements-NLgMib0ZMmU\"> </a></td><td>Iron folic acid taken (WRA)</td></tr><tr><td style=\"white-space:nowrap\">sq2mEP217WE<a name=\"pmnp-quarterly-data-elements-sq2mEP217WE\"> </a></td><td>Monitoring and Treatment for SAM/MAM/OB/OW</td></tr><tr><td style=\"white-space:nowrap\">igh7g7j3pwk<a name=\"pmnp-quarterly-data-elements-igh7g7j3pwk\"> </a></td><td>Number of Eligible Children 12-23 months old</td></tr><tr><td style=\"white-space:nowrap\">jovTdeirrQ4<a name=\"pmnp-quarterly-data-elements-jovTdeirrQ4\"> </a></td><td>Household with Access to Sanitary Toilet - Yes, communal level</td></tr><tr><td style=\"white-space:nowrap\">vqpuYAU0z0P<a name=\"pmnp-quarterly-data-elements-vqpuYAU0z0P\"> </a></td><td>Household members registered (female)</td></tr><tr><td style=\"white-space:nowrap\">BwOqIBnbsaf<a name=\"pmnp-quarterly-data-elements-BwOqIBnbsaf\"> </a></td><td>Number of women who did not receive injection to prevent baby from tetanus while pregnant with the child - Maternal Care</td></tr><tr><td style=\"white-space:nowrap\">jnEqLOWSf81<a name=\"pmnp-quarterly-data-elements-jnEqLOWSf81\"> </a></td><td>Household with Nutrition security</td></tr><tr><td style=\"white-space:nowrap\">FgCkVE7Hs4j<a name=\"pmnp-quarterly-data-elements-FgCkVE7Hs4j\"> </a></td><td>Number of Eligible Children 24-59 months old</td></tr><tr><td style=\"white-space:nowrap\">U6EUnlIO3dy<a name=\"pmnp-quarterly-data-elements-U6EUnlIO3dy\"> </a></td><td>Number of Eligible Post Partum Woman (PPW)</td></tr><tr><td style=\"white-space:nowrap\">MXPdlTreuKD<a name=\"pmnp-quarterly-data-elements-MXPdlTreuKD\"> </a></td><td>Number of women who received injection to prevent baby from tetanus while pregnant with the child</td></tr><tr><td style=\"white-space:nowrap\">ok8a4Keduff<a name=\"pmnp-quarterly-data-elements-ok8a4Keduff\"> </a></td><td>Households eating nutritious and balanced food - 3 or more</td></tr><tr><td style=\"white-space:nowrap\">FUDCZ3U4LKm<a name=\"pmnp-quarterly-data-elements-FUDCZ3U4LKm\"> </a></td><td>Source of Primary Drinking Water - Level 1</td></tr><tr><td style=\"white-space:nowrap\">lfNPhrLU5sN<a name=\"pmnp-quarterly-data-elements-lfNPhrLU5sN\"> </a></td><td>Number of women who took medicine for intestinal worms while pregnant with the child- Maternal Care</td></tr><tr><td style=\"white-space:nowrap\">sS7ZFYugnOP<a name=\"pmnp-quarterly-data-elements-sS7ZFYugnOP\"> </a></td><td>Number of Children who were not referred to any health facility for treatment or counselling</td></tr><tr><td style=\"white-space:nowrap\">A6pbG78rUOH<a name=\"pmnp-quarterly-data-elements-A6pbG78rUOH\"> </a></td><td>Number of Children (6-11 mos) who were given Vitamin A supplementation</td></tr><tr><td style=\"white-space:nowrap\">LoWWN57HFaY<a name=\"pmnp-quarterly-data-elements-LoWWN57HFaY\"> </a></td><td>Number of Children with wasting status as 'Moderately Wasted'</td></tr><tr><td style=\"white-space:nowrap\">EL3QggaFqIw<a name=\"pmnp-quarterly-data-elements-EL3QggaFqIw\"> </a></td><td>HH with PPW-PW-CHILD</td></tr><tr><td style=\"white-space:nowrap\">HUSDXNHQmWZ<a name=\"pmnp-quarterly-data-elements-HUSDXNHQmWZ\"> </a></td><td>Government Assistance/Programs - PAG-ABOT program</td></tr><tr><td style=\"white-space:nowrap\">ROauMXk5wp2<a name=\"pmnp-quarterly-data-elements-ROauMXk5wp2\"> </a></td><td>Number of Eligible Children 6-59 months old</td></tr><tr><td style=\"white-space:nowrap\">sUM6Nc0i2Hc<a name=\"pmnp-quarterly-data-elements-sUM6Nc0i2Hc\"> </a></td><td>Growth Monitoring</td></tr><tr><td style=\"white-space:nowrap\">fRnxHUjFVr0<a name=\"pmnp-quarterly-data-elements-fRnxHUjFVr0\"> </a></td><td>Households eating nutritious and balanced food - 1 - 2 times</td></tr><tr><td style=\"white-space:nowrap\">QEyP8sYC4rj<a name=\"pmnp-quarterly-data-elements-QEyP8sYC4rj\"> </a></td><td>Number of Children who consumed flesh foods</td></tr><tr><td style=\"white-space:nowrap\">uQVEYxt13Bc<a name=\"pmnp-quarterly-data-elements-uQVEYxt13Bc\"> </a></td><td>Household members registered</td></tr><tr><td style=\"white-space:nowrap\">igpP7Kvo1hA<a name=\"pmnp-quarterly-data-elements-igpP7Kvo1hA\"> </a></td><td>Parents / Caregivers for &lt;5 y/o</td></tr><tr><td style=\"white-space:nowrap\">fp20e7bdRF3<a name=\"pmnp-quarterly-data-elements-fp20e7bdRF3\"> </a></td><td>Iron folic acid taken (PW)</td></tr><tr><td style=\"white-space:nowrap\">ZPjNn7MjhOK<a name=\"pmnp-quarterly-data-elements-ZPjNn7MjhOK\"> </a></td><td>Number of women who gave birth in the health facility</td></tr><tr><td style=\"white-space:nowrap\">nW4xAUAiNtP<a name=\"pmnp-quarterly-data-elements-nW4xAUAiNtP\"> </a></td><td>Government Assistance/Programs - LGU social assistance</td></tr><tr><td style=\"white-space:nowrap\">hKsm6EdKGU6<a name=\"pmnp-quarterly-data-elements-hKsm6EdKGU6\"> </a></td><td>Primary Water Source for Handwashing - Water Refilling Station</td></tr><tr><td style=\"white-space:nowrap\">NPm1lUlM5Xo<a name=\"pmnp-quarterly-data-elements-NPm1lUlM5Xo\"> </a></td><td>Follow-up Growth Monitoring done</td></tr><tr><td style=\"white-space:nowrap\">E2ejqYaH8rC<a name=\"pmnp-quarterly-data-elements-E2ejqYaH8rC\"> </a></td><td>CH- consumed Vitamin A rich fruits and vegetables</td></tr><tr><td style=\"white-space:nowrap\">lemgvBog5dW<a name=\"pmnp-quarterly-data-elements-lemgvBog5dW\"> </a></td><td>Number of household who received medical and social assistance from government programs</td></tr><tr><td style=\"white-space:nowrap\">dRYfrkFVz5Z<a name=\"pmnp-quarterly-data-elements-dRYfrkFVz5Z\"> </a></td><td>Number of Eligible Children less than 1 month old</td></tr><tr><td style=\"white-space:nowrap\">uAuixnre6cD<a name=\"pmnp-quarterly-data-elements-uAuixnre6cD\"> </a></td><td>Min Accomplishment per Mun per Region</td></tr><tr><td style=\"white-space:nowrap\">tbH90pxjEsN<a name=\"pmnp-quarterly-data-elements-tbH90pxjEsN\"> </a></td><td>Attendance to SBC Session on Health and Nutrition</td></tr><tr><td style=\"white-space:nowrap\">muEMox6EQ4W<a name=\"pmnp-quarterly-data-elements-muEMox6EQ4W\"> </a></td><td>SBC Session - Idol ko si tatay</td></tr><tr><td style=\"white-space:nowrap\">bxDRN7VZA7R<a name=\"pmnp-quarterly-data-elements-bxDRN7VZA7R\"> </a></td><td>Households status of interview - Refused</td></tr><tr><td style=\"white-space:nowrap\">le1ATywwCVG<a name=\"pmnp-quarterly-data-elements-le1ATywwCVG\"> </a></td><td>Government Assistance/Programs - AYUDA</td></tr><tr><td style=\"white-space:nowrap\">oui7wEa1HIP<a name=\"pmnp-quarterly-data-elements-oui7wEa1HIP\"> </a></td><td>Government Assistance/Programs - Walang gutom</td></tr><tr><td style=\"white-space:nowrap\">ueYsxCTqWnr<a name=\"pmnp-quarterly-data-elements-ueYsxCTqWnr\"> </a></td><td>Number of Children who consumed legumes</td></tr><tr><td style=\"white-space:nowrap\">FiyUJYLtorM<a name=\"pmnp-quarterly-data-elements-FiyUJYLtorM\"> </a></td><td>Prenatal visits done - PW</td></tr><tr><td style=\"white-space:nowrap\">Bi9dHOp7mrx<a name=\"pmnp-quarterly-data-elements-Bi9dHOp7mrx\"> </a></td><td>Age Appropriate Immunization</td></tr><tr><td style=\"white-space:nowrap\">lnyM4xlY3jh<a name=\"pmnp-quarterly-data-elements-lnyM4xlY3jh\"> </a></td><td>CH- were referred to any health facility for treatment or counselling</td></tr><tr><td style=\"white-space:nowrap\">KPCwm9Q4ywn<a name=\"pmnp-quarterly-data-elements-KPCwm9Q4ywn\"> </a></td><td>SBC Session - Idol ko si nanay</td></tr><tr><td style=\"white-space:nowrap\">XNvIu1JKLvs<a name=\"pmnp-quarterly-data-elements-XNvIu1JKLvs\"> </a></td><td>Primary Water Source for Handwashing - Not Sure</td></tr><tr><td style=\"white-space:nowrap\">C6eAZ6NOHjl<a name=\"pmnp-quarterly-data-elements-C6eAZ6NOHjl\"> </a></td><td>PW - Attendance to any health facility for prenatal check-up</td></tr><tr><td style=\"white-space:nowrap\">OreaNPfrrLs<a name=\"pmnp-quarterly-data-elements-OreaNPfrrLs\"> </a></td><td>Vitamin A Supplementation</td></tr><tr><td style=\"white-space:nowrap\">ohWphabXLPr<a name=\"pmnp-quarterly-data-elements-ohWphabXLPr\"> </a></td><td>Government Assistance/Programs - LGU medical program</td></tr><tr><td style=\"white-space:nowrap\">eQFJ21tUhIQ<a name=\"pmnp-quarterly-data-elements-eQFJ21tUhIQ\"> </a></td><td>Number of women who did not take medicine for intestinal worms</td></tr><tr><td style=\"white-space:nowrap\">rBOtPKPFkia<a name=\"pmnp-quarterly-data-elements-rBOtPKPFkia\"> </a></td><td>PW - Deworming Tablets</td></tr><tr><td style=\"white-space:nowrap\">oTiXzLzaS4z<a name=\"pmnp-quarterly-data-elements-oTiXzLzaS4z\"> </a></td><td>Number of PWD households</td></tr><tr><td style=\"white-space:nowrap\">za65ic8DpWZ<a name=\"pmnp-quarterly-data-elements-za65ic8DpWZ\"> </a></td><td>Number of household with consultation on day 3 after delivery</td></tr><tr><td style=\"white-space:nowrap\">WuxI941cBtx<a name=\"pmnp-quarterly-data-elements-WuxI941cBtx\"> </a></td><td>Number of IP households</td></tr><tr><td style=\"white-space:nowrap\">LgNQU7bG8vH<a name=\"pmnp-quarterly-data-elements-LgNQU7bG8vH\"> </a></td><td>Stunting/ Severely Stunted Child</td></tr><tr><td style=\"white-space:nowrap\">ej390KY51fq<a name=\"pmnp-quarterly-data-elements-ej390KY51fq\"> </a></td><td>Number of women who visited health facility for prenatal check-up - Maternal Care</td></tr><tr><td style=\"white-space:nowrap\">nIQuIXXCK0i<a name=\"pmnp-quarterly-data-elements-nIQuIXXCK0i\"> </a></td><td>Source of Primary Drinking Water -Water refilling station</td></tr><tr><td style=\"white-space:nowrap\">so7c3yzGlc1<a name=\"pmnp-quarterly-data-elements-so7c3yzGlc1\"> </a></td><td>H/LFA Status of Children - Normal</td></tr><tr><td style=\"white-space:nowrap\">gw3cgbs2B2c<a name=\"pmnp-quarterly-data-elements-gw3cgbs2B2c\"> </a></td><td>Government Assistance/Programs - TUPAD</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/pmnp-quarterly-data-elements"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/pmnp-quarterly-data-elements>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "PMNPQuarterlyDataElementsCS"] ; # 
+  fhir:title [ fhir:v "PMNP Quarterly Data Elements CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "Codes for data elements in the Scorecard Quarterly data dataset. DHIS2 data element UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "258"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "XPFIIqyc2wW" ] ;
+     fhir:display [ fhir:v "Number of IP Women of Reproductive Age" ]
+  ] [
+     fhir:code [ fhir:v "lcQr67VVab4" ] ;
+     fhir:display [ fhir:v "Number of Children (6-23.9 mos) who received adequate diet diversity" ]
+  ] [
+     fhir:code [ fhir:v "MFu5tIr0L0M" ] ;
+     fhir:display [ fhir:v "Number of Children who were exclusively breastfed in the last 24 hours" ]
+  ] [
+     fhir:code [ fhir:v "jp5NPU7EFry" ] ;
+     fhir:display [ fhir:v "Households status of interview - Approved" ]
+  ] [
+     fhir:code [ fhir:v "ekmNBaTYem0" ] ;
+     fhir:display [ fhir:v "Number of Children with wasting status as 'Severely Wasted'" ]
+  ] [
+     fhir:code [ fhir:v "Hvl6iMnJwRO" ] ;
+     fhir:display [ fhir:v "Number of IP Pregnant Women" ]
+  ] [
+     fhir:code [ fhir:v "SrAE88Nq2BX" ] ;
+     fhir:display [ fhir:v "CH- received adequate diet diversity" ]
+  ] [
+     fhir:code [ fhir:v "nkHVSQNwWIF" ] ;
+     fhir:display [ fhir:v "HH with less than 3 average meals per day" ]
+  ] [
+     fhir:code [ fhir:v "Su8VZeDUHXs" ] ;
+     fhir:display [ fhir:v "WFA Status of Children - Overweight / Obese" ]
+  ] [
+     fhir:code [ fhir:v "aRUv7PCaRLO" ] ;
+     fhir:display [ fhir:v "WFH/L Status of Children - Overweight / Obese" ]
+  ] [
+     fhir:code [ fhir:v "BFii1qyEsz2" ] ;
+     fhir:display [ fhir:v "Number of Eligible Children less than 6 months old" ]
+  ] [
+     fhir:code [ fhir:v "rk4jfp6tTmv" ] ;
+     fhir:display [ fhir:v "Number of household with accessibility distance of 30 minutes to 1 hour" ]
+  ] [
+     fhir:code [ fhir:v "YrFpa06H3b1" ] ;
+     fhir:display [ fhir:v "Number of Children who were not exclusively breastfed" ]
+  ] [
+     fhir:code [ fhir:v "LCFxpB8LfaJ" ] ;
+     fhir:display [ fhir:v "Number of Children with health checks within 1 month of birth" ]
+  ] [
+     fhir:code [ fhir:v "OSnfu7oXkPx" ] ;
+     fhir:display [ fhir:v "Number of household with Stunted/Severely Stunted" ]
+  ] [
+     fhir:code [ fhir:v "ssBTgsfHVUE" ] ;
+     fhir:display [ fhir:v "Number of 4Ps Members" ]
+  ] [
+     fhir:code [ fhir:v "cAiBneAK55e" ] ;
+     fhir:display [ fhir:v "Number of Children with MUAC status as 'Normal'" ]
+  ] [
+     fhir:code [ fhir:v "b24CmQobl56" ] ;
+     fhir:display [ fhir:v "WFA Status of Children - Underweight" ]
+  ] [
+     fhir:code [ fhir:v "LokZj6icWSm" ] ;
+     fhir:display [ fhir:v "Number of Children who were not given Micronutrient Powder" ]
+  ] [
+     fhir:code [ fhir:v "i8lBqJk4cA1" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - Others" ]
+  ] [
+     fhir:code [ fhir:v "vfU3xvKM5oI" ] ;
+     fhir:display [ fhir:v "HH with eligible IP child" ]
+  ] [
+     fhir:code [ fhir:v "ORPnUjEgFXU" ] ;
+     fhir:display [ fhir:v "Number of women who did not take medicine for intestinal worms while pregnant with the child- Maternal Care" ]
+  ] [
+     fhir:code [ fhir:v "QTpMnFoGirv" ] ;
+     fhir:display [ fhir:v "Number of Children who consumed grains" ]
+  ] [
+     fhir:code [ fhir:v "zf4ADyiUS6B" ] ;
+     fhir:display [ fhir:v "Source of Primary Drinking Water - Bottled Water" ]
+  ] [
+     fhir:code [ fhir:v "zFuq4Sev0bU" ] ;
+     fhir:display [ fhir:v "Number of household with food hunger experience in last 3 months" ]
+  ] [
+     fhir:code [ fhir:v "su6JoMReZZc" ] ;
+     fhir:display [ fhir:v "Number of household with underweight/severely Underweight" ]
+  ] [
+     fhir:code [ fhir:v "v0RcKipXXS2" ] ;
+     fhir:display [ fhir:v "Eligible children 0-5 mos" ]
+  ] [
+     fhir:code [ fhir:v "oVVvN7h8Zki" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - Sustainable livelihood program (SLP)" ]
+  ] [
+     fhir:code [ fhir:v "OHkjoaRIQhj" ] ;
+     fhir:display [ fhir:v "Number of pregnant who visited health facility for prenatal check-up - PW" ]
+  ] [
+     fhir:code [ fhir:v "j5815z5bnFI" ] ;
+     fhir:display [ fhir:v "Eligible WRA" ]
+  ] [
+     fhir:code [ fhir:v "aY5Jpue1fc5" ] ;
+     fhir:display [ fhir:v "Number of women who visited health facility for antenatal check-up" ]
+  ] [
+     fhir:code [ fhir:v "LuPM6N9Ecyq" ] ;
+     fhir:display [ fhir:v "Household has no access to a handwashing water source" ]
+  ] [
+     fhir:code [ fhir:v "siiaQMrMlDA" ] ;
+     fhir:display [ fhir:v "Source of Primary Drinking Water - No Source" ]
+  ] [
+     fhir:code [ fhir:v "reqQifpvmQT" ] ;
+     fhir:display [ fhir:v "Number of women who did not take Iron-Folic or MMS - Maternal Care" ]
+  ] [
+     fhir:code [ fhir:v "Tpq4v4qroKY" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - Malasakit" ]
+  ] [
+     fhir:code [ fhir:v "NXJ4kaVMvZc" ] ;
+     fhir:display [ fhir:v "Number of Eligible Children 6-11 months old" ]
+  ] [
+     fhir:code [ fhir:v "IYHrnl2fwsy" ] ;
+     fhir:display [ fhir:v "Number of household with 180 allocated supplements finished (MC)" ]
+  ] [
+     fhir:code [ fhir:v "J5TvXsvU317" ] ;
+     fhir:display [ fhir:v "Child given micronutrient powder" ]
+  ] [
+     fhir:code [ fhir:v "BCAIW8jea9b" ] ;
+     fhir:display [ fhir:v "H/LFA Status of Children - Tall" ]
+  ] [
+     fhir:code [ fhir:v "EQB2QHKKtVC" ] ;
+     fhir:display [ fhir:v "Households status of interview - Submitted" ]
+  ] [
+     fhir:code [ fhir:v "YNze0sgRblK" ] ;
+     fhir:display [ fhir:v "Eligible HH including WRA only HH" ]
+  ] [
+     fhir:code [ fhir:v "SdHwEITetd9" ] ;
+     fhir:display [ fhir:v "Number of women who took iron tablets with folic acid in the last 3 months - WRA" ]
+  ] [
+     fhir:code [ fhir:v "H50RcQ6yMLl" ] ;
+     fhir:display [ fhir:v "Number of household with accessibility distance of more than 1 hour" ]
+  ] [
+     fhir:code [ fhir:v "zGFJ5LH0MSD" ] ;
+     fhir:display [ fhir:v "Number of household where supplements taken within 1 month of delivery" ]
+  ] [
+     fhir:code [ fhir:v "PNN9YsN5CNy" ] ;
+     fhir:display [ fhir:v "Households status of interview - Pending" ]
+  ] [
+     fhir:code [ fhir:v "yHKKaMWThHy" ] ;
+     fhir:display [ fhir:v "Number of Eligible Children 0-59 months old" ]
+  ] [
+     fhir:code [ fhir:v "GtbvGQhu5vJ" ] ;
+     fhir:display [ fhir:v "Number of IP 4Ps Members" ]
+  ] [
+     fhir:code [ fhir:v "xxbWjJMvlKq" ] ;
+     fhir:display [ fhir:v "PW - Tetanus Toxoid (Td) Vaccination" ]
+  ] [
+     fhir:code [ fhir:v "EherIrpD2SG" ] ;
+     fhir:display [ fhir:v "Number of Eligible Household" ]
+  ] [
+     fhir:code [ fhir:v "zW7vMCtUIqf" ] ;
+     fhir:display [ fhir:v "Eligible for deworming" ]
+  ] [
+     fhir:code [ fhir:v "nz4Ehd9G0jt" ] ;
+     fhir:display [ fhir:v "Number of Children (0-6 mos) who received adequate diet" ]
+  ] [
+     fhir:code [ fhir:v "LCLioecp63B" ] ;
+     fhir:display [ fhir:v "Number of IP Children (0-6 mos) who received adequate diet" ]
+  ] [
+     fhir:code [ fhir:v "UJDbcnwZuZK" ] ;
+     fhir:display [ fhir:v "Number of Children who didn't get the age-appropriate vaccine based on their age" ]
+  ] [
+     fhir:code [ fhir:v "ZfmDHEb9uQe" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - AKAP" ]
+  ] [
+     fhir:code [ fhir:v "jizR0WIz5qI" ] ;
+     fhir:display [ fhir:v "Number of Children who were not given Vitamin A supplementation" ]
+  ] [
+     fhir:code [ fhir:v "MsjseP4SmXp" ] ;
+     fhir:display [ fhir:v "PHIC HH" ]
+  ] [
+     fhir:code [ fhir:v "Qtl8XjtsIr4" ] ;
+     fhir:display [ fhir:v "Number of women who did not take Vitamin A capsule within one month" ]
+  ] [
+     fhir:code [ fhir:v "z2wAgTXuMHo" ] ;
+     fhir:display [ fhir:v "Convergent to maternal services" ]
+  ] [
+     fhir:code [ fhir:v "PYxyvMuv25c" ] ;
+     fhir:display [ fhir:v "Number of Children with Stunting status as 'Severely Stunded'" ]
+  ] [
+     fhir:code [ fhir:v "ULlcKXcoJEI" ] ;
+     fhir:display [ fhir:v "Number of women who took medicine for intestinal worms" ]
+  ] [
+     fhir:code [ fhir:v "mcg3r5P8WqN" ] ;
+     fhir:display [ fhir:v "Convergent households" ]
+  ] [
+     fhir:code [ fhir:v "ydbfAKfcNxr" ] ;
+     fhir:display [ fhir:v "IP Parents / Caregivers for <5 y/o" ]
+  ] [
+     fhir:code [ fhir:v "VrCKYKoPK7H" ] ;
+     fhir:display [ fhir:v "Households eating nutritious and balanced food - 0 times" ]
+  ] [
+     fhir:code [ fhir:v "dg2UpjNAHl8" ] ;
+     fhir:display [ fhir:v "Number of women who did not take iron tablets with folic acid in the last 3 months - WRA" ]
+  ] [
+     fhir:code [ fhir:v "Iwbysylb8WL" ] ;
+     fhir:display [ fhir:v "H/LFA Status of Children - Severely Stunted" ]
+  ] [
+     fhir:code [ fhir:v "UcDuyhxqMkL" ] ;
+     fhir:display [ fhir:v "Number of Eligible IP Children less than 6 months old" ]
+  ] [
+     fhir:code [ fhir:v "TS0evQHnpi8" ] ;
+     fhir:display [ fhir:v "Number of IP Children (6-59 mos) who were given Vitamin A supplementation" ]
+  ] [
+     fhir:code [ fhir:v "cBy5NpYxtZz" ] ;
+     fhir:display [ fhir:v "WFH/L Status of Children - Moderately Wasted" ]
+  ] [
+     fhir:code [ fhir:v "NklajDEmNxA" ] ;
+     fhir:display [ fhir:v "Number of women who did not give birth in the health facility" ]
+  ] [
+     fhir:code [ fhir:v "Jdsh6VEwy1p" ] ;
+     fhir:display [ fhir:v "Household members" ]
+  ] [
+     fhir:code [ fhir:v "zwNkB7N6pyx" ] ;
+     fhir:display [ fhir:v "Number of household with Severe/moderate acute malnutrition" ]
+  ] [
+     fhir:code [ fhir:v "OqNbpVRnkli" ] ;
+     fhir:display [ fhir:v "Number of Eligible Pregnant" ]
+  ] [
+     fhir:code [ fhir:v "llq2CIvc3xL" ] ;
+     fhir:display [ fhir:v "Household members registered (male)" ]
+  ] [
+     fhir:code [ fhir:v "LCaS3efvHLG" ] ;
+     fhir:display [ fhir:v "WFA Status of Children - Normal" ]
+  ] [
+     fhir:code [ fhir:v "e30cQ9cV7U2" ] ;
+     fhir:display [ fhir:v "Number of household took Vitamin capsule within 1 month of delivery" ]
+  ] [
+     fhir:code [ fhir:v "sijQyNYrYfk" ] ;
+     fhir:display [ fhir:v "Number of pregnant women who took Iron folic acid or multiple micronutrient" ]
+  ] [
+     fhir:code [ fhir:v "VHaKanpFYtf" ] ;
+     fhir:display [ fhir:v "Number of Eligible IP Children 6-59 mos old" ]
+  ] [
+     fhir:code [ fhir:v "QC3eyCK6Q10" ] ;
+     fhir:display [ fhir:v "Number of Children with Stunting status as 'Tall'" ]
+  ] [
+     fhir:code [ fhir:v "CNbWkhlyuuu" ] ;
+     fhir:display [ fhir:v "Underweight/ Severely Underweight Child" ]
+  ] [
+     fhir:code [ fhir:v "baumhnipTt5" ] ;
+     fhir:display [ fhir:v "Follow-up Growth Monitoring not done" ]
+  ] [
+     fhir:code [ fhir:v "uTSZLLcqOyE" ] ;
+     fhir:display [ fhir:v "Number of Women with Post Natal care" ]
+  ] [
+     fhir:code [ fhir:v "dRPtoTuyDuT" ] ;
+     fhir:display [ fhir:v "Child's health check within 1 month of birth" ]
+  ] [
+     fhir:code [ fhir:v "BR6c9KBA79O" ] ;
+     fhir:display [ fhir:v "Number of household where medicine was taken for intestinal worms(MC)" ]
+  ] [
+     fhir:code [ fhir:v "HfsMIIu0cSY" ] ;
+     fhir:display [ fhir:v "Household with no experience of hunger" ]
+  ] [
+     fhir:code [ fhir:v "lmckPIYwvKN" ] ;
+     fhir:display [ fhir:v "Number of women who took Iron-Folic or MMS within 1 month after delivery- PPW" ]
+  ] [
+     fhir:code [ fhir:v "KcKM7Ltsm7m" ] ;
+     fhir:display [ fhir:v "Number of women who took Vitamin A capsule within one month" ]
+  ] [
+     fhir:code [ fhir:v "cT16DZDHGZ9" ] ;
+     fhir:display [ fhir:v "Exclusive breastfed children" ]
+  ] [
+     fhir:code [ fhir:v "zgyyhAhisWO" ] ;
+     fhir:display [ fhir:v "SBC Session - Family development session (FDS)" ]
+  ] [
+     fhir:code [ fhir:v "BrFUqSJXtel" ] ;
+     fhir:display [ fhir:v "Wasting/ Severely Wasting Child" ]
+  ] [
+     fhir:code [ fhir:v "saT8HKbw2o8" ] ;
+     fhir:display [ fhir:v "Post Natal Care Given" ]
+  ] [
+     fhir:code [ fhir:v "k2dO6h2JG3W" ] ;
+     fhir:display [ fhir:v "Number of household with ideal number of meals in a month" ]
+  ] [
+     fhir:code [ fhir:v "Rsix8wXN7LQ" ] ;
+     fhir:display [ fhir:v "IP Household attendance to SBC Session on Health and Nutrition" ]
+  ] [
+     fhir:code [ fhir:v "qA12pt8YvX7" ] ;
+     fhir:display [ fhir:v "WFA Status of Children - Severely Underweight" ]
+  ] [
+     fhir:code [ fhir:v "MX2UZlVh2UK" ] ;
+     fhir:display [ fhir:v "Number of household  where child was given micronutrient powder" ]
+  ] [
+     fhir:code [ fhir:v "m7zxvx6ZZLO" ] ;
+     fhir:display [ fhir:v "Eligible children for vaccination" ]
+  ] [
+     fhir:code [ fhir:v "Uo0cNGu7vGe" ] ;
+     fhir:display [ fhir:v "Number of IPs" ]
+  ] [
+     fhir:code [ fhir:v "RRFhG6FyYur" ] ;
+     fhir:display [ fhir:v "Number of household took iron tabs and folic acid in last 3 months" ]
+  ] [
+     fhir:code [ fhir:v "Bk1OkJ204x8" ] ;
+     fhir:display [ fhir:v "Convergent to child services" ]
+  ] [
+     fhir:code [ fhir:v "jgmROhXiAJs" ] ;
+     fhir:display [ fhir:v "Eligible pregnant women" ]
+  ] [
+     fhir:code [ fhir:v "dAqJKQ4OZJE" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - Assistance to individuals in crisis situation (AICS)" ]
+  ] [
+     fhir:code [ fhir:v "BKorBU0vUbs" ] ;
+     fhir:display [ fhir:v "IP HH with Parents / Caregivers attendance to SBC Session" ]
+  ] [
+     fhir:code [ fhir:v "e54uVFVAnOV" ] ;
+     fhir:display [ fhir:v "Number of households who did not receive medical and social assistance from government programs" ]
+  ] [
+     fhir:code [ fhir:v "OIA0eEtyiK2" ] ;
+     fhir:display [ fhir:v "CH- consumed other fruits and vegetables" ]
+  ] [
+     fhir:code [ fhir:v "UCRyAYEDcJq" ] ;
+     fhir:display [ fhir:v "Number of Children with wasting status as 'Overweight / Obese'" ]
+  ] [
+     fhir:code [ fhir:v "qpcgKkZLKUv" ] ;
+     fhir:display [ fhir:v "Number of Household with Post Natal care" ]
+  ] [
+     fhir:code [ fhir:v "yF24DjOgUh7" ] ;
+     fhir:display [ fhir:v "WFH/L Status of Children - Severely Wasted" ]
+  ] [
+     fhir:code [ fhir:v "GAKQLNkf4IA" ] ;
+     fhir:display [ fhir:v "HH PW - Tetanus Vaccine" ]
+  ] [
+     fhir:code [ fhir:v "RLP708qxvL0" ] ;
+     fhir:display [ fhir:v "Household has access to a safely managed drinking water source" ]
+  ] [
+     fhir:code [ fhir:v "UN1kylBm76p" ] ;
+     fhir:display [ fhir:v "Primary Water Source for Handwashing - Level 2" ]
+  ] [
+     fhir:code [ fhir:v "qcxHzd6UtHF" ] ;
+     fhir:display [ fhir:v "Number of Households surveyed" ]
+  ] [
+     fhir:code [ fhir:v "Gybh6FmdNSR" ] ;
+     fhir:display [ fhir:v "Number of Children who consumed dairy" ]
+  ] [
+     fhir:code [ fhir:v "w3GaHmfdvYJ" ] ;
+     fhir:display [ fhir:v "Household with access to improved toilet" ]
+  ] [
+     fhir:code [ fhir:v "DWEzB30n5nL" ] ;
+     fhir:display [ fhir:v "Households status of interview - Needs updates" ]
+  ] [
+     fhir:code [ fhir:v "gfKpnM232B2" ] ;
+     fhir:display [ fhir:v "Source of Primary Drinking Water - Rainwater Collection" ]
+  ] [
+     fhir:code [ fhir:v "llOUV9SShQw" ] ;
+     fhir:display [ fhir:v "Number of Children with Stunting status as 'Stunted'" ]
+  ] [
+     fhir:code [ fhir:v "B05JhxZS6Vy" ] ;
+     fhir:display [ fhir:v "Number of household visited Health facility visit for prenatal check-up (MC)" ]
+  ] [
+     fhir:code [ fhir:v "IvLXsQrfAO9" ] ;
+     fhir:display [ fhir:v "HH with no access to food production site" ]
+  ] [
+     fhir:code [ fhir:v "xDFKLGcmI4Y" ] ;
+     fhir:display [ fhir:v "Number of Households registered" ]
+  ] [
+     fhir:code [ fhir:v "bdYCSZPAWeh" ] ;
+     fhir:display [ fhir:v "Number of convergent households" ]
+  ] [
+     fhir:code [ fhir:v "fXNJTIv0v1f" ] ;
+     fhir:display [ fhir:v "Number of household who took consultation within 24 hours after delivery" ]
+  ] [
+     fhir:code [ fhir:v "jIn9G9WPC3l" ] ;
+     fhir:display [ fhir:v "Primary Water Source for Handwashing - Boiled Water" ]
+  ] [
+     fhir:code [ fhir:v "TMlCf3F7UyF" ] ;
+     fhir:display [ fhir:v "Live Births" ]
+  ] [
+     fhir:code [ fhir:v "skz1XUlSgWk" ] ;
+     fhir:display [ fhir:v "HH with no alternative sources of food" ]
+  ] [
+     fhir:code [ fhir:v "oIQVVB6mkTK" ] ;
+     fhir:display [ fhir:v "Number of Children who did not received adequate diet diversity" ]
+  ] [
+     fhir:code [ fhir:v "znDfGyig4r9" ] ;
+     fhir:display [ fhir:v "Number of household where Injection for tetanus was given (MC)" ]
+  ] [
+     fhir:code [ fhir:v "b7yhA5SW4lV" ] ;
+     fhir:display [ fhir:v "Number of Children with MUAC status as ' Moderate Acute Malnutrition (MAM)'" ]
+  ] [
+     fhir:code [ fhir:v "cw20y4i6mWx" ] ;
+     fhir:display [ fhir:v "Number of IP Household Heads" ]
+  ] [
+     fhir:code [ fhir:v "QPwt60voMCL" ] ;
+     fhir:display [ fhir:v "Number of household with accessibility distance of less than 30 minutes" ]
+  ] [
+     fhir:code [ fhir:v "VjtFqZXrVVr" ] ;
+     fhir:display [ fhir:v "Number of household with adequate Diet Diversity Score" ]
+  ] [
+     fhir:code [ fhir:v "UuoWuIJiHLe" ] ;
+     fhir:display [ fhir:v "H/LFA Status of Children - Stunted" ]
+  ] [
+     fhir:code [ fhir:v "IfB7AcCZYnD" ] ;
+     fhir:display [ fhir:v "Eligible children 6-23 mos" ]
+  ] [
+     fhir:code [ fhir:v "VPSxESqtKJm" ] ;
+     fhir:display [ fhir:v "WFH/L Status of Children - Normal" ]
+  ] [
+     fhir:code [ fhir:v "H0D0bWTkzik" ] ;
+     fhir:display [ fhir:v "Number of pregnant who did not visited health facility for prenatal check-up - PW" ]
+  ] [
+     fhir:code [ fhir:v "EACDK8l9sIf" ] ;
+     fhir:display [ fhir:v "Number of children who were given micronutrient powder" ]
+  ] [
+     fhir:code [ fhir:v "DZl1yGtHDnl" ] ;
+     fhir:display [ fhir:v "Primary Water Source for Handwashing - Bottled water" ]
+  ] [
+     fhir:code [ fhir:v "kMAHWHTzUJx" ] ;
+     fhir:display [ fhir:v "Primary Water Source for Handwashing - Rainwater Collection" ]
+  ] [
+     fhir:code [ fhir:v "kocmZInbVMe" ] ;
+     fhir:display [ fhir:v "Number of household where medicine was taken for intestinal worms(PW)" ]
+  ] [
+     fhir:code [ fhir:v "y0Bh5msKopY" ] ;
+     fhir:display [ fhir:v "Number of Children who consumed breastmilk" ]
+  ] [
+     fhir:code [ fhir:v "xaQPSZ0PBvn" ] ;
+     fhir:display [ fhir:v "PW - Iron-Folic Acid (IFA) or Multiple Micronutrient Supplement (MMS)" ]
+  ] [
+     fhir:code [ fhir:v "V5lL8dIEkma" ] ;
+     fhir:display [ fhir:v "Number of Philhealth Members" ]
+  ] [
+     fhir:code [ fhir:v "E7a2wm4nV9G" ] ;
+     fhir:display [ fhir:v "Tetanus injection (PW)" ]
+  ] [
+     fhir:code [ fhir:v "uLFynJjHNBf" ] ;
+     fhir:display [ fhir:v "Number of pregnant who did not visit health facility for prenatal check-up - Maternal Care" ]
+  ] [
+     fhir:code [ fhir:v "Z9Oj6Ccyszf" ] ;
+     fhir:display [ fhir:v "HH with PPW" ]
+  ] [
+     fhir:code [ fhir:v "WHAzYFYUzRD" ] ;
+     fhir:display [ fhir:v "Convergent to household services" ]
+  ] [
+     fhir:code [ fhir:v "aIdk9BwVRsw" ] ;
+     fhir:display [ fhir:v "Source of Primary Drinking Water - Level 3" ]
+  ] [
+     fhir:code [ fhir:v "uI0fI20A4qs" ] ;
+     fhir:display [ fhir:v "Households" ]
+  ] [
+     fhir:code [ fhir:v "Qf5pnpi5q3J" ] ;
+     fhir:display [ fhir:v "Number of Eligible Children 6-23 months old" ]
+  ] [
+     fhir:code [ fhir:v "GMKq8tpfXwg" ] ;
+     fhir:display [ fhir:v "Number of non-convergent households" ]
+  ] [
+     fhir:code [ fhir:v "yWQwNXYc36f" ] ;
+     fhir:display [ fhir:v "Household does not have access to a safely managed drinking water source" ]
+  ] [
+     fhir:code [ fhir:v "STuVG1XHGmm" ] ;
+     fhir:display [ fhir:v "Number of household with access to alternative food source" ]
+  ] [
+     fhir:code [ fhir:v "kzzT4XOMZXM" ] ;
+     fhir:display [ fhir:v "Number of Children with MUAC status as 'Severe Acute Malnutrition (SAM)'" ]
+  ] [
+     fhir:code [ fhir:v "asWDgkKlG2r" ] ;
+     fhir:display [ fhir:v "Household with no Nutrition Security" ]
+  ] [
+     fhir:code [ fhir:v "eyEs4ubRnhJ" ] ;
+     fhir:display [ fhir:v "Number of Children with Stunting status as 'Normal'" ]
+  ] [
+     fhir:code [ fhir:v "KrYLnwlmznJ" ] ;
+     fhir:display [ fhir:v "Primary Water Source for Handwashing - Level 3" ]
+  ] [
+     fhir:code [ fhir:v "BC8ZOPIZaqV" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - Unconditional cash transfer" ]
+  ] [
+     fhir:code [ fhir:v "ZPTRpVUBjOp" ] ;
+     fhir:display [ fhir:v "Number of Children with height measured during OPT Plus" ]
+  ] [
+     fhir:code [ fhir:v "RanmiYVBHos" ] ;
+     fhir:display [ fhir:v "Household with Access to Sanitary Toilet - No" ]
+  ] [
+     fhir:code [ fhir:v "tXaSFxhYjIz" ] ;
+     fhir:display [ fhir:v "Number of women who did not take Iron-Folic or MMS - PPW" ]
+  ] [
+     fhir:code [ fhir:v "Wnpbp6DpzE2" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - MAIFP" ]
+  ] [
+     fhir:code [ fhir:v "CzSAtWT2o1u" ] ;
+     fhir:display [ fhir:v "Source of Primary Drinking Water - Not Sure" ]
+  ] [
+     fhir:code [ fhir:v "H6vjq4Wc7rQ" ] ;
+     fhir:display [ fhir:v "Number of women who received injection to prevent baby from tetanus while pregnant with the child - Maternal Care" ]
+  ] [
+     fhir:code [ fhir:v "pyeKP1dqzWi" ] ;
+     fhir:display [ fhir:v "Number of household with Wasted/Obese" ]
+  ] [
+     fhir:code [ fhir:v "C0ETaWN9KH3" ] ;
+     fhir:display [ fhir:v "SBC Session - Other sessions" ]
+  ] [
+     fhir:code [ fhir:v "oLTrwJEDOtt" ] ;
+     fhir:display [ fhir:v "HH with Parents / Caregivers attendance to SBC Session" ]
+  ] [
+     fhir:code [ fhir:v "mYcyLPIq6WH" ] ;
+     fhir:display [ fhir:v "Number of women who did not receive injection to prevent baby from tetanus while pregnant with the child" ]
+  ] [
+     fhir:code [ fhir:v "aw38urZMJhI" ] ;
+     fhir:display [ fhir:v "Number of Children who consumed eggs" ]
+  ] [
+     fhir:code [ fhir:v "DlDgg64JyYk" ] ;
+     fhir:display [ fhir:v "Source of Primary Drinking Water - Boiled Water" ]
+  ] [
+     fhir:code [ fhir:v "itbSGNrXU6N" ] ;
+     fhir:display [ fhir:v "Number of women who received injection to prevent baby from tetanus" ]
+  ] [
+     fhir:code [ fhir:v "tMnec4aBAxA" ] ;
+     fhir:display [ fhir:v "Number of household with availability of child minding/ Early learning service in community" ]
+  ] [
+     fhir:code [ fhir:v "sQ4qIkSI278" ] ;
+     fhir:display [ fhir:v "HH with PW" ]
+  ] [
+     fhir:code [ fhir:v "R5Wk3QjbCvI" ] ;
+     fhir:display [ fhir:v "HH with Facility Based Delivery" ]
+  ] [
+     fhir:code [ fhir:v "IIRnpYnjTKS" ] ;
+     fhir:display [ fhir:v "CH- got age-appropriate vaccine based on their age" ]
+  ] [
+     fhir:code [ fhir:v "SWUTyQIG7p4" ] ;
+     fhir:display [ fhir:v "Source of Primary Drinking Water - Level 2" ]
+  ] [
+     fhir:code [ fhir:v "FQdo73hw1b8" ] ;
+     fhir:display [ fhir:v "Prenatal check-up done (PW)" ]
+  ] [
+     fhir:code [ fhir:v "MaASM7AxfBI" ] ;
+     fhir:display [ fhir:v "Number of PWD members" ]
+  ] [
+     fhir:code [ fhir:v "PAd4c9qG3co" ] ;
+     fhir:display [ fhir:v "Deworming (PW)" ]
+  ] [
+     fhir:code [ fhir:v "dcvPuoevjBy" ] ;
+     fhir:display [ fhir:v "Number of household with child's health check-up done within 1 month of birth" ]
+  ] [
+     fhir:code [ fhir:v "qaHtUpS9kUs" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - Conditional cash transfer" ]
+  ] [
+     fhir:code [ fhir:v "jggZlcZhx4L" ] ;
+     fhir:display [ fhir:v "Primary Water Source for Handwashing - Level 1" ]
+  ] [
+     fhir:code [ fhir:v "jVaEW4hXBpy" ] ;
+     fhir:display [ fhir:v "Number of Eligible Women of Reproductive Age" ]
+  ] [
+     fhir:code [ fhir:v "h0VxIW48EIq" ] ;
+     fhir:display [ fhir:v "Number of Children who were given Vitamin A supplementation" ]
+  ] [
+     fhir:code [ fhir:v "zs7pUuC3M2D" ] ;
+     fhir:display [ fhir:v "Number of Women with no Post Natal care" ]
+  ] [
+     fhir:code [ fhir:v "HafY3WXNRhb" ] ;
+     fhir:display [ fhir:v "Household with Access to Sanitary Toilet - Yes, household level" ]
+  ] [
+     fhir:code [ fhir:v "yLz52SYho3I" ] ;
+     fhir:display [ fhir:v "Exclusive Breastfeeding/ Diet Diversity Score" ]
+  ] [
+     fhir:code [ fhir:v "zElKInr8FHB" ] ;
+     fhir:display [ fhir:v "SBC Session - Class or any support group session" ]
+  ] [
+     fhir:code [ fhir:v "IuSSX9mh0aq" ] ;
+     fhir:display [ fhir:v "Number of household with no availability of child minding/ Early learning service in community" ]
+  ] [
+     fhir:code [ fhir:v "Gqiy05nFdz6" ] ;
+     fhir:display [ fhir:v "Household with no access to improved toilet" ]
+  ] [
+     fhir:code [ fhir:v "NJdf9FrXn6f" ] ;
+     fhir:display [ fhir:v "Number of women who took Iron-Folic or MMS - Maternal Care" ]
+  ] [
+     fhir:code [ fhir:v "WIwOPHkXrib" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - Cash for work" ]
+  ] [
+     fhir:code [ fhir:v "TaMBTuifMAj" ] ;
+     fhir:display [ fhir:v "HH with eligible child" ]
+  ] [
+     fhir:code [ fhir:v "FUNpIngBpNa" ] ;
+     fhir:display [ fhir:v "Number of 4P households" ]
+  ] [
+     fhir:code [ fhir:v "LabBoNwNvL1" ] ;
+     fhir:display [ fhir:v "Primary Water Source for Handwashing - No Source" ]
+  ] [
+     fhir:code [ fhir:v "MEcIqV9DvI4" ] ;
+     fhir:display [ fhir:v "Household has access to a handwashing water source" ]
+  ] [
+     fhir:code [ fhir:v "IE8u8MnzpRH" ] ;
+     fhir:display [ fhir:v "Fully immunised children" ]
+  ] [
+     fhir:code [ fhir:v "RGmeOlU71Pu" ] ;
+     fhir:display [ fhir:v "HH PW Intake of Iron + Folic or  MMS" ]
+  ] [
+     fhir:code [ fhir:v "PNLSCkClGTt" ] ;
+     fhir:display [ fhir:v "Number of pregnant women who did not take Iron folic acid or multiple micronutrient" ]
+  ] [
+     fhir:code [ fhir:v "q7616TmWxcO" ] ;
+     fhir:display [ fhir:v "No Attendance to SBC Session on Health and Nutrition" ]
+  ] [
+     fhir:code [ fhir:v "XWPZmcodtrS" ] ;
+     fhir:display [ fhir:v "Households status of interview - Ongoing" ]
+  ] [
+     fhir:code [ fhir:v "InSjnD7KAX4" ] ;
+     fhir:display [ fhir:v "Number of Children (12-59 mos) who were given Vitamin A supplementation" ]
+  ] [
+     fhir:code [ fhir:v "tjQFc0lprR2" ] ;
+     fhir:display [ fhir:v "Weight and height not monitored" ]
+  ] [
+     fhir:code [ fhir:v "Q4nb6clRJ2D" ] ;
+     fhir:display [ fhir:v "Number of Eligible Children 12-59 months old" ]
+  ] [
+     fhir:code [ fhir:v "NLgMib0ZMmU" ] ;
+     fhir:display [ fhir:v "Iron folic acid taken (WRA)" ]
+  ] [
+     fhir:code [ fhir:v "sq2mEP217WE" ] ;
+     fhir:display [ fhir:v "Monitoring and Treatment for SAM/MAM/OB/OW" ]
+  ] [
+     fhir:code [ fhir:v "igh7g7j3pwk" ] ;
+     fhir:display [ fhir:v "Number of Eligible Children 12-23 months old" ]
+  ] [
+     fhir:code [ fhir:v "jovTdeirrQ4" ] ;
+     fhir:display [ fhir:v "Household with Access to Sanitary Toilet - Yes, communal level" ]
+  ] [
+     fhir:code [ fhir:v "vqpuYAU0z0P" ] ;
+     fhir:display [ fhir:v "Household members registered (female)" ]
+  ] [
+     fhir:code [ fhir:v "BwOqIBnbsaf" ] ;
+     fhir:display [ fhir:v "Number of women who did not receive injection to prevent baby from tetanus while pregnant with the child - Maternal Care" ]
+  ] [
+     fhir:code [ fhir:v "jnEqLOWSf81" ] ;
+     fhir:display [ fhir:v "Household with Nutrition security" ]
+  ] [
+     fhir:code [ fhir:v "FgCkVE7Hs4j" ] ;
+     fhir:display [ fhir:v "Number of Eligible Children 24-59 months old" ]
+  ] [
+     fhir:code [ fhir:v "U6EUnlIO3dy" ] ;
+     fhir:display [ fhir:v "Number of Eligible Post Partum Woman (PPW)" ]
+  ] [
+     fhir:code [ fhir:v "MXPdlTreuKD" ] ;
+     fhir:display [ fhir:v "Number of women who received injection to prevent baby from tetanus while pregnant with the child" ]
+  ] [
+     fhir:code [ fhir:v "ok8a4Keduff" ] ;
+     fhir:display [ fhir:v "Households eating nutritious and balanced food - 3 or more" ]
+  ] [
+     fhir:code [ fhir:v "FUDCZ3U4LKm" ] ;
+     fhir:display [ fhir:v "Source of Primary Drinking Water - Level 1" ]
+  ] [
+     fhir:code [ fhir:v "lfNPhrLU5sN" ] ;
+     fhir:display [ fhir:v "Number of women who took medicine for intestinal worms while pregnant with the child- Maternal Care" ]
+  ] [
+     fhir:code [ fhir:v "sS7ZFYugnOP" ] ;
+     fhir:display [ fhir:v "Number of Children who were not referred to any health facility for treatment or counselling" ]
+  ] [
+     fhir:code [ fhir:v "A6pbG78rUOH" ] ;
+     fhir:display [ fhir:v "Number of Children (6-11 mos) who were given Vitamin A supplementation" ]
+  ] [
+     fhir:code [ fhir:v "LoWWN57HFaY" ] ;
+     fhir:display [ fhir:v "Number of Children with wasting status as 'Moderately Wasted'" ]
+  ] [
+     fhir:code [ fhir:v "EL3QggaFqIw" ] ;
+     fhir:display [ fhir:v "HH with PPW-PW-CHILD" ]
+  ] [
+     fhir:code [ fhir:v "HUSDXNHQmWZ" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - PAG-ABOT program" ]
+  ] [
+     fhir:code [ fhir:v "ROauMXk5wp2" ] ;
+     fhir:display [ fhir:v "Number of Eligible Children 6-59 months old" ]
+  ] [
+     fhir:code [ fhir:v "sUM6Nc0i2Hc" ] ;
+     fhir:display [ fhir:v "Growth Monitoring" ]
+  ] [
+     fhir:code [ fhir:v "fRnxHUjFVr0" ] ;
+     fhir:display [ fhir:v "Households eating nutritious and balanced food - 1 - 2 times" ]
+  ] [
+     fhir:code [ fhir:v "QEyP8sYC4rj" ] ;
+     fhir:display [ fhir:v "Number of Children who consumed flesh foods" ]
+  ] [
+     fhir:code [ fhir:v "uQVEYxt13Bc" ] ;
+     fhir:display [ fhir:v "Household members registered" ]
+  ] [
+     fhir:code [ fhir:v "igpP7Kvo1hA" ] ;
+     fhir:display [ fhir:v "Parents / Caregivers for <5 y/o" ]
+  ] [
+     fhir:code [ fhir:v "fp20e7bdRF3" ] ;
+     fhir:display [ fhir:v "Iron folic acid taken (PW)" ]
+  ] [
+     fhir:code [ fhir:v "ZPjNn7MjhOK" ] ;
+     fhir:display [ fhir:v "Number of women who gave birth in the health facility" ]
+  ] [
+     fhir:code [ fhir:v "nW4xAUAiNtP" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - LGU social assistance" ]
+  ] [
+     fhir:code [ fhir:v "hKsm6EdKGU6" ] ;
+     fhir:display [ fhir:v "Primary Water Source for Handwashing - Water Refilling Station" ]
+  ] [
+     fhir:code [ fhir:v "NPm1lUlM5Xo" ] ;
+     fhir:display [ fhir:v "Follow-up Growth Monitoring done" ]
+  ] [
+     fhir:code [ fhir:v "E2ejqYaH8rC" ] ;
+     fhir:display [ fhir:v "CH- consumed Vitamin A rich fruits and vegetables" ]
+  ] [
+     fhir:code [ fhir:v "lemgvBog5dW" ] ;
+     fhir:display [ fhir:v "Number of household who received medical and social assistance from government programs" ]
+  ] [
+     fhir:code [ fhir:v "dRYfrkFVz5Z" ] ;
+     fhir:display [ fhir:v "Number of Eligible Children less than 1 month old" ]
+  ] [
+     fhir:code [ fhir:v "uAuixnre6cD" ] ;
+     fhir:display [ fhir:v "Min Accomplishment per Mun per Region" ]
+  ] [
+     fhir:code [ fhir:v "tbH90pxjEsN" ] ;
+     fhir:display [ fhir:v "Attendance to SBC Session on Health and Nutrition" ]
+  ] [
+     fhir:code [ fhir:v "muEMox6EQ4W" ] ;
+     fhir:display [ fhir:v "SBC Session - Idol ko si tatay" ]
+  ] [
+     fhir:code [ fhir:v "bxDRN7VZA7R" ] ;
+     fhir:display [ fhir:v "Households status of interview - Refused" ]
+  ] [
+     fhir:code [ fhir:v "le1ATywwCVG" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - AYUDA" ]
+  ] [
+     fhir:code [ fhir:v "oui7wEa1HIP" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - Walang gutom" ]
+  ] [
+     fhir:code [ fhir:v "ueYsxCTqWnr" ] ;
+     fhir:display [ fhir:v "Number of Children who consumed legumes" ]
+  ] [
+     fhir:code [ fhir:v "FiyUJYLtorM" ] ;
+     fhir:display [ fhir:v "Prenatal visits done - PW" ]
+  ] [
+     fhir:code [ fhir:v "Bi9dHOp7mrx" ] ;
+     fhir:display [ fhir:v "Age Appropriate Immunization" ]
+  ] [
+     fhir:code [ fhir:v "lnyM4xlY3jh" ] ;
+     fhir:display [ fhir:v "CH- were referred to any health facility for treatment or counselling" ]
+  ] [
+     fhir:code [ fhir:v "KPCwm9Q4ywn" ] ;
+     fhir:display [ fhir:v "SBC Session - Idol ko si nanay" ]
+  ] [
+     fhir:code [ fhir:v "XNvIu1JKLvs" ] ;
+     fhir:display [ fhir:v "Primary Water Source for Handwashing - Not Sure" ]
+  ] [
+     fhir:code [ fhir:v "C6eAZ6NOHjl" ] ;
+     fhir:display [ fhir:v "PW - Attendance to any health facility for prenatal check-up" ]
+  ] [
+     fhir:code [ fhir:v "OreaNPfrrLs" ] ;
+     fhir:display [ fhir:v "Vitamin A Supplementation" ]
+  ] [
+     fhir:code [ fhir:v "ohWphabXLPr" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - LGU medical program" ]
+  ] [
+     fhir:code [ fhir:v "eQFJ21tUhIQ" ] ;
+     fhir:display [ fhir:v "Number of women who did not take medicine for intestinal worms" ]
+  ] [
+     fhir:code [ fhir:v "rBOtPKPFkia" ] ;
+     fhir:display [ fhir:v "PW - Deworming Tablets" ]
+  ] [
+     fhir:code [ fhir:v "oTiXzLzaS4z" ] ;
+     fhir:display [ fhir:v "Number of PWD households" ]
+  ] [
+     fhir:code [ fhir:v "za65ic8DpWZ" ] ;
+     fhir:display [ fhir:v "Number of household with consultation on day 3 after delivery" ]
+  ] [
+     fhir:code [ fhir:v "WuxI941cBtx" ] ;
+     fhir:display [ fhir:v "Number of IP households" ]
+  ] [
+     fhir:code [ fhir:v "LgNQU7bG8vH" ] ;
+     fhir:display [ fhir:v "Stunting/ Severely Stunted Child" ]
+  ] [
+     fhir:code [ fhir:v "ej390KY51fq" ] ;
+     fhir:display [ fhir:v "Number of women who visited health facility for prenatal check-up - Maternal Care" ]
+  ] [
+     fhir:code [ fhir:v "nIQuIXXCK0i" ] ;
+     fhir:display [ fhir:v "Source of Primary Drinking Water -Water refilling station" ]
+  ] [
+     fhir:code [ fhir:v "so7c3yzGlc1" ] ;
+     fhir:display [ fhir:v "H/LFA Status of Children - Normal" ]
+  ] [
+     fhir:code [ fhir:v "gw3cgbs2B2c" ] ;
+     fhir:display [ fhir:v "Government Assistance/Programs - TUPAD" ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

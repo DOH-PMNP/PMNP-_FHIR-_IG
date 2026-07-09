@@ -1,0 +1,29 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "yes-no-i-don-t-know-vs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet yes-no-i-don-t-know-vs</b></p><a name=\"yes-no-i-don-t-know-vs\"> </a><a name=\"hcyes-no-i-don-t-know-vs\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-yes-no-i-don-t-know-cs.html\"><code>https://pmnpis.org.ph/fhir/survey/CodeSystem/yes-no-i-don-t-know-cs</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.1.0</span></li></ul></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/yes-no-i-don-t-know-vs",
+  "version" : "0.1.0",
+  "name" : "YesNoIDonTKnowVS",
+  "title" : "Yes/No/I don't know ValueSet",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "Permitted answers for Yes/No/I don't know using DHIS2 option UIDs as codes.",
+  "compose" : {
+    "include" : [{
+      "system" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/yes-no-i-don-t-know-cs"
+    }]
+  }
+}

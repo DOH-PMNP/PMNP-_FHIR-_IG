@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Organization xmlns="http://hl7.org/fhir">
+  <id value="OrganizationPMNPOUpw7BBOy1vjp"/>
+  <meta>
+    <profile value="https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Organization OrganizationPMNPOUpw7BBOy1vjp</b></p><a name="OrganizationPMNPOUpw7BBOy1vjp"> </a><a name="hcOrganizationPMNPOUpw7BBOy1vjp"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-dhis2-organization.html">DHIS2 Organization</a></p></div><p><b>identifier</b>: Resource identifier/pw7BBOy1vjp, Organization identifier/0506210000</p><p><b>active</b>: true</p><p><b>type</b>: <span title="Codes:{https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level municipality}">Municipality/City</span></p><p><b>name</b>: Juban</p><p><b>partOf</b>: <a href="Organization-OrganizationPMNPOUKWSDWUIFNPL.html">Organization Sorsogon</a></p></div>
+  </text>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="RI"/>
+      </coding>
+    </type>
+    <system value="urn:dhis2:organisation-unit"/>
+    <value value="pw7BBOy1vjp"/>
+  </identifier>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="XX"/>
+      </coding>
+    </type>
+    <system value="urn:dhis2:organisation-unit-code"/>
+    <value value="0506210000"/>
+  </identifier>
+  <active value="true"/>
+  <type>
+    <coding>
+      <system value="https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level"/>
+      <code value="municipality"/>
+      <display value="Municipality/City"/>
+    </coding>
+  </type>
+  <name value="Juban"/>
+  <partOf>
+    <reference value="Organization/OrganizationPMNPOUKWSDWUIFNPL"/>
+  </partOf>
+</Organization>

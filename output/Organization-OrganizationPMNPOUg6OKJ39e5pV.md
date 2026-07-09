@@ -1,0 +1,66 @@
+# Organization - Region IV-A (Calabarzon) - PMNP FHIR Implementation Guide v0.1.0
+
+* [**Table of Contents**](toc.md)
+* [**Artifacts Summary**](artifacts.md)
+* **Organization - Region IV-A (Calabarzon)**
+
+## Example Organization: Organization - Region IV-A (Calabarzon)
+
+Profile: [DHIS2 Organization](StructureDefinition-dhis2-organization.md)
+
+**identifier**: Resource identifier/g6OKJ39e5pV, Organization identifier/0400000000
+
+**active**: true
+
+**type**: Region
+
+**name**: Region IV-A (Calabarzon)
+
+**partOf**: [Organization Philippines](Organization-OrganizationPMNPOUDcGhhRsspFX.md)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Organization",
+  "id" : "OrganizationPMNPOUg6OKJ39e5pV",
+  "meta" : {
+    "profile" : ["https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization"]
+  },
+  "identifier" : [{
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "RI"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit",
+    "value" : "g6OKJ39e5pV"
+  },
+  {
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "XX"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit-code",
+    "value" : "0400000000"
+  }],
+  "active" : true,
+  "type" : [{
+    "coding" : [{
+      "system" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level",
+      "code" : "region",
+      "display" : "Region"
+    }]
+  }],
+  "name" : "Region IV-A (Calabarzon)",
+  "partOf" : {
+    "reference" : "Organization/OrganizationPMNPOUDcGhhRsspFX"
+  }
+}
+
+```

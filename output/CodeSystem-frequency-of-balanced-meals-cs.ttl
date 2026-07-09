@@ -1,0 +1,53 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-balanced-meals-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "frequency-of-balanced-meals-cs"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem frequency-of-balanced-meals-cs</b></p><a name=\"frequency-of-balanced-meals-cs\"> </a><a name=\"hcfrequency-of-balanced-meals-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-balanced-meals-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">wVBvwyebT3q<a name=\"frequency-of-balanced-meals-cs-wVBvwyebT3q\"> </a></td><td>0 times a day</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style=\"white-space:nowrap\">OtGRuvdGWDI<a name=\"frequency-of-balanced-meals-cs-OtGRuvdGWDI\"> </a></td><td>1-2 times a day</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style=\"white-space:nowrap\">n2uzMN6EPQ5<a name=\"frequency-of-balanced-meals-cs-n2uzMN6EPQ5\"> </a></td><td>3 or more times a day</td><td>Original DHIS2 option code: 3.</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-balanced-meals-cs"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-balanced-meals-cs>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "FrequencyOfBalancedMealsCS"] ; # 
+  fhir:title [ fhir:v "Frequency of balanced meals CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "DHIS2 option values for Frequency of balanced meals. Option UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "3"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "wVBvwyebT3q" ] ;
+     fhir:display [ fhir:v "0 times a day" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 1." ]
+  ] [
+     fhir:code [ fhir:v "OtGRuvdGWDI" ] ;
+     fhir:display [ fhir:v "1-2 times a day" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 2." ]
+  ] [
+     fhir:code [ fhir:v "n2uzMN6EPQ5" ] ;
+     fhir:display [ fhir:v "3 or more times a day" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 3." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

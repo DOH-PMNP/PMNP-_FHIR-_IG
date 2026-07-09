@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="pregnancy-status-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem pregnancy-status-cs</b></p><a name="pregnancy-status-cs"> </a><a name="hcpregnancy-status-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/pregnancy-status-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">koC348UXM0a<a name="pregnancy-status-cs-koC348UXM0a"> </a></td><td>Yes</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style="white-space:nowrap">KOm3nq8aYw7<a name="pregnancy-status-cs-KOm3nq8aYw7"> </a></td><td>No</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style="white-space:nowrap">zOhrlt0F60n<a name="pregnancy-status-cs-zOhrlt0F60n"> </a></td><td>I don't know</td><td>Original DHIS2 option code: 3.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/pregnancy-status-cs"/>
+  <version value="0.1.0"/>
+  <name value="PregnancyStatusCS"/>
+  <title value="Pregnancy status CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Pregnancy status. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="3"/>
+  <concept>
+    <code value="koC348UXM0a"/>
+    <display value="Yes"/>
+    <definition value="Original DHIS2 option code: 1."/>
+  </concept>
+  <concept>
+    <code value="KOm3nq8aYw7"/>
+    <display value="No"/>
+    <definition value="Original DHIS2 option code: 2."/>
+  </concept>
+  <concept>
+    <code value="zOhrlt0F60n"/>
+    <display value="I don't know"/>
+    <definition value="Original DHIS2 option code: 3."/>
+  </concept>
+</CodeSystem>

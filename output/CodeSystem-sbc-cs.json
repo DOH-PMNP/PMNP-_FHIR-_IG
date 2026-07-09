@@ -1,0 +1,52 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "sbc-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem sbc-cs</b></p><a name=\"sbc-cs\"> </a><a name=\"hcsbc-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/sbc-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">z3dfqeTDSdS<a name=\"sbc-cs-z3dfqeTDSdS\"> </a></td><td>5 - Strongly Agree</td><td>Original DHIS2 option code: 5.</td></tr><tr><td style=\"white-space:nowrap\">rfJVbkYLlIy<a name=\"sbc-cs-rfJVbkYLlIy\"> </a></td><td> 4 - Agree</td><td>Original DHIS2 option code: 4.</td></tr><tr><td style=\"white-space:nowrap\">QbWeDavv8Ce<a name=\"sbc-cs-QbWeDavv8Ce\"> </a></td><td>3 - Neutral</td><td>Original DHIS2 option code: 3.</td></tr><tr><td style=\"white-space:nowrap\">o2Z2YnINqow<a name=\"sbc-cs-o2Z2YnINqow\"> </a></td><td>2 - Disagree</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style=\"white-space:nowrap\">bNF2qbxDoN7<a name=\"sbc-cs-bNF2qbxDoN7\"> </a></td><td>1 - Strongly Disagree</td><td>Original DHIS2 option code: 1.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/sbc-cs",
+  "version" : "0.1.0",
+  "name" : "SBCCS",
+  "title" : "SBC CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for SBC. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 5,
+  "concept" : [{
+    "code" : "z3dfqeTDSdS",
+    "display" : "5 - Strongly Agree",
+    "definition" : "Original DHIS2 option code: 5."
+  },
+  {
+    "code" : "rfJVbkYLlIy",
+    "display" : " 4 - Agree",
+    "definition" : "Original DHIS2 option code: 4."
+  },
+  {
+    "code" : "QbWeDavv8Ce",
+    "display" : "3 - Neutral",
+    "definition" : "Original DHIS2 option code: 3."
+  },
+  {
+    "code" : "o2Z2YnINqow",
+    "display" : "2 - Disagree",
+    "definition" : "Original DHIS2 option code: 2."
+  },
+  {
+    "code" : "bNF2qbxDoN7",
+    "display" : "1 - Strongly Disagree",
+    "definition" : "Original DHIS2 option code: 1."
+  }]
+}

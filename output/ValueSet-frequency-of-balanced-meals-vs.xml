@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="frequency-of-balanced-meals-vs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet frequency-of-balanced-meals-vs</b></p><a name="frequency-of-balanced-meals-vs"> </a><a name="hcfrequency-of-balanced-meals-vs"> </a><ul><li>Include all codes defined in <a href="CodeSystem-frequency-of-balanced-meals-cs.html"><code>https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-balanced-meals-cs</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span></li></ul></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/ValueSet/frequency-of-balanced-meals-vs"/>
+  <version value="0.1.0"/>
+  <name value="FrequencyOfBalancedMealsVS"/>
+  <title value="Frequency of balanced meals ValueSet"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="Permitted answers for Frequency of balanced meals using DHIS2 option UIDs as codes."/>
+  <compose>
+    <include>
+      <system value="https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-balanced-meals-cs"/>
+    </include>
+  </compose>
+</ValueSet>

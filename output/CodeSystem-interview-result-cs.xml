@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="interview-result-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem interview-result-cs</b></p><a name="interview-result-cs"> </a><a name="hcinterview-result-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/interview-result-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">NWHMrXNRsLp<a name="interview-result-cs-NWHMrXNRsLp"> </a></td><td>Completed</td><td>Original DHIS2 option code: Completed.</td></tr><tr><td style="white-space:nowrap">u0ISHDrEXeE<a name="interview-result-cs-u0ISHDrEXeE"> </a></td><td>Not at home</td><td>Original DHIS2 option code: Not at home.</td></tr><tr><td style="white-space:nowrap">RavKKWPGdPz<a name="interview-result-cs-RavKKWPGdPz"> </a></td><td>Postponed</td><td>Original DHIS2 option code: Postponed.</td></tr><tr><td style="white-space:nowrap">hmbixoybCV3<a name="interview-result-cs-hmbixoybCV3"> </a></td><td>Refused</td><td>Original DHIS2 option code: Refused.</td></tr><tr><td style="white-space:nowrap">EOGfMFqcyZn<a name="interview-result-cs-EOGfMFqcyZn"> </a></td><td>Partially Completed</td><td>Original DHIS2 option code: Partially Completed.</td></tr><tr><td style="white-space:nowrap">gUULSYEXYRR<a name="interview-result-cs-gUULSYEXYRR"> </a></td><td>Others</td><td>Original DHIS2 option code: Others.</td></tr><tr><td style="white-space:nowrap">sMtrO5kBYC9<a name="interview-result-cs-sMtrO5kBYC9"> </a></td><td>Needs updates</td><td>Original DHIS2 option code: Needs_updates.</td></tr><tr><td style="white-space:nowrap">iTTfXGkBXv0<a name="interview-result-cs-iTTfXGkBXv0"> </a></td><td>Non-Eligible</td><td>Original DHIS2 option code: Non-Eligible.</td></tr><tr><td style="white-space:nowrap">yliNQe1o5Yz<a name="interview-result-cs-yliNQe1o5Yz"> </a></td><td>Migrated</td><td>Original DHIS2 option code: Migrated.</td></tr><tr><td style="white-space:nowrap">w4ZCsFq9CgA<a name="interview-result-cs-w4ZCsFq9CgA"> </a></td><td>Duplicate</td><td>Original DHIS2 option code: Duplicate.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/interview-result-cs"/>
+  <version value="0.1.0"/>
+  <name value="InterviewResultCS"/>
+  <title value="Interview Result CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Interview Result. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="10"/>
+  <concept>
+    <code value="NWHMrXNRsLp"/>
+    <display value="Completed"/>
+    <definition value="Original DHIS2 option code: Completed."/>
+  </concept>
+  <concept>
+    <code value="u0ISHDrEXeE"/>
+    <display value="Not at home"/>
+    <definition value="Original DHIS2 option code: Not at home."/>
+  </concept>
+  <concept>
+    <code value="RavKKWPGdPz"/>
+    <display value="Postponed"/>
+    <definition value="Original DHIS2 option code: Postponed."/>
+  </concept>
+  <concept>
+    <code value="hmbixoybCV3"/>
+    <display value="Refused"/>
+    <definition value="Original DHIS2 option code: Refused."/>
+  </concept>
+  <concept>
+    <code value="EOGfMFqcyZn"/>
+    <display value="Partially Completed"/>
+    <definition value="Original DHIS2 option code: Partially Completed."/>
+  </concept>
+  <concept>
+    <code value="gUULSYEXYRR"/>
+    <display value="Others"/>
+    <definition value="Original DHIS2 option code: Others."/>
+  </concept>
+  <concept>
+    <code value="sMtrO5kBYC9"/>
+    <display value="Needs updates"/>
+    <definition value="Original DHIS2 option code: Needs_updates."/>
+  </concept>
+  <concept>
+    <code value="iTTfXGkBXv0"/>
+    <display value="Non-Eligible"/>
+    <definition value="Original DHIS2 option code: Non-Eligible."/>
+  </concept>
+  <concept>
+    <code value="yliNQe1o5Yz"/>
+    <display value="Migrated"/>
+    <definition value="Original DHIS2 option code: Migrated."/>
+  </concept>
+  <concept>
+    <code value="w4ZCsFq9CgA"/>
+    <display value="Duplicate"/>
+    <definition value="Original DHIS2 option code: Duplicate."/>
+  </concept>
+</CodeSystem>

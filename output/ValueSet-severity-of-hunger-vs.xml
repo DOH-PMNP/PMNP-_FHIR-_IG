@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="severity-of-hunger-vs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet severity-of-hunger-vs</b></p><a name="severity-of-hunger-vs"> </a><a name="hcseverity-of-hunger-vs"> </a><ul><li>Include all codes defined in <a href="CodeSystem-severity-of-hunger-cs.html"><code>https://pmnpis.org.ph/fhir/survey/CodeSystem/severity-of-hunger-cs</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span></li></ul></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/ValueSet/severity-of-hunger-vs"/>
+  <version value="0.1.0"/>
+  <name value="SeverityOfHungerVS"/>
+  <title value="Severity of hunger ValueSet"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="Permitted answers for Severity of hunger using DHIS2 option UIDs as codes."/>
+  <compose>
+    <include>
+      <system value="https://pmnpis.org.ph/fhir/survey/CodeSystem/severity-of-hunger-cs"/>
+    </include>
+  </compose>
+</ValueSet>

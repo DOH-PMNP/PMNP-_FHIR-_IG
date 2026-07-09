@@ -1,0 +1,426 @@
+{
+  "codeSystems" : [{
+    "url" : "http://hl7.org/fhir/ValueSet/administrative-gender",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "AdministrativeGender",
+    "title" : "AdministrativeGender",
+    "description" : "The gender of a person used for administrative purposes.",
+    "systems" : ["http://hl7.org/fhir/administrative-gender"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1"],
+    "uses" : {
+    },
+    "StructureDefinition-pmnp-household-member.html" : "PMNP Household Member"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/identifier-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "Identifier Type Codes",
+    "title" : "IdentifierType",
+    "description" : "A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0203"],
+    "oids" : ["2.16.840.1.113883.4.642.3.45"],
+    "sources" : ["2.16.840.1.113883.4.642.3.45"],
+    "uses" : {
+    },
+    "StructureDefinition-dhis2-organization.html" : "DHIS2 Organization"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/access-to-a-sanitary-toilet-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccessToASanitaryToiletVS",
+    "title" : "Access to a sanitary toilet ValueSet",
+    "description" : "Permitted answers for Access to a sanitary toilet using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/access-to-a-sanitary-toilet-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/approval-status-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ApprovalStatusVS",
+    "title" : "Approval status ValueSet",
+    "description" : "Permitted answers for Approval status using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/approval-status-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-scorecard-survey-questionnaire.html" : "Scorecard survey Questionnaire",
+    "Questionnaire-household-3-interview-result-questionnaire.html" : "3 - Interview result Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/average-number-of-meals-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AverageNumberOfMealsVS",
+    "title" : "Average number of meals ValueSet",
+    "description" : "Permitted answers for Average number of meals using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/average-number-of-meals-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/dhis2-org-unit-level",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "DHIS2OrgUnitLevelVS",
+    "title" : "DHIS2 Organisation Unit Level",
+    "description" : "Allowed PMNP DHIS2 organisation unit hierarchy levels.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level"],
+    "uses" : {
+    },
+    "StructureDefinition-dhis2-organization.html" : "DHIS2 Organization"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/extension-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ExtensionVS",
+    "title" : "Extension ValueSet",
+    "description" : "Permitted answers for Extension using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/extension-cs"],
+    "uses" : {
+    },
+    "StructureDefinition-household-member-name-suffix-code.html" : "Household Member Name Suffix Code"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/food-group-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "FoodGroupVS",
+    "title" : "Food group ValueSet",
+    "description" : "Permitted answers for Food group using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/food-group-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-scorecard-survey-questionnaire.html" : "Scorecard survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/frequency-of-balanced-meals-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "FrequencyOfBalancedMealsVS",
+    "title" : "Frequency of balanced meals ValueSet",
+    "description" : "Permitted answers for Frequency of balanced meals using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-balanced-meals-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/frequency-of-occurrence-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "FrequencyOfOccurrenceVS",
+    "title" : "frequency of occurrence ValueSet",
+    "description" : "Permitted answers for frequency of occurrence using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-occurrence-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/gender-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "GenderVS",
+    "title" : "Gender ValueSet",
+    "description" : "Permitted answers for Gender using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/gender-cs"]
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/government-programs-for-medical-or-social-assistance-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "GovernmentProgramsForMedicalOrSocialAssistanceVS",
+    "title" : "Government programs for medical or social assistance ValueSet",
+    "description" : "Permitted answers for Government programs for medical or social assistance using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/government-programs-for-medical-or-social-assistance-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/height-for-age-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "HeightForAgeVS",
+    "title" : "Height for age ValueSet",
+    "description" : "Permitted answers for Height for age using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/height-for-age-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-scorecard-survey-questionnaire.html" : "Scorecard survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/hh-update-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "HHUpdateVS",
+    "title" : "HH Update ValueSet",
+    "description" : "Permitted answers for HH Update using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/hh-update-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-scorecard-survey-questionnaire.html" : "Scorecard survey Questionnaire",
+    "Questionnaire-household-1-interview-details-questionnaire.html" : "1 - Interview details Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/household-member-status-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "HouseholdMemberStatusVS",
+    "title" : "Household Member Status ValueSet",
+    "description" : "Permitted answers for Household Member Status using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/household-member-status-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-demographic-details-questionnaire.html" : "Demographic details Questionnaire",
+    "StructureDefinition-household-member-attr-ltrtlnwualg.html" : "Household Member Attribute Household Member Status"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/household-status-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "HouseholdStatusVS",
+    "title" : "Household Status ValueSet",
+    "description" : "Permitted answers for Household Status using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/household-status-cs"],
+    "uses" : {
+    },
+    "StructureDefinition-household-attr-cnqaoqva9s2.html" : "Household Attribute HH status",
+    "Questionnaire-household-1-interview-details-questionnaire.html" : "1 - Interview details Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/interview-result-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "InterviewResultVS",
+    "title" : "Interview Result ValueSet",
+    "description" : "Permitted answers for Interview Result using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/interview-result-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-scorecard-survey-questionnaire.html" : "Scorecard survey Questionnaire",
+    "Questionnaire-household-3-interview-result-questionnaire.html" : "3 - Interview result Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/ip-group-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "IPGroupVS",
+    "title" : "IP Group ValueSet",
+    "description" : "Permitted answers for IP Group using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/ip-group-cs"],
+    "uses" : {
+    },
+    "StructureDefinition-household-member-attr-g276qf2fxhi.html" : "Household Member Attribute Name of IP group (Ethnicity)"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/menstrual-history-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "MenstrualHistoryVS",
+    "title" : "Menstrual History ValueSet",
+    "description" : "Permitted answers for Menstrual History using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/menstrual-history-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-demographic-details-questionnaire.html" : "Demographic details Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/muac-findings-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "MUACFindingsVS",
+    "title" : "MUAC findings ValueSet",
+    "description" : "Permitted answers for MUAC findings using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/muac-findings-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-scorecard-survey-questionnaire.html" : "Scorecard survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/pregnancy-status-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "PregnancyStatusVS",
+    "title" : "Pregnancy status ValueSet",
+    "description" : "Permitted answers for Pregnancy status using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/pregnancy-status-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-demographic-details-questionnaire.html" : "Demographic details Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/primary-source-of-drinking-water-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "PrimarySourceOfDrinkingWaterVS",
+    "title" : "Primary source of drinking water ValueSet",
+    "description" : "Permitted answers for Primary source of drinking water using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/primary-source-of-drinking-water-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/primary-source-of-water-for-handwashing-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "PrimarySourceOfWaterForHandwashingVS",
+    "title" : "Primary source of water for handwashing ValueSet",
+    "description" : "Permitted answers for Primary source of water for handwashing using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/primary-source-of-water-for-handwashing-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/regions-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "RegionsVS",
+    "title" : "Regions ValueSet",
+    "description" : "Permitted answers for Regions using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/regions-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-scorecard-survey-questionnaire.html" : "Scorecard survey Questionnaire",
+    "Questionnaire-household-member-demographic-details-questionnaire.html" : "Demographic details Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/relationship-with-hh-head-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "RelationshipWithHHHeadVS",
+    "title" : "Relationship with HH Head ValueSet",
+    "description" : "Permitted answers for Relationship with HH Head using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/relationship-with-hh-head-cs"],
+    "uses" : {
+    },
+    "StructureDefinition-pmnp-household-member.html" : "PMNP Household Member"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/sbc-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "SBCVS",
+    "title" : "SBC ValueSet",
+    "description" : "Permitted answers for SBC using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/sbc-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/severity-of-hunger-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "SeverityOfHungerVS",
+    "title" : "Severity of hunger ValueSet",
+    "description" : "Permitted answers for Severity of hunger using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/severity-of-hunger-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/social-and-behaviour-change-sbc-sessions-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "SocialAndBehaviourChangeSbcSessionsVS",
+    "title" : "Social and behaviour change (sbc) sessions ValueSet",
+    "description" : "Permitted answers for Social and behaviour change (sbc) sessions using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/social-and-behaviour-change-sbc-sessions-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/walking-distance-to-communal-areas-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "WalkingDistanceToCommunalAreasVS",
+    "title" : "Walking distance to communal areas ValueSet",
+    "description" : "Permitted answers for Walking distance to communal areas using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/walking-distance-to-communal-areas-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/weight-for-age-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "WeightForAgeVS",
+    "title" : "Weight for age ValueSet",
+    "description" : "Permitted answers for Weight for age using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-age-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-scorecard-survey-questionnaire.html" : "Scorecard survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/weight-for-height-status-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "WeightForHeightStatusVS",
+    "title" : "Weight for height status ValueSet",
+    "description" : "Permitted answers for Weight for height status using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-height-status-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-scorecard-survey-questionnaire.html" : "Scorecard survey Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/year-quarters-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "YearQuartersVS",
+    "title" : "Year Quarters ValueSet",
+    "description" : "Permitted answers for Year Quarters using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/year-quarters-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-scorecard-survey-questionnaire.html" : "Scorecard survey Questionnaire",
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire",
+    "Questionnaire-household-member-demographic-details-questionnaire.html" : "Demographic details Questionnaire",
+    "Questionnaire-household-3-interview-result-questionnaire.html" : "3 - Interview result Questionnaire",
+    "Questionnaire-household-1-interview-details-questionnaire.html" : "1 - Interview details Questionnaire"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/yes-no-i-don-t-know-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "YesNoIDonTKnowVS",
+    "title" : "Yes/No/I don't know ValueSet",
+    "description" : "Permitted answers for Yes/No/I don't know using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/yes-no-i-don-t-know-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire",
+    "StructureDefinition-household-member-attr-jjfcu1l7ll1.html" : "Household Member Attribute PHIC membership",
+    "StructureDefinition-household-member-attr-xwmjheddpgc.html" : "Household Member Attribute HHM - PWD membership",
+    "StructureDefinition-household-member-attr-oiovgqveyy9.html" : "Household Member Attribute IP Membership",
+    "StructureDefinition-household-member-attr-wxn2pulymoy.html" : "Household Member Attribute 4Ps Membership"
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/ValueSet/yes-no-na-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "YesNoNAVS",
+    "title" : "Yes/No/NA ValueSet",
+    "description" : "Permitted answers for Yes/No/NA using DHIS2 option UIDs as codes.",
+    "systems" : ["https://pmnpis.org.ph/fhir/survey/CodeSystem/yes-no-na-cs"],
+    "uses" : {
+    },
+    "Questionnaire-household-member-scorecard-survey-questionnaire.html" : "Scorecard survey Questionnaire",
+    "Questionnaire-household-2-general-survey-questionnaire.html" : "2 - General survey Questionnaire"
+  }]
+}

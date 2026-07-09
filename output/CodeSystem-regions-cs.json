@@ -1,0 +1,127 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "regions-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem regions-cs</b></p><a name=\"regions-cs\"> </a><a name=\"hcregions-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/regions-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">b82LEn1zzkA<a name=\"regions-cs-b82LEn1zzkA\"> </a></td><td>National Capital Region (NCR)</td><td>Original DHIS2 option code: National Capital Region (NCR).</td></tr><tr><td style=\"white-space:nowrap\">sCXr6uD6zhJ<a name=\"regions-cs-sCXr6uD6zhJ\"> </a></td><td>Cordillera Administrative Region (CAR)</td><td>Original DHIS2 option code: Cordillera Administrative Region (CAR).</td></tr><tr><td style=\"white-space:nowrap\">KfQMitTP9eu<a name=\"regions-cs-KfQMitTP9eu\"> </a></td><td>Region I (Ilocos Region)</td><td>Original DHIS2 option code: Region I (Ilocos Region).</td></tr><tr><td style=\"white-space:nowrap\">dSBMZfNyhxZ<a name=\"regions-cs-dSBMZfNyhxZ\"> </a></td><td>Region II (Cagayan Valley)</td><td>Original DHIS2 option code: Region II (Cagayan Valley).</td></tr><tr><td style=\"white-space:nowrap\">heEe5T3py3B<a name=\"regions-cs-heEe5T3py3B\"> </a></td><td>Region III (Central Luzon)</td><td>Original DHIS2 option code: Region III (Central Luzon).</td></tr><tr><td style=\"white-space:nowrap\">CnXw2zp9weK<a name=\"regions-cs-CnXw2zp9weK\"> </a></td><td>Region IV-A (Calabarzon)</td><td>Original DHIS2 option code: Region IV-A (Calabarzon).</td></tr><tr><td style=\"white-space:nowrap\">r6B4FNWAhMq<a name=\"regions-cs-r6B4FNWAhMq\"> </a></td><td>Region IV-B (Mimaropa)</td><td>Original DHIS2 option code: Region IV-B (Mimaropa).</td></tr><tr><td style=\"white-space:nowrap\">KeWmJKwauf9<a name=\"regions-cs-KeWmJKwauf9\"> </a></td><td>Region IX (Zamboanga Peninsula)</td><td>Original DHIS2 option code: Region IX (Zamboanga Peninsula).</td></tr><tr><td style=\"white-space:nowrap\">gGlJk5wc48y<a name=\"regions-cs-gGlJk5wc48y\"> </a></td><td>Region V (Bicol)</td><td>Original DHIS2 option code: Region V (Bicol).</td></tr><tr><td style=\"white-space:nowrap\">kXnORnsznJG<a name=\"regions-cs-kXnORnsznJG\"> </a></td><td>Region VI (Western Visayas)</td><td>Original DHIS2 option code: Region VI (Western Visayas).</td></tr><tr><td style=\"white-space:nowrap\">uGOEB1uEI3u<a name=\"regions-cs-uGOEB1uEI3u\"> </a></td><td>Negros Island Region (NIR)</td><td>Original DHIS2 option code: Negros Island Region (NIR).</td></tr><tr><td style=\"white-space:nowrap\">uPNdmK15KKG<a name=\"regions-cs-uPNdmK15KKG\"> </a></td><td>Region VII (Central Visayas)</td><td>Original DHIS2 option code: Region VII (Central Visayas).</td></tr><tr><td style=\"white-space:nowrap\">GsKVYhwPXGG<a name=\"regions-cs-GsKVYhwPXGG\"> </a></td><td>Region VIII (Eastern Visayas)</td><td>Original DHIS2 option code: Region VIII (Eastern Visayas).</td></tr><tr><td style=\"white-space:nowrap\">e51NdmAODRc<a name=\"regions-cs-e51NdmAODRc\"> </a></td><td>Region X (Northern Mindanao)</td><td>Original DHIS2 option code: Region X (Northern Mindanao).</td></tr><tr><td style=\"white-space:nowrap\">GKRFuB2IDZ2<a name=\"regions-cs-GKRFuB2IDZ2\"> </a></td><td>Region XI (Davao Region)</td><td>Original DHIS2 option code: Region XI (Davao Region).</td></tr><tr><td style=\"white-space:nowrap\">c6m0oOOxAli<a name=\"regions-cs-c6m0oOOxAli\"> </a></td><td>Region XII (Soccsksargen)</td><td>Original DHIS2 option code: Region XII (Soccsksargen).</td></tr><tr><td style=\"white-space:nowrap\">chYQfGaXhSf<a name=\"regions-cs-chYQfGaXhSf\"> </a></td><td>Region XIII (Caraga)</td><td>Original DHIS2 option code: Region XIII (Caraga).</td></tr><tr><td style=\"white-space:nowrap\">dQJwXxAg02y<a name=\"regions-cs-dQJwXxAg02y\"> </a></td><td>Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)</td><td>Original DHIS2 option code: Bangsamoro Autonomous Region In Muslim Mindanao (BARMM).</td></tr><tr><td style=\"white-space:nowrap\">nDGZuI2f670<a name=\"regions-cs-nDGZuI2f670\"> </a></td><td>Overseas</td><td>Original DHIS2 option code: Overseas.</td></tr><tr><td style=\"white-space:nowrap\">wvgQ2kgzEyn<a name=\"regions-cs-wvgQ2kgzEyn\"> </a></td><td>Unknown</td><td>Original DHIS2 option code: Unknown.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/regions-cs",
+  "version" : "0.1.0",
+  "name" : "RegionsCS",
+  "title" : "Regions CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Regions. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 20,
+  "concept" : [{
+    "code" : "b82LEn1zzkA",
+    "display" : "National Capital Region (NCR)",
+    "definition" : "Original DHIS2 option code: National Capital Region (NCR)."
+  },
+  {
+    "code" : "sCXr6uD6zhJ",
+    "display" : "Cordillera Administrative Region (CAR)",
+    "definition" : "Original DHIS2 option code: Cordillera Administrative Region (CAR)."
+  },
+  {
+    "code" : "KfQMitTP9eu",
+    "display" : "Region I (Ilocos Region)",
+    "definition" : "Original DHIS2 option code: Region I (Ilocos Region)."
+  },
+  {
+    "code" : "dSBMZfNyhxZ",
+    "display" : "Region II (Cagayan Valley)",
+    "definition" : "Original DHIS2 option code: Region II (Cagayan Valley)."
+  },
+  {
+    "code" : "heEe5T3py3B",
+    "display" : "Region III (Central Luzon)",
+    "definition" : "Original DHIS2 option code: Region III (Central Luzon)."
+  },
+  {
+    "code" : "CnXw2zp9weK",
+    "display" : "Region IV-A (Calabarzon)",
+    "definition" : "Original DHIS2 option code: Region IV-A (Calabarzon)."
+  },
+  {
+    "code" : "r6B4FNWAhMq",
+    "display" : "Region IV-B (Mimaropa)",
+    "definition" : "Original DHIS2 option code: Region IV-B (Mimaropa)."
+  },
+  {
+    "code" : "KeWmJKwauf9",
+    "display" : "Region IX (Zamboanga Peninsula)",
+    "definition" : "Original DHIS2 option code: Region IX (Zamboanga Peninsula)."
+  },
+  {
+    "code" : "gGlJk5wc48y",
+    "display" : "Region V (Bicol)",
+    "definition" : "Original DHIS2 option code: Region V (Bicol)."
+  },
+  {
+    "code" : "kXnORnsznJG",
+    "display" : "Region VI (Western Visayas)",
+    "definition" : "Original DHIS2 option code: Region VI (Western Visayas)."
+  },
+  {
+    "code" : "uGOEB1uEI3u",
+    "display" : "Negros Island Region (NIR)",
+    "definition" : "Original DHIS2 option code: Negros Island Region (NIR)."
+  },
+  {
+    "code" : "uPNdmK15KKG",
+    "display" : "Region VII (Central Visayas)",
+    "definition" : "Original DHIS2 option code: Region VII (Central Visayas)."
+  },
+  {
+    "code" : "GsKVYhwPXGG",
+    "display" : "Region VIII (Eastern Visayas)",
+    "definition" : "Original DHIS2 option code: Region VIII (Eastern Visayas)."
+  },
+  {
+    "code" : "e51NdmAODRc",
+    "display" : "Region X (Northern Mindanao)",
+    "definition" : "Original DHIS2 option code: Region X (Northern Mindanao)."
+  },
+  {
+    "code" : "GKRFuB2IDZ2",
+    "display" : "Region XI (Davao Region)",
+    "definition" : "Original DHIS2 option code: Region XI (Davao Region)."
+  },
+  {
+    "code" : "c6m0oOOxAli",
+    "display" : "Region XII (Soccsksargen)",
+    "definition" : "Original DHIS2 option code: Region XII (Soccsksargen)."
+  },
+  {
+    "code" : "chYQfGaXhSf",
+    "display" : "Region XIII (Caraga)",
+    "definition" : "Original DHIS2 option code: Region XIII (Caraga)."
+  },
+  {
+    "code" : "dQJwXxAg02y",
+    "display" : "Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)",
+    "definition" : "Original DHIS2 option code: Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)."
+  },
+  {
+    "code" : "nDGZuI2f670",
+    "display" : "Overseas",
+    "definition" : "Original DHIS2 option code: Overseas."
+  },
+  {
+    "code" : "wvgQ2kgzEyn",
+    "display" : "Unknown",
+    "definition" : "Original DHIS2 option code: Unknown."
+  }]
+}

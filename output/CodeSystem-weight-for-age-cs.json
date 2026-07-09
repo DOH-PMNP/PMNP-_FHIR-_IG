@@ -1,0 +1,47 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "weight-for-age-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem weight-for-age-cs</b></p><a name=\"weight-for-age-cs\"> </a><a name=\"hcweight-for-age-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-age-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">kSjJTxEOVOf<a name=\"weight-for-age-cs-kSjJTxEOVOf\"> </a></td><td>Normal</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style=\"white-space:nowrap\">OGF8sGVSji4<a name=\"weight-for-age-cs-OGF8sGVSji4\"> </a></td><td>Moderately Underweight</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style=\"white-space:nowrap\">PL2DDD8xSzT<a name=\"weight-for-age-cs-PL2DDD8xSzT\"> </a></td><td>Severely Underweight</td><td>Original DHIS2 option code: 3.</td></tr><tr><td style=\"white-space:nowrap\">NMtnRvBwI2M<a name=\"weight-for-age-cs-NMtnRvBwI2M\"> </a></td><td>Overweight / Obese</td><td>Original DHIS2 option code: 4.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-age-cs",
+  "version" : "0.1.0",
+  "name" : "WeightForAgeCS",
+  "title" : "Weight for age CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Weight for age. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "kSjJTxEOVOf",
+    "display" : "Normal",
+    "definition" : "Original DHIS2 option code: 1."
+  },
+  {
+    "code" : "OGF8sGVSji4",
+    "display" : "Moderately Underweight",
+    "definition" : "Original DHIS2 option code: 2."
+  },
+  {
+    "code" : "PL2DDD8xSzT",
+    "display" : "Severely Underweight",
+    "definition" : "Original DHIS2 option code: 3."
+  },
+  {
+    "code" : "NMtnRvBwI2M",
+    "display" : "Overweight / Obese",
+    "definition" : "Original DHIS2 option code: 4."
+  }]
+}

@@ -1,0 +1,66 @@
+# Organization - Pajo - PMNP FHIR Implementation Guide v0.1.0
+
+* [**Table of Contents**](toc.md)
+* [**Artifacts Summary**](artifacts.md)
+* **Organization - Pajo**
+
+## Example Organization: Organization - Pajo
+
+Profile: [DHIS2 Organization](StructureDefinition-dhis2-organization.md)
+
+**identifier**: Resource identifier/zDVrEidpU06, Organization identifier/0504103015
+
+**active**: true
+
+**type**: Barangay
+
+**name**: Pajo
+
+**partOf**: [Organization Balud](Organization-OrganizationPMNPOUAkagi9jOgHF.md)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Organization",
+  "id" : "OrganizationPMNPOUzDVrEidpU06",
+  "meta" : {
+    "profile" : ["https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization"]
+  },
+  "identifier" : [{
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "RI"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit",
+    "value" : "zDVrEidpU06"
+  },
+  {
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "XX"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit-code",
+    "value" : "0504103015"
+  }],
+  "active" : true,
+  "type" : [{
+    "coding" : [{
+      "system" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level",
+      "code" : "barangay",
+      "display" : "Barangay"
+    }]
+  }],
+  "name" : "Pajo",
+  "partOf" : {
+    "reference" : "Organization/OrganizationPMNPOUAkagi9jOgHF"
+  }
+}
+
+```

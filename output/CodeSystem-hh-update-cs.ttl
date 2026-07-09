@@ -1,0 +1,61 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/hh-update-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "hh-update-cs"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem hh-update-cs</b></p><a name=\"hh-update-cs\"> </a><a name=\"hchh-update-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/hh-update-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">Amy2yVh9Zb0<a name=\"hh-update-cs-Amy2yVh9Zb0\"> </a></td><td>Eligible household member present</td><td>Original DHIS2 option code: Eligible household member present.</td></tr><tr><td style=\"white-space:nowrap\">dpixFLnKBiS<a name=\"hh-update-cs-dpixFLnKBiS\"> </a></td><td>No eligible HH member</td><td>Original DHIS2 option code: 001.</td></tr><tr><td style=\"white-space:nowrap\">MM5XdNnOWZH<a name=\"hh-update-cs-MM5XdNnOWZH\"> </a></td><td>Eligible HH has moved</td><td>Original DHIS2 option code: 002.</td></tr><tr><td style=\"white-space:nowrap\">X7AEVa90O6e<a name=\"hh-update-cs-X7AEVa90O6e\"> </a></td><td>Household is closed (no resident)</td><td>Original DHIS2 option code: 003.</td></tr><tr><td style=\"white-space:nowrap\">Uv6c4PAQiGG<a name=\"hh-update-cs-Uv6c4PAQiGG\"> </a></td><td>Others</td><td>Original DHIS2 option code: Others.</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/hh-update-cs"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/hh-update-cs>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "HHUpdateCS"] ; # 
+  fhir:title [ fhir:v "HH Update CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "DHIS2 option values for HH Update. Option UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "5"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "Amy2yVh9Zb0" ] ;
+     fhir:display [ fhir:v "Eligible household member present" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Eligible household member present." ]
+  ] [
+     fhir:code [ fhir:v "dpixFLnKBiS" ] ;
+     fhir:display [ fhir:v "No eligible HH member" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 001." ]
+  ] [
+     fhir:code [ fhir:v "MM5XdNnOWZH" ] ;
+     fhir:display [ fhir:v "Eligible HH has moved" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 002." ]
+  ] [
+     fhir:code [ fhir:v "X7AEVa90O6e" ] ;
+     fhir:display [ fhir:v "Household is closed (no resident)" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: 003." ]
+  ] [
+     fhir:code [ fhir:v "Uv6c4PAQiGG" ] ;
+     fhir:display [ fhir:v "Others" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Others." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,43 @@
+{
+  "resourceType" : "Organization",
+  "id" : "OrganizationPMNPOUbYIDF43I7SE",
+  "meta" : {
+    "profile" : ["https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Organization OrganizationPMNPOUbYIDF43I7SE</b></p><a name=\"OrganizationPMNPOUbYIDF43I7SE\"> </a><a name=\"hcOrganizationPMNPOUbYIDF43I7SE\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dhis2-organization.html\">DHIS2 Organization</a></p></div><p><b>identifier</b>: Resource identifier/bYIDF43I7SE, Organization identifier/0501729018</p><p><b>active</b>: true</p><p><b>type</b>: <span title=\"Codes:{https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level barangay}\">Barangay</span></p><p><b>name</b>: Sta. Maria</p><p><b>partOf</b>: <a href=\"Organization-OrganizationPMNPOUHbiKWn2TNM1.html\">Organization Presentacion</a></p></div>"
+  },
+  "identifier" : [{
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "RI"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit",
+    "value" : "bYIDF43I7SE"
+  },
+  {
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "XX"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit-code",
+    "value" : "0501729018"
+  }],
+  "active" : true,
+  "type" : [{
+    "coding" : [{
+      "system" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level",
+      "code" : "barangay",
+      "display" : "Barangay"
+    }]
+  }],
+  "name" : "Sta. Maria",
+  "partOf" : {
+    "reference" : "Organization/OrganizationPMNPOUHbiKWn2TNM1"
+  }
+}

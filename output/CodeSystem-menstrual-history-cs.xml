@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="menstrual-history-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem menstrual-history-cs</b></p><a name="menstrual-history-cs"> </a><a name="hcmenstrual-history-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/menstrual-history-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">oiyARyMETNq<a name="menstrual-history-cs-oiyARyMETNq"> </a></td><td>Yes (for female, WRA) </td><td>Original DHIS2 option code: 1.</td></tr><tr><td style="white-space:nowrap">DI2qQ6pIMfG<a name="menstrual-history-cs-DI2qQ6pIMfG"> </a></td><td>No (for female, Non-WRA and menopausal)</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style="white-space:nowrap">OEhbqrM7CR8<a name="menstrual-history-cs-OEhbqrM7CR8"> </a></td><td>NA</td><td>Original DHIS2 option code: 3.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/menstrual-history-cs"/>
+  <version value="0.1.0"/>
+  <name value="MenstrualHistoryCS"/>
+  <title value="Menstrual History CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Menstrual History. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="3"/>
+  <concept>
+    <code value="oiyARyMETNq"/>
+    <display value="Yes (for female, WRA) "/>
+    <definition value="Original DHIS2 option code: 1."/>
+  </concept>
+  <concept>
+    <code value="DI2qQ6pIMfG"/>
+    <display value="No (for female, Non-WRA and menopausal)"/>
+    <definition value="Original DHIS2 option code: 2."/>
+  </concept>
+  <concept>
+    <code value="OEhbqrM7CR8"/>
+    <display value="NA"/>
+    <definition value="Original DHIS2 option code: 3."/>
+  </concept>
+</CodeSystem>

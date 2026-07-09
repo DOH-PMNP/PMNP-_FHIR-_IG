@@ -1,0 +1,266 @@
+{
+  "codeSystems" : [{
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/access-to-a-sanitary-toilet-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccessToASanitaryToiletCS",
+    "title" : "Access to a sanitary toilet CodeSystem",
+    "description" : "DHIS2 option values for Access to a sanitary toilet. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/approval-status-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ApprovalStatusCS",
+    "title" : "Approval status CodeSystem",
+    "description" : "DHIS2 option values for Approval status. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/average-number-of-meals-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AverageNumberOfMealsCS",
+    "title" : "Average number of meals CodeSystem",
+    "description" : "DHIS2 option values for Average number of meals. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "DHIS2OrgUnitLevelCS",
+    "title" : "DHIS2 Organisation Unit Level",
+    "description" : "PMNP DHIS2 organisation unit hierarchy levels."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/extension-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "ExtensionCS",
+    "title" : "Extension CodeSystem",
+    "description" : "DHIS2 option values for Extension. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/food-group-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "FoodGroupCS",
+    "title" : "Food group CodeSystem",
+    "description" : "DHIS2 option values for Food group. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-balanced-meals-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "FrequencyOfBalancedMealsCS",
+    "title" : "Frequency of balanced meals CodeSystem",
+    "description" : "DHIS2 option values for Frequency of balanced meals. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/frequency-of-occurrence-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "FrequencyOfOccurrenceCS",
+    "title" : "frequency of occurrence CodeSystem",
+    "description" : "DHIS2 option values for frequency of occurrence. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/gender-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "GenderCS",
+    "title" : "Gender CodeSystem",
+    "description" : "DHIS2 option values for Gender. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/government-programs-for-medical-or-social-assistance-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "GovernmentProgramsForMedicalOrSocialAssistanceCS",
+    "title" : "Government programs for medical or social assistance CodeSystem",
+    "description" : "DHIS2 option values for Government programs for medical or social assistance. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/height-for-age-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "HeightForAgeCS",
+    "title" : "Height for age CodeSystem",
+    "description" : "DHIS2 option values for Height for age. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/hh-update-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "HHUpdateCS",
+    "title" : "HH Update CodeSystem",
+    "description" : "DHIS2 option values for HH Update. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/household-member-status-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "HouseholdMemberStatusCS",
+    "title" : "Household Member Status CodeSystem",
+    "description" : "DHIS2 option values for Household Member Status. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/household-status-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "HouseholdStatusCS",
+    "title" : "Household Status CodeSystem",
+    "description" : "DHIS2 option values for Household Status. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/interview-result-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "InterviewResultCS",
+    "title" : "Interview Result CodeSystem",
+    "description" : "DHIS2 option values for Interview Result. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/ip-group-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "IPGroupCS",
+    "title" : "IP Group CodeSystem",
+    "description" : "DHIS2 option values for IP Group. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/menstrual-history-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "MenstrualHistoryCS",
+    "title" : "Menstrual History CodeSystem",
+    "description" : "DHIS2 option values for Menstrual History. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/muac-findings-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "MUACFindingsCS",
+    "title" : "MUAC findings CodeSystem",
+    "description" : "DHIS2 option values for MUAC findings. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/pmnp-quarterly-data-elements",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "PMNPQuarterlyDataElementsCS",
+    "title" : "PMNP Quarterly Data Elements CodeSystem",
+    "description" : "Codes for data elements in the Scorecard Quarterly data dataset. DHIS2 data element UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/pregnancy-status-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "PregnancyStatusCS",
+    "title" : "Pregnancy status CodeSystem",
+    "description" : "DHIS2 option values for Pregnancy status. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/primary-source-of-drinking-water-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "PrimarySourceOfDrinkingWaterCS",
+    "title" : "Primary source of drinking water CodeSystem",
+    "description" : "DHIS2 option values for Primary source of drinking water. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/primary-source-of-water-for-handwashing-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "PrimarySourceOfWaterForHandwashingCS",
+    "title" : "Primary source of water for handwashing CodeSystem",
+    "description" : "DHIS2 option values for Primary source of water for handwashing. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/regions-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "RegionsCS",
+    "title" : "Regions CodeSystem",
+    "description" : "DHIS2 option values for Regions. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/relationship-with-hh-head-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "RelationshipWithHHHeadCS",
+    "title" : "Relationship with HH Head CodeSystem",
+    "description" : "DHIS2 option values for Relationship with HH Head. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/sbc-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "SBCCS",
+    "title" : "SBC CodeSystem",
+    "description" : "DHIS2 option values for SBC. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/severity-of-hunger-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "SeverityOfHungerCS",
+    "title" : "Severity of hunger CodeSystem",
+    "description" : "DHIS2 option values for Severity of hunger. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/social-and-behaviour-change-sbc-sessions-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "SocialAndBehaviourChangeSbcSessionsCS",
+    "title" : "Social and behaviour change (sbc) sessions CodeSystem",
+    "description" : "DHIS2 option values for Social and behaviour change (sbc) sessions. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/walking-distance-to-communal-areas-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "WalkingDistanceToCommunalAreasCS",
+    "title" : "Walking distance to communal areas CodeSystem",
+    "description" : "DHIS2 option values for Walking distance to communal areas. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-age-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "WeightForAgeCS",
+    "title" : "Weight for age CodeSystem",
+    "description" : "DHIS2 option values for Weight for age. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-height-status-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "WeightForHeightStatusCS",
+    "title" : "Weight for height status CodeSystem",
+    "description" : "DHIS2 option values for Weight for height status. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/year-quarters-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "YearQuartersCS",
+    "title" : "Year Quarters CodeSystem",
+    "description" : "DHIS2 option values for Year Quarters. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/yes-no-i-don-t-know-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "YesNoIDonTKnowCS",
+    "title" : "Yes/No/I don't know CodeSystem",
+    "description" : "DHIS2 option values for Yes/No/I don't know. Option UIDs are used as FHIR codes."
+  },
+  {
+    "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/yes-no-na-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "YesNoNACS",
+    "title" : "Yes/No/NA CodeSystem",
+    "description" : "DHIS2 option values for Yes/No/NA. Option UIDs are used as FHIR codes."
+  }]
+}

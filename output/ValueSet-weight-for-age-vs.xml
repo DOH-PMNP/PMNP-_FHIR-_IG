@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="weight-for-age-vs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet weight-for-age-vs</b></p><a name="weight-for-age-vs"> </a><a name="hcweight-for-age-vs"> </a><ul><li>Include all codes defined in <a href="CodeSystem-weight-for-age-cs.html"><code>https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-age-cs</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span></li></ul></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/ValueSet/weight-for-age-vs"/>
+  <version value="0.1.0"/>
+  <name value="WeightForAgeVS"/>
+  <title value="Weight for age ValueSet"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="Permitted answers for Weight for age using DHIS2 option UIDs as codes."/>
+  <compose>
+    <include>
+      <system value="https://pmnpis.org.ph/fhir/survey/CodeSystem/weight-for-age-cs"/>
+    </include>
+  </compose>
+</ValueSet>

@@ -1,0 +1,47 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "year-quarters-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem year-quarters-cs</b></p><a name=\"year-quarters-cs\"> </a><a name=\"hcyear-quarters-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/year-quarters-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">MJK75eO2ZPh<a name=\"year-quarters-cs-MJK75eO2ZPh\"> </a></td><td>Q1</td><td>Original DHIS2 option code: Q1.</td></tr><tr><td style=\"white-space:nowrap\">txsNMbeNPhj<a name=\"year-quarters-cs-txsNMbeNPhj\"> </a></td><td>Q2</td><td>Original DHIS2 option code: Q2.</td></tr><tr><td style=\"white-space:nowrap\">a3mJ3oI1Q67<a name=\"year-quarters-cs-a3mJ3oI1Q67\"> </a></td><td>Q3</td><td>Original DHIS2 option code: Q3.</td></tr><tr><td style=\"white-space:nowrap\">HzgpIAvM267<a name=\"year-quarters-cs-HzgpIAvM267\"> </a></td><td>Q4</td><td>Original DHIS2 option code: Q4.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/year-quarters-cs",
+  "version" : "0.1.0",
+  "name" : "YearQuartersCS",
+  "title" : "Year Quarters CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Year Quarters. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 4,
+  "concept" : [{
+    "code" : "MJK75eO2ZPh",
+    "display" : "Q1",
+    "definition" : "Original DHIS2 option code: Q1."
+  },
+  {
+    "code" : "txsNMbeNPhj",
+    "display" : "Q2",
+    "definition" : "Original DHIS2 option code: Q2."
+  },
+  {
+    "code" : "a3mJ3oI1Q67",
+    "display" : "Q3",
+    "definition" : "Original DHIS2 option code: Q3."
+  },
+  {
+    "code" : "HzgpIAvM267",
+    "display" : "Q4",
+    "definition" : "Original DHIS2 option code: Q4."
+  }]
+}

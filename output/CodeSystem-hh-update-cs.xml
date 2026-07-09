@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="hh-update-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem hh-update-cs</b></p><a name="hh-update-cs"> </a><a name="hchh-update-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/hh-update-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">Amy2yVh9Zb0<a name="hh-update-cs-Amy2yVh9Zb0"> </a></td><td>Eligible household member present</td><td>Original DHIS2 option code: Eligible household member present.</td></tr><tr><td style="white-space:nowrap">dpixFLnKBiS<a name="hh-update-cs-dpixFLnKBiS"> </a></td><td>No eligible HH member</td><td>Original DHIS2 option code: 001.</td></tr><tr><td style="white-space:nowrap">MM5XdNnOWZH<a name="hh-update-cs-MM5XdNnOWZH"> </a></td><td>Eligible HH has moved</td><td>Original DHIS2 option code: 002.</td></tr><tr><td style="white-space:nowrap">X7AEVa90O6e<a name="hh-update-cs-X7AEVa90O6e"> </a></td><td>Household is closed (no resident)</td><td>Original DHIS2 option code: 003.</td></tr><tr><td style="white-space:nowrap">Uv6c4PAQiGG<a name="hh-update-cs-Uv6c4PAQiGG"> </a></td><td>Others</td><td>Original DHIS2 option code: Others.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/hh-update-cs"/>
+  <version value="0.1.0"/>
+  <name value="HHUpdateCS"/>
+  <title value="HH Update CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for HH Update. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="5"/>
+  <concept>
+    <code value="Amy2yVh9Zb0"/>
+    <display value="Eligible household member present"/>
+    <definition value="Original DHIS2 option code: Eligible household member present."/>
+  </concept>
+  <concept>
+    <code value="dpixFLnKBiS"/>
+    <display value="No eligible HH member"/>
+    <definition value="Original DHIS2 option code: 001."/>
+  </concept>
+  <concept>
+    <code value="MM5XdNnOWZH"/>
+    <display value="Eligible HH has moved"/>
+    <definition value="Original DHIS2 option code: 002."/>
+  </concept>
+  <concept>
+    <code value="X7AEVa90O6e"/>
+    <display value="Household is closed (no resident)"/>
+    <definition value="Original DHIS2 option code: 003."/>
+  </concept>
+  <concept>
+    <code value="Uv6c4PAQiGG"/>
+    <display value="Others"/>
+    <definition value="Original DHIS2 option code: Others."/>
+  </concept>
+</CodeSystem>

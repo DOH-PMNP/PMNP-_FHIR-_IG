@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="gender-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem gender-cs</b></p><a name="gender-cs"> </a><a name="hcgender-cs"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/gender-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">U1xloPVnpIy<a name="gender-cs-U1xloPVnpIy"> </a></td><td>Female</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style="white-space:nowrap">dQok2BdMhAE<a name="gender-cs-dQok2BdMhAE"> </a></td><td>Male</td><td>Original DHIS2 option code: 2.</td></tr></table></div>
+  </text>
+  <url value="https://pmnpis.org.ph/fhir/survey/CodeSystem/gender-cs"/>
+  <version value="0.1.0"/>
+  <name value="GenderCS"/>
+  <title value="Gender CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-04-30T10:38:34+00:00"/>
+  <publisher value="PMNP"/>
+  <contact>
+    <name value="PMNP"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://pmnpis.org.ph/fhir/"/>
+    </telecom>
+  </contact>
+  <description value="DHIS2 option values for Gender. Option UIDs are used as FHIR codes."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="2"/>
+  <concept>
+    <code value="U1xloPVnpIy"/>
+    <display value="Female"/>
+    <definition value="Original DHIS2 option code: 1."/>
+  </concept>
+  <concept>
+    <code value="dQok2BdMhAE"/>
+    <display value="Male"/>
+    <definition value="Original DHIS2 option code: 2."/>
+  </concept>
+</CodeSystem>

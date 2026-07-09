@@ -1,0 +1,60 @@
+# Gender CodeSystem - PMNP FHIR Implementation Guide v0.1.0
+
+* [**Table of Contents**](toc.md)
+* [**Artifacts Summary**](artifacts.md)
+* **Gender CodeSystem**
+
+## CodeSystem: Gender CodeSystem (Experimental) 
+
+| | |
+| :--- | :--- |
+| *Official URL*:https://pmnpis.org.ph/fhir/survey/CodeSystem/gender-cs | *Version*:0.1.0 |
+| Draft as of 2026-04-30 | *Computable Name*:GenderCS |
+
+ 
+DHIS2 option values for Gender. Option UIDs are used as FHIR codes. 
+
+ This Code system is referenced in the content logical definition of the following value sets: 
+
+* [GenderVS](ValueSet-gender-vs.md)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "CodeSystem",
+  "id" : "gender-cs",
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/gender-cs",
+  "version" : "0.1.0",
+  "name" : "GenderCS",
+  "title" : "Gender CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Gender. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 2,
+  "concept" : [{
+    "code" : "U1xloPVnpIy",
+    "display" : "Female",
+    "definition" : "Original DHIS2 option code: 1."
+  },
+  {
+    "code" : "dQok2BdMhAE",
+    "display" : "Male",
+    "definition" : "Original DHIS2 option code: 2."
+  }]
+}
+
+```

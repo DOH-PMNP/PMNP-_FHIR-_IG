@@ -1,0 +1,43 @@
+{
+  "resourceType" : "Organization",
+  "id" : "OrganizationPMNPOUbiCjlixY5t0",
+  "meta" : {
+    "profile" : ["https://pmnpis.org.ph/fhir/survey/StructureDefinition/dhis2-organization"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Organization OrganizationPMNPOUbiCjlixY5t0</b></p><a name=\"OrganizationPMNPOUbiCjlixY5t0\"> </a><a name=\"hcOrganizationPMNPOUbiCjlixY5t0\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dhis2-organization.html\">DHIS2 Organization</a></p></div><p><b>identifier</b>: Resource identifier/biCjlixY5t0, Organization identifier/1003503018</p><p><b>active</b>: true</p><p><b>type</b>: <span title=\"Codes:{https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level barangay}\">Barangay</span></p><p><b>name</b>: Riverside</p><p><b>partOf</b>: <a href=\"Organization-OrganizationPMNPOUfxL12ybcD7r.html\">Organization Baroy</a></p></div>"
+  },
+  "identifier" : [{
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "RI"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit",
+    "value" : "biCjlixY5t0"
+  },
+  {
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "XX"
+      }]
+    },
+    "system" : "urn:dhis2:organisation-unit-code",
+    "value" : "1003503018"
+  }],
+  "active" : true,
+  "type" : [{
+    "coding" : [{
+      "system" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/dhis2-org-unit-level",
+      "code" : "barangay",
+      "display" : "Barangay"
+    }]
+  }],
+  "name" : "Riverside",
+  "partOf" : {
+    "reference" : "Organization/OrganizationPMNPOUfxL12ybcD7r"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "muac-findings-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem muac-findings-cs</b></p><a name=\"muac-findings-cs\"> </a><a name=\"hcmuac-findings-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/muac-findings-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">Te6RDtjdHXr<a name=\"muac-findings-cs-Te6RDtjdHXr\"> </a></td><td>Normal</td><td>Original DHIS2 option code: Normal.</td></tr><tr><td style=\"white-space:nowrap\">n3RHnVeHzWC<a name=\"muac-findings-cs-n3RHnVeHzWC\"> </a></td><td>Severe Acute Malnutrition (SAM)</td><td>Original DHIS2 option code: Severe Acute Malnutrition (SAM).</td></tr><tr><td style=\"white-space:nowrap\">Yzavx934PEJ<a name=\"muac-findings-cs-Yzavx934PEJ\"> </a></td><td>Moderate Acute Malnutrition (MAM)</td><td>Original DHIS2 option code: Moderate Acute Malnutrition (MAM).</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/muac-findings-cs",
+  "version" : "0.1.0",
+  "name" : "MUACFindingsCS",
+  "title" : "MUAC findings CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for MUAC findings. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 3,
+  "concept" : [{
+    "code" : "Te6RDtjdHXr",
+    "display" : "Normal",
+    "definition" : "Original DHIS2 option code: Normal."
+  },
+  {
+    "code" : "n3RHnVeHzWC",
+    "display" : "Severe Acute Malnutrition (SAM)",
+    "definition" : "Original DHIS2 option code: Severe Acute Malnutrition (SAM)."
+  },
+  {
+    "code" : "Yzavx934PEJ",
+    "display" : "Moderate Acute Malnutrition (MAM)",
+    "definition" : "Original DHIS2 option code: Moderate Acute Malnutrition (MAM)."
+  }]
+}

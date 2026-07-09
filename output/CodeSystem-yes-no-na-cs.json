@@ -1,0 +1,42 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "yes-no-na-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem yes-no-na-cs</b></p><a name=\"yes-no-na-cs\"> </a><a name=\"hcyes-no-na-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/yes-no-na-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">mxAY4KoOEk8<a name=\"yes-no-na-cs-mxAY4KoOEk8\"> </a></td><td>Yes</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style=\"white-space:nowrap\">Oh6BlYr9N70<a name=\"yes-no-na-cs-Oh6BlYr9N70\"> </a></td><td>No</td><td>Original DHIS2 option code: 0.</td></tr><tr><td style=\"white-space:nowrap\">OwnzWpCLFWI<a name=\"yes-no-na-cs-OwnzWpCLFWI\"> </a></td><td>N/A</td><td>Original DHIS2 option code: NA.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/yes-no-na-cs",
+  "version" : "0.1.0",
+  "name" : "YesNoNACS",
+  "title" : "Yes/No/NA CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Yes/No/NA. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 3,
+  "concept" : [{
+    "code" : "mxAY4KoOEk8",
+    "display" : "Yes",
+    "definition" : "Original DHIS2 option code: 1."
+  },
+  {
+    "code" : "Oh6BlYr9N70",
+    "display" : "No",
+    "definition" : "Original DHIS2 option code: 0."
+  },
+  {
+    "code" : "OwnzWpCLFWI",
+    "display" : "N/A",
+    "definition" : "Original DHIS2 option code: NA."
+  }]
+}

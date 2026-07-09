@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Home - PMNP FHIR Implementation Guide v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"1"}
+    h3,h4,h5,h6{--heading-prefix:"1"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">PMNP FHIR Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Home</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">PMNP FHIR Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://pmnpis.org.ph/fhir/survey/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Home</h2>
+  
+
+
+
+
+
+
+  <table class="colsd">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://pmnpis.org.ph/fhir/survey/ImplementationGuide/pmnp.survey.ig<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://pmnpis.org.ph/fhir/survey/ImplementationGuide/pmnp.survey.ig"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">0.1.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://pmnpis.org.ph/fhir/survey/ImplementationGuide/pmnp.survey.ig|0.1.0"/></span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="4">
+        
+          Draft
+          
+            as of 2026-04-30
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">PMNPFHIRIG</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+</div>
+<h3 id="pmnp-fhir-implementation-guide">PMNP FHIR Implementation Guide</h3>
+
+<p>This implementation guide provides FHIR R4 artifacts for the Philippine Multisectoral Nutrition Project (PMNP) survey model. It represents DHIS2 Household and Household Member tracker content as FHIR <code class="language-plaintext highlighter-rouge">Questionnaire</code> resources, structural profiles, extensions, and scorecard terminology for data capture, exchange, validation, and reporting workflows.</p>
+
+<p>PMNP IS is built on the open-source DHIS2 platform. Phase I deployed a centralized, harmonized data repository and digital data collection tools across 235 PMNP municipalities in 12 regions, from the barangay level to the national level. The system enabled field-level collection of nutrition-specific and nutrition-sensitive data, including household and beneficiary registration and anthropometric monitoring. It also provided analytical dashboards for data-driven decision-making from the barangay level to the national level for the DOH and PMNP program.</p>
+
+<p>The guide is authored in <a href="https://build.fhir.org/ig/HL7/fhir-shorthand/">FHIR Shorthand (FSH)</a> and uses DHIS2 identifiers in resource definitions so that source program metadata remains traceable in generated FHIR artifacts.</p>
+
+<h4 id="scope">Scope</h4>
+
+<ul>
+  <li>Represent PMNP DHIS2 Household program stages as FHIR <code class="language-plaintext highlighter-rouge">Questionnaire</code> resources for <code class="language-plaintext highlighter-rouge">Group</code> subjects.</li>
+  <li>Represent PMNP DHIS2 Household Member program stages as FHIR <code class="language-plaintext highlighter-rouge">Questionnaire</code> resources for <code class="language-plaintext highlighter-rouge">Patient</code> subjects.</li>
+  <li>Publish FHIR profiles for Household and Household Member tracked entities, with DHIS2 tracked entity attributes modeled as extensions.</li>
+  <li>Publish PMNP DHIS2 organisation units as FHIR <code class="language-plaintext highlighter-rouge">Organization</code> examples with the DHIS2 hierarchy preserved.</li>
+  <li>Bind coded questionnaire items to local value sets that mirror DHIS2 option sets.</li>
+  <li>Publish PMNP quarterly scorecard data elements as computable terminology and a FHIR <code class="language-plaintext highlighter-rouge">Measure</code>.</li>
+</ul>
+
+<h4 id="questionnaires-and-aggregate-measure">Questionnaires And Aggregate Measure</h4>
+
+<p>Six questionnaire resources and one aggregate measure artifact are currently defined in this guide.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Artifact</th>
+      <th>Resource id</th>
+      <th>Subject</th>
+      <th style="text-align: right">Items/groups</th>
+      <th style="text-align: right">Coded bindings</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="Questionnaire-household-1-interview-details-questionnaire.html">1 - Interview details Questionnaire</a></td>
+      <td><code class="language-plaintext highlighter-rouge">household-1-interview-details-questionnaire</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Group</code></td>
+      <td style="text-align: right">12</td>
+      <td style="text-align: right">3</td>
+    </tr>
+    <tr>
+      <td><a href="Questionnaire-household-2-general-survey-questionnaire.html">2 - General survey Questionnaire</a></td>
+      <td><code class="language-plaintext highlighter-rouge">household-2-general-survey-questionnaire</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Group</code></td>
+      <td style="text-align: right">139</td>
+      <td style="text-align: right">83</td>
+    </tr>
+    <tr>
+      <td><a href="Questionnaire-household-3-interview-result-questionnaire.html">3 - Interview result Questionnaire</a></td>
+      <td><code class="language-plaintext highlighter-rouge">household-3-interview-result-questionnaire</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Group</code></td>
+      <td style="text-align: right">12</td>
+      <td style="text-align: right">3</td>
+    </tr>
+    <tr>
+      <td><a href="Questionnaire-household-member-demographic-details-questionnaire.html">Demographic details Questionnaire</a></td>
+      <td><code class="language-plaintext highlighter-rouge">household-member-demographic-details-questionnaire</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Patient</code></td>
+      <td style="text-align: right">18</td>
+      <td style="text-align: right">5</td>
+    </tr>
+    <tr>
+      <td><a href="Questionnaire-household-member-vaccination-details-questionnaire.html">Vaccination details Questionnaire</a></td>
+      <td><code class="language-plaintext highlighter-rouge">household-member-vaccination-details-questionnaire</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Patient</code></td>
+      <td style="text-align: right">72</td>
+      <td style="text-align: right">0</td>
+    </tr>
+    <tr>
+      <td><a href="Questionnaire-household-member-scorecard-survey-questionnaire.html">Scorecard survey Questionnaire</a></td>
+      <td><code class="language-plaintext highlighter-rouge">household-member-scorecard-survey-questionnaire</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Patient</code></td>
+      <td style="text-align: right">112</td>
+      <td style="text-align: right">16</td>
+    </tr>
+    <tr>
+      <td><a href="Measure-pmnp-quarterly-dataset-measure.html">Scorecard Quarterly Data Measure</a></td>
+      <td><code class="language-plaintext highlighter-rouge">pmnp-quarterly-dataset-measure</code></td>
+      <td>Aggregate</td>
+      <td style="text-align: right">258</td>
+      <td style="text-align: right">0</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The Household questionnaires cover interview setup, household-level survey content, score indicators, and interview result or approval details for the DHIS2 Household program (<code class="language-plaintext highlighter-rouge">oSNoNtcmLXL</code>). The Household Member questionnaires cover demographic, pregnancy, postpartum, child health, vaccination, nutrition, and scorecard survey content for the DHIS2 Household Member program (<code class="language-plaintext highlighter-rouge">VVLirjoOGbj</code>).
+The Scorecard Quarterly Data Measure represents quarterly aggregate scorecard data elements as a FHIR <code class="language-plaintext highlighter-rouge">Measure</code> for reporting.</p>
+
+<p>Questionnaire items use FHIR primitive answer types such as <code class="language-plaintext highlighter-rouge">string</code>, <code class="language-plaintext highlighter-rouge">integer</code>, <code class="language-plaintext highlighter-rouge">date</code>, <code class="language-plaintext highlighter-rouge">time</code>, <code class="language-plaintext highlighter-rouge">boolean</code>, and <code class="language-plaintext highlighter-rouge">text</code>, with coded <code class="language-plaintext highlighter-rouge">choice</code> items bound to local value set aliases.</p>
+
+<h4 id="profiles">Profiles</h4>
+
+<p>Two core profiles model the PMNP tracked entities, and one supporting profile models DHIS2 organisation units.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Profile</th>
+      <th>Base resource</th>
+      <th>Resource id</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="StructureDefinition-pmnp-household.html">PMNP Household</a></td>
+      <td><code class="language-plaintext highlighter-rouge">Group</code></td>
+      <td><code class="language-plaintext highlighter-rouge">pmnp-household</code></td>
+      <td>Represents a DHIS2 Household tracked entity as a FHIR group of persons.</td>
+    </tr>
+    <tr>
+      <td><a href="StructureDefinition-pmnp-household-member.html">PMNP Household Member</a></td>
+      <td><code class="language-plaintext highlighter-rouge">Patient</code></td>
+      <td><code class="language-plaintext highlighter-rouge">pmnp-household-member</code></td>
+      <td>Represents a DHIS2 Household Member tracked entity as a FHIR patient.</td>
+    </tr>
+    <tr>
+      <td><a href="StructureDefinition-dhis2-organization.html">DHIS2 Organization</a></td>
+      <td><code class="language-plaintext highlighter-rouge">Organization</code></td>
+      <td><code class="language-plaintext highlighter-rouge">dhis2-organization</code></td>
+      <td>Represents a DHIS2 organisation unit with DHIS2 UID/code identifiers and a typed hierarchy level.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The Household profile includes 13 DHIS2 tracked entity attribute extensions. The Household Member profile includes 97 DHIS2 tracked entity attribute extensions, including demographic identifiers, household relationships, program memberships, location attributes, vaccination fields, and household member status fields.
+The DHIS2 Organization profile requires a DHIS2 UID identifier, an active status, a name, and at least one organisation-unit level type. It allows an optional DHIS2 code identifier and constrains <code class="language-plaintext highlighter-rouge">partOf</code> references to other DHIS2 Organization resources.</p>
+
+<h4 id="organisation-units">Organisation Units</h4>
+
+<p>The file publishes generated example <code class="language-plaintext highlighter-rouge">Organization</code> resources for the PMNP DHIS2 organisation unit hierarchy. Each organisation unit is represented as an instance of the <code class="language-plaintext highlighter-rouge">DHIS2Organization</code> profile, using the <code class="language-plaintext highlighter-rouge">OrganizationPMNPOU{uid}</code> instance naming pattern.</p>
+
+<p>The hierarchy contains 6,214 organisation unit instances:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>DHIS2 level</th>
+      <th>FHIR type code</th>
+      <th style="text-align: right">Count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>National</td>
+      <td><code class="language-plaintext highlighter-rouge">national</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td>Region</td>
+      <td><code class="language-plaintext highlighter-rouge">region</code></td>
+      <td style="text-align: right">13</td>
+    </tr>
+    <tr>
+      <td>Province</td>
+      <td><code class="language-plaintext highlighter-rouge">province</code></td>
+      <td style="text-align: right">27</td>
+    </tr>
+    <tr>
+      <td>Municipality/City</td>
+      <td><code class="language-plaintext highlighter-rouge">municipality</code></td>
+      <td style="text-align: right">236</td>
+    </tr>
+    <tr>
+      <td>Barangay</td>
+      <td><code class="language-plaintext highlighter-rouge">barangay</code></td>
+      <td style="text-align: right">5,937</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Each instance preserves the DHIS2 organisation unit UID in <code class="language-plaintext highlighter-rouge">identifier[dhis2uid]</code> using the <code class="language-plaintext highlighter-rouge">$DHIS2-OU</code> identifier system. Where source codes are present, the DHIS2 organisation unit code is also carried in <code class="language-plaintext highlighter-rouge">identifier[dhis2code]</code> using the <code class="language-plaintext highlighter-rouge">$DHIS2-OU-CODE</code> identifier system. Parent-child relationships are represented with <code class="language-plaintext highlighter-rouge">Organization.partOf</code>, linking regions to the Philippines national organisation, provinces to regions, municipalities or cities to provinces, and barangays to municipalities or cities.</p>
+
+<p>No <code class="language-plaintext highlighter-rouge">Location</code> examples are generated for these organisation units because the source organisation unit data does not include point coordinates.</p>
+
+<h4 id="terminology">Terminology</h4>
+
+<p>Questionnaire <code class="language-plaintext highlighter-rouge">choice</code> items reference local value sets that correspond to DHIS2 option sets. These value sets are defined in <code class="language-plaintext highlighter-rouge">input/fsh/terminology</code> and include codes from DHIS2 option-set CodeSystems, with DHIS2 option UIDs used as FHIR codes. The current questionnaires use 110 coded bindings across 27 distinct value sets:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Value set alias</th>
+      <th style="text-align: right">Binding count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">AccessToASanitaryToiletVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">ApprovalStatusVS</code></td>
+      <td style="text-align: right">3</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">AverageNumberOfMealsVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">FoodGroupVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">FrequencyOfBalancedMealsVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">FrequencyOfOccurrenceVS</code></td>
+      <td style="text-align: right">3</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">GovernmentProgramsForMedicalOrSocialAssistanceVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">HHUpdateVS</code></td>
+      <td style="text-align: right">2</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">HeightForAgeVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">HouseholdMemberStatusVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">HouseholdStatusVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">InterviewResultVS</code></td>
+      <td style="text-align: right">3</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">MUACFindingsVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">MenstrualHistoryVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">PregnancyStatusVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">PrimarySourceOfDrinkingWaterVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">PrimarySourceOfWaterForHandwashingVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">RegionsVS</code></td>
+      <td style="text-align: right">2</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">SBCVS</code></td>
+      <td style="text-align: right">40</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">SeverityOfHungerVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">SocialAndBehaviourChangeSbcSessionsVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">WalkingDistanceToCommunalAreasVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">WeightForAgeVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">WeightForHeightStatusVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">YearQuartersVS</code></td>
+      <td style="text-align: right">5</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">YesNoIDonTKnowVS</code></td>
+      <td style="text-align: right">4</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">YesNoNAVS</code></td>
+      <td style="text-align: right">30</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Four additional option-set value sets are used by profile extension bindings and are not used by the questionnaires:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Value set alias</th>
+      <th style="text-align: right">Profile binding count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">ExtensionVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">GenderVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">IPGroupVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">RelationshipWithHHHeadVS</code></td>
+      <td style="text-align: right">1</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The guide defines 31 local DHIS2 option-set value sets in total, each backed by its respective option-set CodeSystem in the terminology folder. The guide also defines the <a href="CodeSystem-dhis2-org-unit-level.html">DHIS2 Organisation Unit Level CodeSystem</a> and matching value set for classifying organisation units as national, region, province, municipality/city, or barangay. The guide also defines the <a href="CodeSystem-pmnp-quarterly-data-elements.html">PMNP Quarterly Data Elements CodeSystem</a>, which contains 258 scorecard quarterly aggregate data element codes, and the <a href="Measure-pmnp-quarterly-dataset-measure.html">Scorecard Quarterly Data Measure</a>, which maps scorecard dataset groups to FHIR measure groups.</p>
+
+<p>Implementation notes:</p>
+
+<ul>
+  <li>DHIS2 program stages are represented as repeating top-level questionnaire groups.</li>
+  <li>DHIS2 program stage and data element UIDs are preserved in <code class="language-plaintext highlighter-rouge">definition</code> URNs.</li>
+  <li>Household questionnaires use <code class="language-plaintext highlighter-rouge">Group</code> subjects; Household Member questionnaires use <code class="language-plaintext highlighter-rouge">Patient</code> subjects.</li>
+  <li>Boolean questions are represented directly and do not require separate value set bindings.</li>
+  <li>Coded tracked entity attributes in profiles are represented with <code class="language-plaintext highlighter-rouge">Coding</code> extension values where applicable.</li>
+  <li>PMNP organisation units are represented as <code class="language-plaintext highlighter-rouge">Organization</code> examples; hierarchy is carried through <code class="language-plaintext highlighter-rouge">Organization.partOf</code>.</li>
+</ul>
+
+<p>FHIR specification references:</p>
+
+<ul>
+  <li>HL7 FHIR R4 Questionnaire: <a href="https://hl7.org/fhir/R4/questionnaire.html">https://hl7.org/fhir/R4/questionnaire.html</a></li>
+  <li>HL7 FHIR R4 Group: <a href="https://hl7.org/fhir/R4/group.html">https://hl7.org/fhir/R4/group.html</a></li>
+  <li>HL7 FHIR R4 Patient: <a href="https://hl7.org/fhir/R4/patient.html">https://hl7.org/fhir/R4/patient.html</a></li>
+  <li>HL7 FHIR R4 Organization: <a href="https://hl7.org/fhir/R4/organization.html">https://hl7.org/fhir/R4/organization.html</a></li>
+  <li>HL7 FHIR R4 CodeSystem: <a href="https://hl7.org/fhir/R4/codesystem.html">https://hl7.org/fhir/R4/codesystem.html</a></li>
+  <li>HL7 FHIR R4 Measure: <a href="https://hl7.org/fhir/R4/measure.html">https://hl7.org/fhir/R4/measure.html</a></li>
+</ul>
+
+<p>Authoring references:</p>
+
+<ul>
+  <li>FHIR Shorthand specification: <a href="https://build.fhir.org/ig/HL7/fhir-shorthand/">https://build.fhir.org/ig/HL7/fhir-shorthand/</a></li>
+  <li>SUSHI (FSH compiler): <a href="https://fshschool.org/docs/sushi/">https://fshschool.org/docs/sushi/</a></li>
+  <li>DHIS2 Tracker and program metadata concepts: <a href="https://docs.dhis2.org/">https://docs.dhis2.org/</a></li>
+</ul>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://pmnpis.org.ph/fhir/">PMNP</a>.  Package pmnp.survey.ig#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Thu, Apr 30, 2026 10:38+0000">2026-04-30</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

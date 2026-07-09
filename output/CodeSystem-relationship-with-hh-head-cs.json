@@ -1,0 +1,87 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "relationship-with-hh-head-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem relationship-with-hh-head-cs</b></p><a name=\"relationship-with-hh-head-cs\"> </a><a name=\"hcrelationship-with-hh-head-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/relationship-with-hh-head-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">Ak3wIzaTDqN<a name=\"relationship-with-hh-head-cs-Ak3wIzaTDqN\"> </a></td><td>Household Head</td><td>Original DHIS2 option code: 1.</td></tr><tr><td style=\"white-space:nowrap\">MzgoJYV8Dtd<a name=\"relationship-with-hh-head-cs-MzgoJYV8Dtd\"> </a></td><td>Spouse / Partner</td><td>Original DHIS2 option code: 2.</td></tr><tr><td style=\"white-space:nowrap\">XtlUT88cKsc<a name=\"relationship-with-hh-head-cs-XtlUT88cKsc\"> </a></td><td>Children</td><td>Original DHIS2 option code: 3.</td></tr><tr><td style=\"white-space:nowrap\">iEM1rQeeOBJ<a name=\"relationship-with-hh-head-cs-iEM1rQeeOBJ\"> </a></td><td>Siblings</td><td>Original DHIS2 option code: 4.</td></tr><tr><td style=\"white-space:nowrap\">LUanv9SuYAi<a name=\"relationship-with-hh-head-cs-LUanv9SuYAi\"> </a></td><td>In-Laws</td><td>Original DHIS2 option code: 5.</td></tr><tr><td style=\"white-space:nowrap\">Vozj3Sn0MaR<a name=\"relationship-with-hh-head-cs-Vozj3Sn0MaR\"> </a></td><td>Grandchildren</td><td>Original DHIS2 option code: 6.</td></tr><tr><td style=\"white-space:nowrap\">kGNJadVAY2C<a name=\"relationship-with-hh-head-cs-kGNJadVAY2C\"> </a></td><td>Parents</td><td>Original DHIS2 option code: 7.</td></tr><tr><td style=\"white-space:nowrap\">y80uFA45wyX<a name=\"relationship-with-hh-head-cs-y80uFA45wyX\"> </a></td><td>Other relatives living in the house</td><td>Original DHIS2 option code: 8.</td></tr><tr><td style=\"white-space:nowrap\">OpgonBspMyv<a name=\"relationship-with-hh-head-cs-OpgonBspMyv\"> </a></td><td>Boarder</td><td>Original DHIS2 option code: 9.</td></tr><tr><td style=\"white-space:nowrap\">LSJBLHgopfM<a name=\"relationship-with-hh-head-cs-LSJBLHgopfM\"> </a></td><td>Domestic helper</td><td>Original DHIS2 option code: 10.</td></tr><tr><td style=\"white-space:nowrap\">JXqyVls9WXS<a name=\"relationship-with-hh-head-cs-JXqyVls9WXS\"> </a></td><td>Yaya/Taga-pag-alaga (Child caregiver)</td><td>Original DHIS2 option code: 11.</td></tr><tr><td style=\"white-space:nowrap\">VxIshHCRgbA<a name=\"relationship-with-hh-head-cs-VxIshHCRgbA\"> </a></td><td>Non-relative</td><td>Original DHIS2 option code: 12.</td></tr></table></div>"
+  },
+  "url" : "https://pmnpis.org.ph/fhir/survey/CodeSystem/relationship-with-hh-head-cs",
+  "version" : "0.1.0",
+  "name" : "RelationshipWithHHHeadCS",
+  "title" : "Relationship with HH Head CodeSystem",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-04-30T10:38:34+00:00",
+  "publisher" : "PMNP",
+  "contact" : [{
+    "name" : "PMNP",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://pmnpis.org.ph/fhir/"
+    }]
+  }],
+  "description" : "DHIS2 option values for Relationship with HH Head. Option UIDs are used as FHIR codes.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 12,
+  "concept" : [{
+    "code" : "Ak3wIzaTDqN",
+    "display" : "Household Head",
+    "definition" : "Original DHIS2 option code: 1."
+  },
+  {
+    "code" : "MzgoJYV8Dtd",
+    "display" : "Spouse / Partner",
+    "definition" : "Original DHIS2 option code: 2."
+  },
+  {
+    "code" : "XtlUT88cKsc",
+    "display" : "Children",
+    "definition" : "Original DHIS2 option code: 3."
+  },
+  {
+    "code" : "iEM1rQeeOBJ",
+    "display" : "Siblings",
+    "definition" : "Original DHIS2 option code: 4."
+  },
+  {
+    "code" : "LUanv9SuYAi",
+    "display" : "In-Laws",
+    "definition" : "Original DHIS2 option code: 5."
+  },
+  {
+    "code" : "Vozj3Sn0MaR",
+    "display" : "Grandchildren",
+    "definition" : "Original DHIS2 option code: 6."
+  },
+  {
+    "code" : "kGNJadVAY2C",
+    "display" : "Parents",
+    "definition" : "Original DHIS2 option code: 7."
+  },
+  {
+    "code" : "y80uFA45wyX",
+    "display" : "Other relatives living in the house",
+    "definition" : "Original DHIS2 option code: 8."
+  },
+  {
+    "code" : "OpgonBspMyv",
+    "display" : "Boarder",
+    "definition" : "Original DHIS2 option code: 9."
+  },
+  {
+    "code" : "LSJBLHgopfM",
+    "display" : "Domestic helper",
+    "definition" : "Original DHIS2 option code: 10."
+  },
+  {
+    "code" : "JXqyVls9WXS",
+    "display" : "Yaya/Taga-pag-alaga (Child caregiver)",
+    "definition" : "Original DHIS2 option code: 11."
+  },
+  {
+    "code" : "VxIshHCRgbA",
+    "display" : "Non-relative",
+    "definition" : "Original DHIS2 option code: 12."
+  }]
+}

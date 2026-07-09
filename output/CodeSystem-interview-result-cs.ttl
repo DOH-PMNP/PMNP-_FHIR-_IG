@@ -1,0 +1,81 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pmnpis.org.ph/fhir/survey/CodeSystem/interview-result-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "interview-result-cs"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem interview-result-cs</b></p><a name=\"interview-result-cs\"> </a><a name=\"hcinterview-result-cs\"> </a><p>This case-sensitive code system <code>https://pmnpis.org.ph/fhir/survey/CodeSystem/interview-result-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">NWHMrXNRsLp<a name=\"interview-result-cs-NWHMrXNRsLp\"> </a></td><td>Completed</td><td>Original DHIS2 option code: Completed.</td></tr><tr><td style=\"white-space:nowrap\">u0ISHDrEXeE<a name=\"interview-result-cs-u0ISHDrEXeE\"> </a></td><td>Not at home</td><td>Original DHIS2 option code: Not at home.</td></tr><tr><td style=\"white-space:nowrap\">RavKKWPGdPz<a name=\"interview-result-cs-RavKKWPGdPz\"> </a></td><td>Postponed</td><td>Original DHIS2 option code: Postponed.</td></tr><tr><td style=\"white-space:nowrap\">hmbixoybCV3<a name=\"interview-result-cs-hmbixoybCV3\"> </a></td><td>Refused</td><td>Original DHIS2 option code: Refused.</td></tr><tr><td style=\"white-space:nowrap\">EOGfMFqcyZn<a name=\"interview-result-cs-EOGfMFqcyZn\"> </a></td><td>Partially Completed</td><td>Original DHIS2 option code: Partially Completed.</td></tr><tr><td style=\"white-space:nowrap\">gUULSYEXYRR<a name=\"interview-result-cs-gUULSYEXYRR\"> </a></td><td>Others</td><td>Original DHIS2 option code: Others.</td></tr><tr><td style=\"white-space:nowrap\">sMtrO5kBYC9<a name=\"interview-result-cs-sMtrO5kBYC9\"> </a></td><td>Needs updates</td><td>Original DHIS2 option code: Needs_updates.</td></tr><tr><td style=\"white-space:nowrap\">iTTfXGkBXv0<a name=\"interview-result-cs-iTTfXGkBXv0\"> </a></td><td>Non-Eligible</td><td>Original DHIS2 option code: Non-Eligible.</td></tr><tr><td style=\"white-space:nowrap\">yliNQe1o5Yz<a name=\"interview-result-cs-yliNQe1o5Yz\"> </a></td><td>Migrated</td><td>Original DHIS2 option code: Migrated.</td></tr><tr><td style=\"white-space:nowrap\">w4ZCsFq9CgA<a name=\"interview-result-cs-w4ZCsFq9CgA\"> </a></td><td>Duplicate</td><td>Original DHIS2 option code: Duplicate.</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [
+     fhir:v "https://pmnpis.org.ph/fhir/survey/CodeSystem/interview-result-cs"^^xsd:anyURI ;
+     fhir:l <https://pmnpis.org.ph/fhir/survey/CodeSystem/interview-result-cs>
+  ] ; # 
+  fhir:version [ fhir:v "0.1.0"] ; # 
+  fhir:name [ fhir:v "InterviewResultCS"] ; # 
+  fhir:title [ fhir:v "Interview Result CodeSystem"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-04-30T10:38:34+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "PMNP"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "PMNP" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://pmnpis.org.ph/fhir/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "DHIS2 option values for Interview Result. Option UIDs are used as FHIR codes."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "10"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "NWHMrXNRsLp" ] ;
+     fhir:display [ fhir:v "Completed" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Completed." ]
+  ] [
+     fhir:code [ fhir:v "u0ISHDrEXeE" ] ;
+     fhir:display [ fhir:v "Not at home" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Not at home." ]
+  ] [
+     fhir:code [ fhir:v "RavKKWPGdPz" ] ;
+     fhir:display [ fhir:v "Postponed" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Postponed." ]
+  ] [
+     fhir:code [ fhir:v "hmbixoybCV3" ] ;
+     fhir:display [ fhir:v "Refused" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Refused." ]
+  ] [
+     fhir:code [ fhir:v "EOGfMFqcyZn" ] ;
+     fhir:display [ fhir:v "Partially Completed" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Partially Completed." ]
+  ] [
+     fhir:code [ fhir:v "gUULSYEXYRR" ] ;
+     fhir:display [ fhir:v "Others" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Others." ]
+  ] [
+     fhir:code [ fhir:v "sMtrO5kBYC9" ] ;
+     fhir:display [ fhir:v "Needs updates" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Needs_updates." ]
+  ] [
+     fhir:code [ fhir:v "iTTfXGkBXv0" ] ;
+     fhir:display [ fhir:v "Non-Eligible" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Non-Eligible." ]
+  ] [
+     fhir:code [ fhir:v "yliNQe1o5Yz" ] ;
+     fhir:display [ fhir:v "Migrated" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Migrated." ]
+  ] [
+     fhir:code [ fhir:v "w4ZCsFq9CgA" ] ;
+     fhir:display [ fhir:v "Duplicate" ] ;
+     fhir:definition [ fhir:v "Original DHIS2 option code: Duplicate." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+
